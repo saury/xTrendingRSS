@@ -2,14 +2,14 @@
 
 ## Project Overview
 
-**xTrendingRSS** is a Python 3.9+ application that generates daily RSS feeds from X (Twitter) trending topics using the `bird` CLI tool. It creates **one daily digest article** containing all trending topics, organized by category.
+**xTrendingRSS** is a Python 3.9+ application that generates twice-daily RSS feeds (06:00 早报 & 18:00 晚报, Asia/Shanghai) from X (Twitter) trending topics using the `bird` CLI tool and Antigravity CLI Schedule. Each edition is deduplicated against recent editions (past 48 hours) and enriched with Chinese AI summaries by Antigravity.
 
 **Tech Stack:**
-- Python 3.9+ (main application)
+- Python 3.9+ (main application, `.venv/bin/python`)
 - Node.js 22+ (required for `bird` CLI)
 - `feedgen` for RSS 2.0 generation
 - `bird` CLI for X (Twitter) GraphQL data fetching
-- GitHub Actions for daily automation
+- Antigravity CLI Schedule (`0 6,18 * * *`) for twice-daily automation (GitHub Actions schedule disabled)
 
 ---
 

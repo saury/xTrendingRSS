@@ -4,6 +4,7 @@ __pycache__/
 *$py.class
 *.so
 .Python
+.venv/
 venv/
 env/
 ENV/
@@ -37,3 +38,4 @@ Thumbs.db
 
 # Project specific
 cookies.json
+.tmp_*.json

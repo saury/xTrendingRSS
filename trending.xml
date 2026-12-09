@@ -1,671 +1,263 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>X (Twitter) Daily Trending Digest</title>
+    <title>X (Twitter) Trending Digest (早报/晚报)</title>
     <link>https://x.com/explore</link>
-    <description>Daily digest of trending topics from X (Twitter)</description>
-    <atom:link href="https://raw.githubusercontent.com/YOUR_USERNAME/xTrendingRSS/main/trending.xml" rel="self"/>
+    <description>Twice-daily deduplicated AI-curated trending topics from X (Twitter)</description>
+    <atom:link href="https://raw.githubusercontent.com/saury/xTrendingRSS/main/trending.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <image>
       <url>https://abs.twimg.com/icons/apple-touch-icon-192x192.png</url>
-      <title>X (Twitter) Daily Trending Digest</title>
+      <title>X (Twitter) Trending Digest (早报/晚报)</title>
       <link>https://x.com/explore</link>
     </image>
-    <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:30:29 +0000</lastBuildDate>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 04:59:06 +0000</lastBuildDate>
     <item>
-      <title>X Trending Topics - 2026-12-01</title>
+      <title>X Trending 晚报 - 2026-12-09</title>
       <link>https://x.com/explore</link>
-      <description>Daily digest of 20 trending topics from X (Twitter)</description>
-      <content:encoded><![CDATA[<h2>📊 X Trending Topics - 2026-12-01</h2>
-<p><strong>Total trending topics:</strong> 20</p>
-<p><em>🤖 AI-enhanced with Chinese summaries powered by ZhipuAI GLM-4</em></p>
-<hr/>
-<h3>📂 AI · News</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Cursor%20Rebrands%20as%20Grok%20Build%20After%20SpaceX%20Acquisition&src=trend_click" target="_blank">Cursor Rebrands as Grok Build After SpaceX Acquisition</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Cursor更名Grok Build，后继SpaceX收购，AI领域再起波澜，行业动态引人关注。</div>
-<br/><small>36,000 posts • Updated: 18 hours ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Google%20Updates%20Antigravity%20Terms%20to%20Ease%20Developer%20Concerns&src=trend_click" target="_blank">Google Updates Antigravity Terms to Ease Developer Concerns</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>谷歌更新反重力条款，缓解开发者担忧，AI领域迎来新政策，关注量达18,000。</div>
-<br/><small>18,000 posts • Updated: 15 hours ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Google%20Restores%20Developer%27s%20Account%20After%20False%20AI%20Suspension%20Alarm&src=trend_click" target="_blank">Google Restores Developer's Account After False AI Suspension Alarm</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>谷歌撤销错误AI封号警报后恢复开发者账号，引发热议。AI行业监管与开发者权益平衡再成焦点。</div>
-<br/><small>162,000 posts • Updated: 2 days ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Seven%20Years%20Since%20First%20Confirmed%20COVID-19%20Case%20in%20Wuhan&src=trend_click" target="_blank">Seven Years Since First Confirmed COVID-19 Case in Wuhan</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>七年前武汉首例新冠确诊，如今疫情全球肆虐，反思与应对刻不容缓。</div>
-<br/><small>67,000 posts • Updated: 14 hours ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Rahul%20Gandhi%20Challenges%20Delimitation%20Bill%20Ahead%20of%20Lok%20Sabha%20Vote&src=trend_click" target="_blank">Rahul Gandhi Challenges Delimitation Bill Ahead of Lok Sabha Vote</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>拉胡尔·甘地挑战议会选区划分法案，引发大选前激烈争议，影响印度政治格局。</div>
-<br/><small>367,000 posts • Updated: 1 day ago</small>
-</li>
-</ol>
-<h3>📂 AI · Sports</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Pochettino%20Confident%20in%20United%20Turnaround%20Despite%20Relegation%20Zone%20Slide&src=trend_click" target="_blank">Pochettino Confident in United Turnaround Despite Relegation Zone Slide</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>波切蒂诺对曼联逆转保级充满信心，尽管球队陷入降级区困境，引发热议。</div>
-<br/><small>38,000 posts • Updated: 2 days ago</small>
-</li>
-</ol>
-<h3>📂 Business & finance · Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=NVDA&src=trend_click&pc=true&vertical=trends" target="_blank">NVDA</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>NVDA股价飙升，AI软件需求激增，行业前景广阔，投资者关注度高。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=%22Agent+ID%22&src=trend_click&pc=true&vertical=trends" target="_blank">Agent ID</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#AgentID 商业金融新趋势，创新身份认证技术引领金融安全变革，助力企业高效管理。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=%22Hong+Kong%22&src=trend_click&pc=true&vertical=trends" target="_blank">Hong Kong</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>香港经济持续复苏，金融科技崛起，全球投资者关注。</div>
-</li>
-</ol>
-<h3>📂 Politics · Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=%22Delimitation+Bill%22&src=trend_click&pc=true&vertical=trends" target="_blank">Delimitation Bill</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《划界法案》热议，政治版图重塑，民众权益再议，民主进程受关注。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=BAAJA&src=trend_click&pc=true&vertical=trends" target="_blank">BAAJA</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>BAAJA热议：政治风云再起，各方势力角逐，影响深远，局势紧张。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=%22Peter+Obi%22&src=trend_click&pc=true&vertical=trends" target="_blank">Peter Obi</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#PeterObi 引领政治新潮流，非洲政治新星崛起，或改写地区政治格局。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Labor&src=trend_click&pc=true&vertical=trends" target="_blank">Labor</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Labor 政策变动引发热议，劳动者权益保护成焦点，影响社会稳定与经济发展。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Atiku&src=trend_click&pc=true&vertical=trends" target="_blank">Atiku</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Atiku 政治新星崛起，引发非洲政治格局变革，关注其未来对地区政治的影响。</div>
-</li>
-</ol>
-<h3>📂 Sports · Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Cherki&src=trend_click&pc=true&vertical=trends" target="_blank">Cherki</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Cherki闪耀足坛，天赋异禀成新希望，助力球队冲顶挑战！</div>
-</li>
-</ol>
-<h3>📂 Technology · Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=%22Grok+4.8%22&src=trend_click&pc=true&vertical=trends" target="_blank">Grok 4.8</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Grok 4.8技术新升级，人工智能领域再突破，革新行业应用体验，未来可期。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=CapCut&src=trend_click&pc=true&vertical=trends" target="_blank">CapCut</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>CapCut短视频剪辑软件新版本发布，功能升级，引领短视频创作新潮流，助力内容创作者效率提升。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=ChatGPT&src=trend_click&pc=true&vertical=trends" target="_blank">ChatGPT</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>ChatGPT引发AI革命，颠覆语言处理，开启智能对话新时代。</div>
-</li>
-</ol>
-<h3>📂 Trending in Hong Kong SAR China</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Peak&src=trend_click&pc=true&vertical=trends" target="_blank">Peak</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>香港热议“Peak”，聚焦社会高峰现象，探讨资源分配与公平议题，影响深远。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=%22Gm+Gm%22&src=trend_click&pc=true&vertical=trends" target="_blank">Gm Gm</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>香港热议Gm Gm，关注全球最新科技动态，激发创新思维，引领未来趋势。</div>
-</li>
-</ol>
-<hr/>
-<p><small>Generated at 2026-12-01 18:34 Beijing Time (UTC+8)</small></p>
-<p><small>AI summaries generated using ZhipuAI GLM-4-Flash model</small></p>]]></content:encoded>
-      <guid isPermaLink="false">x-trending-digest-2026-12-01</guid>
-      <category>Daily Digest</category>
-      <pubDate>Tue, 01 Dec 2026 10:34:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>X Trending Topics - 2026-12-03</title>
-      <link>https://x.com/explore</link>
-      <description>Daily digest of 20 trending topics from X (Twitter)</description>
-      <content:encoded><![CDATA[<h2>📊 X Trending Topics - 2026-12-03</h2>
-<p><strong>Total trending topics:</strong> 20</p>
-<p><em>🤖 AI-enhanced with Chinese summaries powered by ZhipuAI GLM-4</em></p>
+      <description>本期聚焦索尼宣布将于 2027 年底停止生产新版 PlayStation 实体光盘、《GTA VI》通过 Xbox Cloud 登陆三星智能电视、NASA 罗曼太空望远镜公布首批宇宙深空图像、Cardano 创始人炮轰微软 AI 监管立场，以及日本广岛牙科诊所突发枪击致 2 人死亡案。</description>
+      <content:encoded><![CDATA[<h2>📊 X Trending 晚报 - 2026-12-09</h2>
+<p><strong>本期精选话题数：</strong>13（已去重）</p>
+<div style="background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;"><strong>✨ 本期看点：</strong>本期聚焦索尼宣布将于 2027 年底停止生产新版 PlayStation 实体光盘、《GTA VI》通过 Xbox Cloud 登陆三星智能电视、NASA 罗曼太空望远镜公布首批宇宙深空图像、Cardano 创始人炮轰微软 AI 监管立场，以及日本广岛牙科诊所突发枪击致 2 人死亡案。</div>
 <hr/>
 <h3>📂 AI · Entertainment</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=Iron%20Man%20Game%20Trailer%20Drops%20Tomorrow%20After%20Teaser%20Reveal&src=trend_click" target="_blank">Iron Man Game Trailer Drops Tomorrow After Teaser Reveal</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《钢铁侠游戏预告片明日发布，今日提前揭晓，AI娱乐盛宴即将开启，玩家期待值爆表！</div>
-<br/><small>4,400 posts</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Agent%20Spider%20Swings%20into%20Invincible%20VS%20with%20Brutal%20Gwen%20Stacy%20Nod&src=trend_click" target="_blank">Agent Spider Swings into Invincible VS with Brutal Gwen Stacy Nod</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>蜘蛛侠大战无敌，与残酷的格温·斯黛西对决，AI娱乐新高峰，热议18,000次！</div>
-<br/><small>18,000 posts • Updated: 1 day ago</small>
+<strong><a href="https://x.com/search?q=Sony%20Sets%20December%202027%20Deadline%20to%20End%20New%20PlayStation%20Disc%20Production&amp;src=trend_click" target="_blank">Sony Sets December 2027 Deadline to End New PlayStation Disc Production</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>索尼设定 2027 年 12 月为截止期限，届时将停止生产新的 PlayStation 实体光盘，主机游戏全面迈向数字化发行引发玩家对收藏权与二手市场的广泛热议。</div>
+<br/><small>15,000 posts • Updated: 13 hours ago</small>
 </li>
 </ol>
 <h3>📂 AI · News</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=Fortnite%20Launches%20on%20Linux%20via%20Proton%20Beta&src=trend_click" target="_blank">Fortnite Launches on Linux via Proton Beta</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《堡垒之夜》Linux版通过Proton Beta登陆，AI助力游戏跨平台，开启新纪元，热议量超5500。</div>
-<br/><small>5,500 posts • Updated: 3 hours ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Warren%20Buffett%20Dies%20at%2096%2C%20Leaving%20Vast%20Legacy%20of%20Wisdom%20and%20Giving&src=trend_click" target="_blank">Warren Buffett Dies at 96, Leaving Vast Legacy of Wisdom and Giving</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>股神巴菲特逝世，享年96岁，留下智慧财富与慈善遗产，影响深远。</div>
-<br/><small>102,000 posts • Updated: 9 hours ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Israeli%20Settlers%20Allegedly%20Torch%20West%20Bank%20Churches%20in%20Taybeh%20and%20Aboud&src=trend_click" target="_blank">Israeli Settlers Allegedly Torch West Bank Churches in Taybeh and Aboud</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>以军定居者涉嫌在太贝和亚布德纵火烧西岸教堂，引发国际关注。</div>
-<br/><small>422,000 posts • Updated: 1 day ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Jeff%20Bezos%20Unveils%20Amazon%20Ergo%20Open-Weights%20AI%20Model&src=trend_click" target="_blank">Jeff Bezos Unveils Amazon Ergo Open-Weights AI Model</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>亚马逊CEO贝索斯发布Ergo Open-Weights AI模型，创新AI模型技术，引发行业热议。</div>
-<br/><small>85,000 posts • Updated: 23 hours ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Nvidia%20CEO%20Huang%20Faces%20Tough%20Questions%20on%20China%20Chips%20and%20Donations%20in%20Marathon%20Hearing&src=trend_click" target="_blank">Nvidia CEO Huang Faces Tough Questions on China Chips and Donations in Marathon Hearing</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Nvidia CEO黄仁勋在马拉松听证会上直面中国芯片和捐款难题，引发225,000次热议，AI产业未来走向备受关注。</div>
-<br/><small>225,000 posts • Updated: 1 day ago</small>
-</li>
-</ol>
-<h3>📂 AI · Sports</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Chelsea%20Face%20Crystal%20Palace%20Hoping%20to%20End%20Three-Game%20Losing%20Streak&src=trend_click" target="_blank">Chelsea Face Crystal Palace Hoping to End Three-Game Losing Streak</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>切尔西迎战水晶宫，力争终结三连败，AI热议焦点，赛果影响两队积分榜排名。</div>
-<br/><small>42,000 posts • Updated: 1 day ago</small>
-</li>
-</ol>
-<h3>📂 Business & finance · Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=%22Amazon+Bedrock%22&src=trend_click&pc=true&vertical=trends" target="_blank">Amazon Bedrock</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>亚马逊推出全新AI平台Bedrock，赋能企业创新，引领科技金融新潮流。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=%22Kimi+K3%22&src=trend_click&pc=true&vertical=trends" target="_blank">Kimi K3</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Kimi K3引领金融科技新潮流，创新支付方式革新消费体验，潜力无限。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=%22Amazon+Ergo%22&src=trend_click&pc=true&vertical=trends" target="_blank">Amazon Ergo</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>亚马逊推出全新人体工学办公椅“Ergo”，创新设计提升办公体验，或引领办公家具市场新潮流。</div>
-</li>
-</ol>
-<h3>📂 Gaming · Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=%22Dan+Houser%22&src=trend_click&pc=true&vertical=trends" target="_blank">Dan Houser</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#DanHouser #游戏产业领军人物 Dan Houser最新动态引发热议，其创新理念将引领游戏行业走向何方？不容错过！</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=%22Early+Access%22&src=trend_click&pc=true&vertical=trends" target="_blank">Early Access</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《早期访问》模式兴起，游戏提前体验潮涌，玩家互动升温，引领行业变革。</div>
-</li>
-</ol>
-<h3>📂 Politics · Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=%22JD+Vance%22&src=trend_click&pc=true&vertical=trends" target="_blank">JD Vance</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《美国穷人》作者JD Vance热议，揭示底层社会真相，引燃政治讨论热潮。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Congress&src=trend_click&pc=true&vertical=trends" target="_blank">Congress</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美国国会动态引发热议，政治博弈加剧，影响国内外政策走向。</div>
-</li>
-</ol>
-<h3>📂 Technology · Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Codex&src=trend_click&pc=true&vertical=trends" target="_blank">Codex</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Codex 科技新篇章，AI编程革命来袭，颠覆传统开发模式，引领未来趋势。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=TypeScript&src=trend_click&pc=true&vertical=trends" target="_blank">TypeScript</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>TypeScript编程语言热度飙升，助力前端开发效率提升，推动技术革新。</div>
-</li>
-</ol>
-<h3>📂 Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Violent%20Night%202&src=trend_click" target="_blank">Violent Night 2</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《暴力之夜2》上映，惊悚升级，剧情反转再掀热潮，观众热议剧情走向与角色命运。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Markdown&src=trend_click&pc=true&vertical=trends" target="_blank">Markdown</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Markdown语言兴起，简化文本排版，高效写作分享新趋势。</div>
-</li>
-</ol>
-<h3>📂 Trending in Hong Kong SAR China</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Cantonese&src=trend_click&pc=true&vertical=trends" target="_blank">Cantonese</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>香港热议粤语魅力，传承本土文化，影响深远。</div>
-</li>
-</ol>
-<hr/>
-<p><small>Generated at 2026-12-03 01:20 Beijing Time (UTC+8)</small></p>
-<p><small>AI summaries generated using ZhipuAI GLM-4-Flash model</small></p>]]></content:encoded>
-      <guid isPermaLink="false">x-trending-digest-2026-12-03</guid>
-      <category>Daily Digest</category>
-      <pubDate>Wed, 02 Dec 2026 17:20:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>X Trending Topics - 2026-12-04</title>
-      <link>https://x.com/explore</link>
-      <description>Daily digest of 20 trending topics from X (Twitter)</description>
-      <content:encoded><![CDATA[<h2>📊 X Trending Topics - 2026-12-04</h2>
-<p><strong>Total trending topics:</strong> 20</p>
-<p><em>🤖 AI-enhanced with Chinese summaries powered by ZhipuAI GLM-4</em></p>
-<hr/>
-<h3>📂 AI · Entertainment</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Rockstar%20Launches%20GTA%20VI%20Merch%20Wave%20with%20Vice%20City%20Manatees%20Gear&src=trend_click" target="_blank">Rockstar Launches GTA VI Merch Wave with Vice City Manatees Gear</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《GTA VI》周边商品大潮启动，副城海牛装备抢眼，游戏热潮席卷娱乐界。</div>
-<br/><small>23,000 posts • Updated: 16 hours ago</small>
-</li>
-</ol>
-<h3>📂 AI · News</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Nvidia%20CEO%20Huang%20Grilled%20in%20Senate%20on%20China%20Chips%20and%20Affair&src=trend_click" target="_blank">Nvidia CEO Huang Grilled in Senate on China Chips and Affair</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Nvidia CEO黄仁勋在参议院受质询，关于中国芯片和丑闻，引发关注。</div>
-<br/><small>658,000 posts • Updated: 13 hours ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=NVIDIA%20CEO%20Huang%20Grilled%20by%20Senators%20on%20China%20Chip%20Sales&src=trend_click" target="_blank">NVIDIA CEO Huang Grilled by Senators on China Chip Sales</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>NVIDIA CEO黄仁勋受议员质询中国芯片销售，引发关注。中美科技竞争升级，AI产业受影响。</div>
-<br/><small>601,000 posts • Updated: 2 days ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Activision%20Hands%20Halo%20to%20New%20Studio%20Methodical%20Games&src=trend_click" target="_blank">Activision Hands Halo to New Studio Methodical Games</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《使命召唤》系列交由新工作室Methodical Games接手，AI技术或成游戏新亮点，业界影响备受关注。</div>
-<br/><small>42,000 posts • Updated: 2 days ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Tech%20Giants%20and%20U.S.%20Officials%20Urge%20Quick%20Shift%20to%20Post-Quantum%20Internet%20Encryption&src=trend_click" target="_blank">Tech Giants and U.S. Officials Urge Quick Shift to Post-Quantum Internet Encryption</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>科技巨头与美官员呼吁加速转向后量子互联网加密，保障网络安全。</div>
-<br/><small>595,000 posts • Updated: 3 days ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Twitch%20CEO%20Dan%20Clancy%20Steps%20Down%2C%20Stephen%20Gillett%20Takes%20Over&src=trend_click" target="_blank">Twitch CEO Dan Clancy Steps Down, Stephen Gillett Takes Over</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Twitch CEO丹·克拉克辞职，斯蒂芬·吉莱特接任，AI领域关注新领导层带来的变革与影响。</div>
-<br/><small>149,000 posts • Updated: 1 day ago</small>
-</li>
-</ol>
-<h3>📂 Business & finance · Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Nasdaq&src=trend_click&pc=true&vertical=trends" target="_blank">Nasdaq</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Nasdaq 暴涨引发市场关注，科技股领涨，预示着全球经济复苏趋势。投资者情绪高涨，潜在影响深远。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=%23Bitcoin&src=trend_click&pc=true&vertical=trends" target="_blank">#Bitcoin</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Bitcoin 现货价格飙升，加密货币市场热度不减，投资者关注其未来走势及潜在商机。</div>
-<br/><small>22,200 posts</small>
-</li>
-</ol>
-<h3>📂 Music · Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Wizkid&src=trend_click&pc=true&vertical=trends" target="_blank">Wizkid</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Wizkid音乐热潮席卷全球，非洲天籁之声引领潮流，影响力持续发酵。</div>
-</li>
-</ol>
-<h3>📂 Politics · Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Taiwan&src=trend_click&pc=true&vertical=trends" target="_blank">Taiwan</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>台湾政治局势紧张，两岸关系引发关注，影响地区稳定与和平。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Syria&src=trend_click&pc=true&vertical=trends" target="_blank">Syria</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>叙利亚政治局势引发热议，国际社会关注焦点，和平进程备受关注。</div>
-<br/><small>17,800 posts</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Warren&src=trend_click&pc=true&vertical=trends" target="_blank">Warren</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美国政治人物Warren成为热门话题，其政治立场和政策主张引发广泛讨论，影响力持续扩大。</div>
-<br/><small>195,000 posts</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Treason&src=trend_click&pc=true&vertical=trends" target="_blank">Treason</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>揭秘政治阴谋，热议叛国事件，影响深远。</div>
-<br/><small>39,100 posts</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Louisiana&src=trend_click&pc=true&vertical=trends" target="_blank">Louisiana</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>路易斯安那州政治动态引发热议，13,900讨论量聚焦政策走向与民众关切。</div>
-<br/><small>13,900 posts</small>
-</li>
-</ol>
-<h3>📂 Technology · Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Java&src=trend_click&pc=true&vertical=trends" target="_blank">Java</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Java编程语言持续升温，开发者热议性能优化与未来趋势，技术革新影响深远。</div>
-<br/><small>913 posts</small>
-</li>
-</ol>
-<h3>📂 Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Ray%20Gunn&src=trend_click" target="_blank">Ray Gunn</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Ray Gunn成为科技圈新宠，创新科技引领未来，探讨其影响与潜在变革。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=%23TheGameAwards&src=trend_click&pc=true&vertical=trends" target="_blank">#TheGameAwards</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#TheGameAwards 游戏界奥斯卡落幕，年度最佳游戏揭晓，创新与经典同台竞技，引领行业新风向。</div>
-</li>
-</ol>
-<h3>📂 Trending in Hong Kong SAR China</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=hangzhou&src=trend_click&pc=true&vertical=trends" target="_blank">hangzhou</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>杭州，中国香港热议焦点，千年古都焕新颜，科技与历史交融，经济与文化共荣。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=%22New+York%22&src=trend_click&pc=true&vertical=trends" target="_blank">New York</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>纽约话题在港热议，时尚、文化、商业交汇，影响香港潮流与生活。</div>
-</li>
-</ol>
-<h3>📂 UK national news · Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Meghan&src=trend_click&pc=true&vertical=trends" target="_blank">Meghan</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>梅根英国王室生活引发热议，影响深远，民众关注度高。</div>
-<br/><small>15,300 posts</small>
-</li>
-</ol>
-<hr/>
-<p><small>Generated at 2026-12-04 18:59 Beijing Time (UTC+8)</small></p>
-<p><small>AI summaries generated using ZhipuAI GLM-4-Flash model</small></p>]]></content:encoded>
-      <guid isPermaLink="false">x-trending-digest-2026-12-04</guid>
-      <category>Daily Digest</category>
-      <pubDate>Fri, 04 Dec 2026 10:59:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>X Trending Topics - 2026-12-05</title>
-      <link>https://x.com/explore</link>
-      <description>Daily digest of 20 trending topics from X (Twitter)</description>
-      <content:encoded><![CDATA[<h2>📊 X Trending Topics - 2026-12-05</h2>
-<p><strong>Total trending topics:</strong> 20</p>
-<p><em>🤖 AI-enhanced with Chinese summaries powered by ZhipuAI GLM-4</em></p>
-<hr/>
-<h3>📂 AI · Entertainment</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=GTA%20VI%20Delights%20Players%20with%20Hidden%20Finds%20and%20Music%20Surprises%20Two%20Weeks%20In&src=trend_click" target="_blank">GTA VI Delights Players with Hidden Finds and Music Surprises Two Weeks In</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《GTA VI》两周惊喜不断，玩家发掘隐藏宝藏，音乐惊喜连连，游戏体验再升级。</div>
-<br/><small>71,000 posts • Updated: 1 day ago</small>
-</li>
-</ol>
-<h3>📂 AI · News</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Bitcoin%20Drops%20Below%20%2442%2C000%20on%20AI%20Crypto%20Threat%20Fears&src=trend_click" target="_blank">Bitcoin Drops Below $42,000 on AI Crypto Threat Fears</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>比特币跌破4.2万美元，AI加密货币威胁引发担忧，市场波动加剧。</div>
-<br/><small>176,000 posts • Updated: 11 hours ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=U.S.%20F-16%20Downs%20Near%20Strait%20of%20Hormuz%2C%20Pilot%20Rescued%20Safely&src=trend_click" target="_blank">U.S. F-16 Downs Near Strait of Hormuz, Pilot Rescued Safely</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美国F-16战机在霍尔木兹海峡附近坠毁，飞行员安全获救，引发关注。</div>
-<br/><small>51,000 posts • Updated: 4 hours ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Chinese%20Immigrant%20Chef%20Dies%20After%20Brooklyn%20Subway%20Beating%20by%20Teens&src=trend_click" target="_blank">Chinese Immigrant Chef Dies After Brooklyn Subway Beating by Teens</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>纽约布鲁克林华裔厨师遭青少年暴打不幸身亡，引发社会关注，移民权益和安全问题再成焦点。</div>
-<br/><small>214,000 posts • Updated: 1 day ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=John%20Bolton%20Sentenced%20to%20Six%20Months%20for%20Retaining%20Classified%20Documents&src=trend_click" target="_blank">John Bolton Sentenced to Six Months for Retaining Classified Documents</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>前美国国家安全顾问约翰·博尔顿因保留机密文件被判六个月监禁，引发安全与隐私争议。</div>
-<br/><small>132,000 posts • Updated: 1 day ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Supreme%20Court%20Clears%20Path%20for%20Fort%20Hood%20Shooter%20Nidal%20Hasan%27s%20Execution&src=trend_click" target="_blank">Supreme Court Clears Path for Fort Hood Shooter Nidal Hasan's Execution</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>最高法院批准哈桑凶手执行死刑，引发社会关注与讨论。</div>
-<br/><small>114,000 posts • Updated: 1 day ago</small>
+<strong><a href="https://x.com/search?q=GTA%20VI%20Now%20Streams%20on%20Samsung%20Smart%20TVs%20via%20Xbox%20Cloud&amp;src=trend_click" target="_blank">GTA VI Now Streams on Samsung Smart TVs via Xbox Cloud</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《GTA VI》现已通过 Xbox Cloud Gaming 登陆三星智能电视，玩家无需购买游戏主机即可直接在电视端云游玩这款大作，大幅降低了体验门槛。</div>
+<br/><small>17,000 posts • Updated: 10 hours ago</small>
 </li>
 </ol>
 <h3>📂 AI · Other</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=Naughty%20Dog%20Celebrates%2025%20Years%20of%20Jak%20and%20Daxter%20with%20Free%20PS5%20Goodies&src=trend_click" target="_blank">Naughty Dog Celebrates 25 Years of Jak and Daxter with Free PS5 Goodies</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《顽皮狗庆祝《杰克与达克斯特》系列25周年，免费送PS5周边大礼，玩家狂欢！#AI #其他 #游戏 #免费福利</div>
-<br/><small>8,500 posts • Updated: 1 day ago</small>
-</li>
-</ol>
-<h3>📂 Business & finance · Trending</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Quantum&src=trend_click&pc=true&vertical=trends" target="_blank">Quantum</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>量子科技浪潮来袭，金融界掀起创新风潮，未来投资新宠，变革在即。</div>
+<strong><a href="https://x.com/search?q=Mayor%20Mamdani%20Rallies%20for%20Tax%20the%20Rich%20to%20Ease%20NYC%20Costs&amp;src=trend_click" target="_blank">Mayor Mamdani Rallies for Tax the Rich to Ease NYC Costs</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>纽约市长 Zohran Mamdani 举行集会力推“向富人增税”方案，以缓解纽约生活成本并资助公共托育服务，引发超 41 万条讨论与激烈政策交锋。</div>
+<br/><small>415,000 posts • Updated: 1 day ago</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=P-256&src=trend_click&pc=true&vertical=trends" target="_blank">P-256</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>P-256加密技术引发热议，金融安全升级，行业变革在即。</div>
-<br/><small>415 posts</small>
+<strong><a href="https://x.com/search?q=NASA%27s%20Roman%20Telescope%20Shares%20First%20Stunning%20Cosmic%20Images&amp;src=trend_click" target="_blank">NASA&#x27;s Roman Telescope Shares First Stunning Cosmic Images</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>NASA 楠希·格蕾丝·罗曼（Roman）太空望远镜公布首批深空观测图像，凭借超宽视场呈现震撼宇宙细节，引发天文爱好者与科学界高度关注。</div>
+<br/><small>97,000 posts • Updated: 1 day ago</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=%22Bill+Gates%22&src=trend_click&pc=true&vertical=trends" target="_blank">Bill Gates</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>“比尔·盖茨最新商业动态引发热议，科技巨头影响力再受关注。”</div>
-<br/><small>34,500 posts</small>
+<strong><a href="https://x.com/search?q=Goretzka%27s%20Cool%20Strike%20and%20Vitinha%20Tumble%20Steal%20Champions%20League%20Spotlight&amp;src=trend_click" target="_blank">Goretzka&#x27;s Cool Strike and Vitinha Tumble Steal Champions League Spotlight</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>欧冠赛场上，格雷茨卡（Goretzka）冷静破门与维蒂尼亚（Vitinha）摔倒瞬间成为全场焦点，相关集锦与判罚讨论在球迷圈迅速刷屏。</div>
+<br/><small>42,000 posts • Updated: 7 hours ago</small>
 </li>
 </ol>
 <h3>📂 Entertainment · Trending</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=%22Secret+Wars%22&src=trend_click&pc=true&vertical=trends" target="_blank">Secret Wars</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《秘密战争》热潮来袭，娱乐盛宴引发热议，悬疑剧情引发全民猜测，谁能揭开神秘面纱？</div>
+<strong><a href="https://x.com/search?q=%E3%83%81%E3%83%BC%E3%82%BA%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC&amp;src=trend_click&amp;pc=true&amp;vertical=trends" target="_blank">チーズバーガー</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>人气 VTuber 星街彗星（@suisei_hosimati）发推分享自己主流出道当天吃的第一顿饭就是麦当劳芝士汉堡套餐，单条获赞超 7,600，带动“芝士汉堡”冲上日本娱乐热搜。</div>
 </li>
 </ol>
-<h3>📂 Gaming · Trending</h3>
+<h3>📂 Food · Trending</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=%22Naughty+Dog%22&src=trend_click&pc=true&vertical=trends" target="_blank">Naughty Dog</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《塞尔达传说》制作者Naughty Dog新作品热议，或将引领游戏行业新潮流。</div>
+<strong><a href="https://x.com/search?q=%23%E3%81%8D%E3%82%93%E3%81%90%E3%81%AE%E5%8C%97%E6%B5%B7%E9%81%93%E3%82%B0%E3%83%AB%E3%83%A1%E3%81%A9%E3%81%A3%E3%81%A1%E6%B4%BE&amp;src=trend_click&amp;pc=true&amp;vertical=trends" target="_blank">#きんぐの北海道グルメどっち派</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>日本连锁烤肉“烧肉 King”今日开启北海道美食祭并推出抽 10 名用户送 1 万日元优惠券活动，网友热议石锅蟹肉饭与厚切羊舌等限定菜品。</div>
+</li>
+</ol>
+<h3>📂 Music · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=%E7%A7%81%E3%81%AE%E3%83%9C%E3%82%AB%E3%83%AD%E5%B9%B4%E9%BD%A2&amp;src=trend_click&amp;pc=true&amp;vertical=trends" target="_blank">私のボカロ年齢</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>“我的 V 家（Vocaloid）年龄”测试（#SynchroNote）在日本 X 平台爆火，大量网友晒出根据常听 V 家曲目年代测算出的“26岁/27岁/33岁”结果，掀起青春回忆潮。</div>
+</li>
+</ol>
+<h3>📂 News · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=%E6%AD%BB%E4%BA%A1%E7%94%B7%E6%80%A7&amp;src=trend_click&amp;pc=true&amp;vertical=trends" target="_blank">死亡男性</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>日本广岛市一家牙科诊所突发枪击案致 2 人死亡，警方称其中一名死者疑似诊所男性院长，另一名死亡男性疑为开枪者，现场缴获疑似左轮手枪，广岛县警已按杀人案立案侦查。</div>
 </li>
 </ol>
 <h3>📂 Politics · Trending</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=%22Orange+County%22&src=trend_click&pc=true&vertical=trends" target="_blank">Orange County</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>橙县政治风云再起，地方选举引发关注，政策变动影响深远。</div>
+<strong><a href="https://x.com/search?q=POTUS&amp;src=trend_click&amp;pc=true&amp;vertical=trends" target="_blank">POTUS</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美国总统相关政治议题持续升温，讨论集中在对华 AI 芯片出口管制政策争议以及白宫近期公开表态与社会议题动向。</div>
+<br/><small>51,400 posts</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=Huang&src=trend_click&pc=true&vertical=trends" target="_blank">Huang</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>黄热持续升温，政治议题引发广泛讨论，影响未来政策走向。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=%22President+Biden%22&src=trend_click&pc=true&vertical=trends" target="_blank">President Biden</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>拜登总统最新政策引发热议，民众关注其影响及未来走向。</div>
-<br/><small>775 posts</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Reagan&src=trend_click&pc=true&vertical=trends" target="_blank">Reagan</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Reagan 政治话题持续发酵，29,000人热议其政策影响，探讨其政治遗产与当代启示。</div>
-<br/><small>29,000 posts</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Mar-a-Lago&src=trend_click&pc=true&vertical=trends" target="_blank">Mar-a-Lago</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>“特朗普豪宅Mar-a-Lago成政治焦点，引发热议，关注其可能的政治影响。”</div>
-<br/><small>265 posts</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Bolton&src=trend_click&pc=true&vertical=trends" target="_blank">Bolton</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>英国前外交大臣鲍尔顿引发热议，政坛风云再起，其言论影响国际关系走向。</div>
-<br/><small>91,400 posts</small>
+<strong><a href="https://x.com/search?q=Carney&amp;src=trend_click&amp;pc=true&amp;vertical=trends" target="_blank">Carney</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>加拿大总理马克·卡尼（Mark Carney）领导的自由党在补选受挫后，选民后悔投票及党内裂痕等话题在 X 平台发酵，其政策转向持续面临舆论压力。</div>
+<br/><small>34,900 posts</small>
 </li>
 </ol>
-<h3>📂 Sports · Trending</h3>
+<h3>📂 Technology · Trending</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=%22The+GOAT%22&src=trend_click&pc=true&vertical=trends" target="_blank">The GOAT</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>探寻体育史上最伟大运动员，#TheGOAT#引发全球热议，谁将永载史册？</div>
+<strong><a href="https://x.com/search?q=Microsoft&amp;src=trend_click&amp;pc=true&amp;vertical=trends" target="_blank">Microsoft</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Cardano 创始人 Charles Hoskinson 公开猛批微软提出的 AI 安全监管建议，指责其试图推动政府垄断与控制 AI 研发，引发科技与加密社区激烈争论。</div>
+<br/><small>68,300 posts</small>
 </li>
 </ol>
-<h3>📂 Trending</h3>
+<h3>📂 Trending in Japan</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=Ray%20Gunn&src=trend_click" target="_blank">Ray Gunn</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#RayGunn 引爆热议，神秘科技巨头浮出水面，未来科技发展走向再引关注。</div>
+<strong><a href="https://x.com/search?q=%E3%82%B5%E3%83%86%E3%82%A3%E3%82%B9%E3%83%95%E3%82%A1%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3&amp;src=trend_click&amp;pc=true&amp;vertical=trends" target="_blank">サティスファクション</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《游戏王 OCG》公布《5D&#x27;s》鬼柳京介新主题“サティスファクション”及“インフェルニティ（永火）”系列新卡，玩家沸腾高呼“满足同盟复活”，刷屏日本趋势榜。</div>
 </li>
 </ol>
 <hr/>
-<p><small>Generated at 2026-12-05 11:30 Beijing Time (UTC+8)</small></p>
-<p><small>AI summaries generated using ZhipuAI GLM-4-Flash model</small></p>]]></content:encoded>
-      <guid isPermaLink="false">x-trending-digest-2026-12-05</guid>
-      <category>Daily Digest</category>
-      <pubDate>Sat, 05 Dec 2026 03:30:02 +0000</pubDate>
+<p><small>Generated at 2026-12-09 12:59 Beijing Time (UTC+8)</small></p>
+<p><small>AI summaries curated by Antigravity AI</small></p>]]></content:encoded>
+      <guid isPermaLink="false">x-trending-digest-2026-12-09-pm</guid>
+      <category>晚报</category>
+      <pubDate>Wed, 09 Dec 2026 04:59:06 +0000</pubDate>
     </item>
     <item>
-      <title>X Trending Topics - 2026-12-06</title>
+      <title>X Trending Topics - 2026-12-08</title>
       <link>https://x.com/explore</link>
-      <description>Daily digest of 20 trending topics from X (Twitter)</description>
-      <content:encoded><![CDATA[<h2>📊 X Trending Topics - 2026-12-06</h2>
+      <description>X Trending Topics - 2026-12-08 — 20 trending topics from X (Twitter)</description>
+      <content:encoded><![CDATA[<h2>📊 X Trending Topics - 2026-12-08</h2>
 <p><strong>Total trending topics:</strong> 20</p>
 <p><em>🤖 AI-enhanced with Chinese summaries powered by ZhipuAI GLM-4</em></p>
 <hr/>
 <h3>📂 AI · Entertainment</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=GTA%206%20Player%20Pits%20Tiger%20Against%20Crocodile%20in%20Wild%20Encounter&src=trend_click" target="_blank">GTA 6 Player Pits Tiger Against Crocodile in Wild Encounter</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>GTA6玩家激战猛虎鳄鱼，野生对决引爆AI娱乐新潮流。</div>
-<br/><small>6,900 posts • Updated: 13 hours ago</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Fortnite%20Infinite%20Season%20Launches%20with%20Crashes%20and%20Queues&src=trend_click" target="_blank">Fortnite Infinite Season Launches with Crashes and Queues</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《堡垒之夜》无限赛季发布遇崩溃与排队，玩家体验受影响，热议不断。</div>
-<br/><small>4,300 posts</small>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Fortnite%20Adds%20Shakira%20Skin%20and%20Upgraded%20Battle%20Pass%20Visuals%20in%20Infinite%20Season%201&src=trend_click" target="_blank">Fortnite Adds Shakira Skin and Upgraded Battle Pass Visuals in Infinite Season 1</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《堡垒之夜》推出 Shakira 限定皮肤及升级版通行证视觉，无限赛季1引热议，AI娱乐新风向。</div>
-<br/><small>3,600 posts</small>
+<strong><a href="https://x.com/search?q=Rocksteady%20Artist%27s%20Jungle%20Castle%20Image%20Sparks%20Uncharted%20Mix-Up&src=trend_click" target="_blank">Rocksteady Artist's Jungle Castle Image Sparks Uncharted Mix-Up</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《无主之地》艺术家Rocksteady的丛林城堡图引发混淆，AI娱乐界热议。</div>
+<br/><small>623 posts</small>
 </li>
 </ol>
 <h3>📂 AI · News</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=Chinese%20Immigrant%20Chef%20Dies%20After%20Brooklyn%20Subway%20Beating%20by%20Teens&src=trend_click" target="_blank">Chinese Immigrant Chef Dies After Brooklyn Subway Beating by Teens</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>布鲁克林地铁青少年暴力致华裔厨师死亡，引发社会关注与反思。</div>
-<br/><small>733,000 posts • Updated: 2 days ago</small>
+<strong><a href="https://x.com/search?q=Brooklyn%20Chef%27s%20Killing%20Leads%20to%20Upgraded%20Murder%20Charges%20for%20Teens&src=trend_click" target="_blank">Brooklyn Chef's Killing Leads to Upgraded Murder Charges for Teens</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>布鲁克林厨师遇害，青少年升级谋杀指控，引发社会关注。</div>
+<br/><small>260,000 posts • Updated: 20 hours ago</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=Google%27s%20Gemini%204%20Neon%20Surges%20with%20100%20Trillion%20Tokens%20Processed&src=trend_click" target="_blank">Google's Gemini 4 Neon Surges with 100 Trillion Tokens Processed</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>谷歌Gemini 4神经网络处理超万亿tokens，AI技术突破再升级，热议量达3.6万。</div>
-<br/><small>36,000 posts • Updated: 1 day ago</small>
+<strong><a href="https://x.com/search?q=Thousands%20March%20Over%20Brooklyn%20Bridge%20for%20Slain%20Chef%20Jacky%20Liang&src=trend_click" target="_blank">Thousands March Over Brooklyn Bridge for Slain Chef Jacky Liang</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>万人齐集布鲁克林大桥悼念被刺厨师李江，引发社会广泛关注与反思。</div>
+<br/><small>2,100,000 posts • Updated: 2 days ago</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=Bitcoin%20Drops%20Below%20%2442%2C000%20on%20AI%20Crypto%20Threat%20Fears&src=trend_click" target="_blank">Bitcoin Drops Below $42,000 on AI Crypto Threat Fears</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>比特币跌破4.2万美元，AI加密货币威胁担忧加剧，市场波动引发热议。</div>
-<br/><small>371,000 posts • Updated: 1 day ago</small>
+<strong><a href="https://x.com/search?q=Xbox%20Speeds%20Up%20Signups%20with%20Google%20and%20Apple%20Logins&src=trend_click" target="_blank">Xbox Speeds Up Signups with Google and Apple Logins</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Xbox携手谷歌、苹果加速注册，简化登录流程，提升用户体验，或推动游戏行业数字化转型。</div>
+<br/><small>4,600 posts • Updated: 14 hours ago</small>
 </li>
 <li>
 <strong><a href="https://x.com/search?q=U.S.%20Army%20Executes%20Fort%20Hood%20Shooter%20Nidal%20Hasan%20by%20Firing%20Squad&src=trend_click" target="_blank">U.S. Army Executes Fort Hood Shooter Nidal Hasan by Firing Squad</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美军以枪决方式处决弗ort Hood枪击案凶手哈桑，引发广泛讨论。</div>
-<br/><small>537,000 posts • Updated: 8 hours ago</small>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美军通过枪决方式处决福特胡德枪击案凶手哈桑，引发广泛讨论。</div>
+<br/><small>1,000,000 posts • Updated: 2 days ago</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=Thousands%20March%20Over%20Brooklyn%20Bridge%20for%20Slain%20Chinese%20Immigrant%20Chef&src=trend_click" target="_blank">Thousands March Over Brooklyn Bridge for Slain Chinese Immigrant Chef</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>数千民众穿越布鲁克林大桥悼念被杀中国移民厨师，引发社会关注与反思。</div>
-<br/><small>332,000 posts • Updated: 11 hours ago</small>
+<strong><a href="https://x.com/search?q=Judge%20Blocks%20Further%20Release%20of%20USAID%20Files%20Amid%20Privacy%20Concerns&src=trend_click" target="_blank">Judge Blocks Further Release of USAID Files Amid Privacy Concerns</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美国法官叫停进一步公开USAID文件，引发隐私担忧，热议量达38.3万。</div>
+<br/><small>383,000 posts • Updated: 18 hours ago</small>
 </li>
 </ol>
-<h3>📂 Entertainment · Trending</h3>
+<h3>📂 AI · Other</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=%E3%82%AA%E3%83%A1%E3%82%AC%E3%83%9B%E3%83%BC%E3%83%B3&src=trend_click&pc=true&vertical=trends" target="_blank">オメガホーン</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《奥米茄·霍恩》电影热议，科幻新宠引发观影热潮，或将引领娱乐潮流。</div>
+<strong><a href="https://x.com/search?q=Musk%20Calls%20USAID%20a%20Bill%20Gates%20Slush%20Fund%20Amid%20Aid%20Cuts&src=trend_click" target="_blank">Musk Calls USAID a Bill Gates Slush Fund Amid Aid Cuts</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>马斯克炮轰美国国际开发署为比尔·盖茨的“垃圾基金”，批评削减援助预算，引发860万讨论。</div>
+<br/><small>860,000 posts • Updated: 2 days ago</small>
+</li>
+</ol>
+<h3>📂 AI · Sports</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Rashford%20Back%20in%20Training%20Boosts%20United%20Before%20Leipzig%20Clash&src=trend_click" target="_blank">Rashford Back in Training Boosts United Before Leipzig Clash</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>曼联前锋拉什福德回归训练，为即将到来的莱比锡对决注入强心剂。</div>
+<br/><small>61,000 posts • Updated: 1 day ago</small>
 </li>
 </ol>
 <h3>📂 Politics · Trending</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=Hegseth&src=trend_click&pc=true&vertical=trends" target="_blank">Hegseth</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美国政治人物Hegseth引发热议，关注其政治立场及对社会的影响。</div>
-<br/><small>52,900 posts</small>
+<strong><a href="https://x.com/search?q=%22Oval+Office%22&src=trend_click&pc=true&vertical=trends" target="_blank">Oval Office</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Oval Office话题热议：白宫内部政治风云，影响美政策走向，关注持续升温。</div>
+<br/><small>18,200 posts</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=Greenland&src=trend_click&pc=true&vertical=trends" target="_blank">Greenland</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Greenland 政治话题持续升温，国际关注北极地区权益争夺，全球气候变化影响加剧。</div>
-<br/><small>197 posts</small>
+<strong><a href="https://x.com/search?q=%22New+York+City%22&src=trend_click&pc=true&vertical=trends" target="_blank">New York City</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>纽约政治风云再起，民众热议政策动向，影响深远。</div>
+<br/><small>47,700 posts</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=Hasan&src=trend_click&pc=true&vertical=trends" target="_blank">Hasan</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Hasan引发政治热议，关注焦点转向关键议题，影响广泛。</div>
-<br/><small>221,000 posts</small>
+<strong><a href="https://x.com/search?q=%22Kennedy+Center%22&src=trend_click&pc=true&vertical=trends" target="_blank">Kennedy Center</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>肯尼迪中心政治活动引发热议，影响深远，各界关注。</div>
+<br/><small>31,900 posts</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=%22President+Biden%22&src=trend_click&pc=true&vertical=trends" target="_blank">President Biden</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Biden总统政策引发热议，民众关注政策走向及潜在影响。</div>
-<br/><small>673 posts</small>
+<strong><a href="https://x.com/search?q=Zelensky&src=trend_click&pc=true&vertical=trends" target="_blank">Zelensky</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>乌克兰总统泽连斯基引发热议，关注焦点在于其政治决策及对国际局势的影响。</div>
+<br/><small>51,500 posts</small>
 </li>
 </ol>
 <h3>📂 Technology · Trending</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=%22Anthropic+and+OpenAI%22&src=trend_click&pc=true&vertical=trends" target="_blank">Anthropic and OpenAI</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Anthropic与OpenAI科技对决，AI领域再掀波澜，行业格局或受影响。</div>
-<br/><small>76 posts</small>
+<strong><a href="https://x.com/search?q=%22Gemini+4+Neon%22&src=trend_click&pc=true&vertical=trends" target="_blank">Gemini 4 Neon</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Gemini 4 Neon引领科技新潮流，创新LED技术突破，照亮未来生活新篇章。</div>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=TestFlight&src=trend_click&pc=true&vertical=trends" target="_blank">TestFlight</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#TestFlight发布新功能，便捷应用测试体验升级，开发者与用户互动加速，推动科技发展新趋势。</div>
+<strong><a href="https://x.com/search?q=%22Apple+Silicon%22&src=trend_click&pc=true&vertical=trends" target="_blank">Apple Silicon</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#AppleSilicon 引爆科技圈热议，苹果自研芯片引领行业变革，性能革新或将重塑PC市场格局。</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Notion&src=trend_click&pc=true&vertical=trends" target="_blank">Notion</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Notion 科技趋势持续发酵，高效协同办公工具引领创新潮流，421次热议见证其影响力。</div>
+<br/><small>421 posts</small>
 </li>
 </ol>
-<h3>📂 Trending in Japan</h3>
+<h3>📂 Trending</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=%E4%B8%8D%E8%A6%81%E4%B8%8D%E6%80%A5%E3%81%AE%E5%A4%96%E5%87%BA&src=trend_click&pc=true&vertical=trends" target="_blank">不要不急の外出</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>“#不要不急の外出# 现在流行日本新词，倡导不急不躁外出，提醒人们珍惜生活，享受每一步。”</div>
+<strong><a href="https://x.com/search?q=AVENGERS%3A%20DOOMSDAY&src=trend_click" target="_blank">AVENGERS: DOOMSDAY</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《复仇者联盟：末日》上映，超级英雄集结对抗末日危机，全球观众期待见证史诗级战斗！</div>
+</li>
+</ol>
+<h3>📂 Trending in Hong Kong SAR China</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Escrow&src=trend_click&pc=true&vertical=trends" target="_blank">Escrow</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>香港热议“Escrow”模式，保障交易安全，或成电商新趋势。</div>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=%E3%83%A1%E3%82%B7%E3%82%A2%E3%82%AC%E3%83%AC%E3%82%A4%E3%83%89&src=trend_click&pc=true&vertical=trends" target="_blank">メシアガレイド</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《梅西亚·加莱德》日本新番动画引发热议，奇幻题材点燃粉丝热情，或成新一代爆款。</div>
+<strong><a href="https://x.com/search?q=Xiamen&src=trend_click&pc=true&vertical=trends" target="_blank">Xiamen</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>厦门成为香港热议话题，两岸文化交流盛地，经济发展潜力无限。</div>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=%E3%82%AD%E3%82%AD%E3%82%B3%E3%83%88&src=trend_click&pc=true&vertical=trends" target="_blank">キキコト</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>“日本热门话题#キキコト，探讨日常生活中的小确幸，传递积极生活态度。”</div>
+<strong><a href="https://x.com/search?q=Hardware&src=trend_click&pc=true&vertical=trends" target="_blank">Hardware</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>香港热议：科技硬件创新风潮兴起，本土品牌崛起，引领未来智能生活新潮流。</div>
 </li>
+</ol>
+<h3>📂 Video game genres · Trending</h3>
+<ol>
 <li>
-<strong><a href="https://x.com/search?q=%E5%9C%9F%E7%A0%82%E9%99%8D%E3%82%8A&src=trend_click&pc=true&vertical=trends" target="_blank">土砂降り</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>日本多地遭遇罕见土砂流灾害，引发关注与哀悼，警惕自然灾害频发。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=%23%E8%AA%BF%E8%89%B2%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC&src=trend_click&pc=true&vertical=trends" target="_blank">#調色マスター</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#調色マスター，日本热门话题，揭秘色彩搭配大师，引领潮流色彩趋势，影响时尚界。</div>
+<strong><a href="https://x.com/search?q=%23GenshinImpact&src=trend_click&pc=true&vertical=trends" target="_blank">#GenshinImpact</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《原神》突破次元，掀起国风冒险热潮，探索元素世界，定义开放世界新体验。</div>
 </li>
 </ol>
 <hr/>
-<p><small>Generated at 2026-12-06 11:07 Beijing Time (UTC+8)</small></p>
+<p><small>Generated at 2026-12-08 15:30 Beijing Time (UTC+8)</small></p>
 <p><small>AI summaries generated using ZhipuAI GLM-4-Flash model</small></p>]]></content:encoded>
-      <guid isPermaLink="false">x-trending-digest-2026-12-06</guid>
+      <guid isPermaLink="false">x-trending-digest-2026-12-08</guid>
       <category>Daily Digest</category>
-      <pubDate>Sun, 06 Dec 2026 03:07:15 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 07:30:29 +0000</pubDate>
     </item>
     <item>
       <title>X Trending Topics - 2026-12-07</title>
       <link>https://x.com/explore</link>
-      <description>Daily digest of 20 trending topics from X (Twitter)</description>
+      <description>X Trending Topics - 2026-12-07 — 20 trending topics from X (Twitter)</description>
       <content:encoded><![CDATA[<h2>📊 X Trending Topics - 2026-12-07</h2>
 <p><strong>Total trending topics:</strong> 20</p>
 <p><em>🤖 AI-enhanced with Chinese summaries powered by ZhipuAI GLM-4</em></p>
@@ -798,139 +390,530 @@
       <pubDate>Mon, 07 Dec 2026 03:13:42 +0000</pubDate>
     </item>
     <item>
-      <title>X Trending Topics - 2026-12-08</title>
+      <title>X Trending Topics - 2026-12-06</title>
       <link>https://x.com/explore</link>
-      <description>Daily digest of 20 trending topics from X (Twitter)</description>
-      <content:encoded><![CDATA[<h2>📊 X Trending Topics - 2026-12-08</h2>
+      <description>X Trending Topics - 2026-12-06 — 20 trending topics from X (Twitter)</description>
+      <content:encoded><![CDATA[<h2>📊 X Trending Topics - 2026-12-06</h2>
 <p><strong>Total trending topics:</strong> 20</p>
 <p><em>🤖 AI-enhanced with Chinese summaries powered by ZhipuAI GLM-4</em></p>
 <hr/>
 <h3>📂 AI · Entertainment</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=Rocksteady%20Artist%27s%20Jungle%20Castle%20Image%20Sparks%20Uncharted%20Mix-Up&src=trend_click" target="_blank">Rocksteady Artist's Jungle Castle Image Sparks Uncharted Mix-Up</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《无主之地》艺术家Rocksteady的丛林城堡图引发混淆，AI娱乐界热议。</div>
-<br/><small>623 posts</small>
+<strong><a href="https://x.com/search?q=GTA%206%20Player%20Pits%20Tiger%20Against%20Crocodile%20in%20Wild%20Encounter&src=trend_click" target="_blank">GTA 6 Player Pits Tiger Against Crocodile in Wild Encounter</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>GTA6玩家激战猛虎鳄鱼，野生对决引爆AI娱乐新潮流。</div>
+<br/><small>6,900 posts • Updated: 13 hours ago</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Fortnite%20Infinite%20Season%20Launches%20with%20Crashes%20and%20Queues&src=trend_click" target="_blank">Fortnite Infinite Season Launches with Crashes and Queues</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《堡垒之夜》无限赛季发布遇崩溃与排队，玩家体验受影响，热议不断。</div>
+<br/><small>4,300 posts</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Fortnite%20Adds%20Shakira%20Skin%20and%20Upgraded%20Battle%20Pass%20Visuals%20in%20Infinite%20Season%201&src=trend_click" target="_blank">Fortnite Adds Shakira Skin and Upgraded Battle Pass Visuals in Infinite Season 1</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《堡垒之夜》推出 Shakira 限定皮肤及升级版通行证视觉，无限赛季1引热议，AI娱乐新风向。</div>
+<br/><small>3,600 posts</small>
 </li>
 </ol>
 <h3>📂 AI · News</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=Brooklyn%20Chef%27s%20Killing%20Leads%20to%20Upgraded%20Murder%20Charges%20for%20Teens&src=trend_click" target="_blank">Brooklyn Chef's Killing Leads to Upgraded Murder Charges for Teens</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>布鲁克林厨师遇害，青少年升级谋杀指控，引发社会关注。</div>
-<br/><small>260,000 posts • Updated: 20 hours ago</small>
+<strong><a href="https://x.com/search?q=Chinese%20Immigrant%20Chef%20Dies%20After%20Brooklyn%20Subway%20Beating%20by%20Teens&src=trend_click" target="_blank">Chinese Immigrant Chef Dies After Brooklyn Subway Beating by Teens</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>布鲁克林地铁青少年暴力致华裔厨师死亡，引发社会关注与反思。</div>
+<br/><small>733,000 posts • Updated: 2 days ago</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=Thousands%20March%20Over%20Brooklyn%20Bridge%20for%20Slain%20Chef%20Jacky%20Liang&src=trend_click" target="_blank">Thousands March Over Brooklyn Bridge for Slain Chef Jacky Liang</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>万人齐集布鲁克林大桥悼念被刺厨师李江，引发社会广泛关注与反思。</div>
-<br/><small>2,100,000 posts • Updated: 2 days ago</small>
+<strong><a href="https://x.com/search?q=Google%27s%20Gemini%204%20Neon%20Surges%20with%20100%20Trillion%20Tokens%20Processed&src=trend_click" target="_blank">Google's Gemini 4 Neon Surges with 100 Trillion Tokens Processed</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>谷歌Gemini 4神经网络处理超万亿tokens，AI技术突破再升级，热议量达3.6万。</div>
+<br/><small>36,000 posts • Updated: 1 day ago</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=Xbox%20Speeds%20Up%20Signups%20with%20Google%20and%20Apple%20Logins&src=trend_click" target="_blank">Xbox Speeds Up Signups with Google and Apple Logins</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Xbox携手谷歌、苹果加速注册，简化登录流程，提升用户体验，或推动游戏行业数字化转型。</div>
-<br/><small>4,600 posts • Updated: 14 hours ago</small>
+<strong><a href="https://x.com/search?q=Bitcoin%20Drops%20Below%20%2442%2C000%20on%20AI%20Crypto%20Threat%20Fears&src=trend_click" target="_blank">Bitcoin Drops Below $42,000 on AI Crypto Threat Fears</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>比特币跌破4.2万美元，AI加密货币威胁担忧加剧，市场波动引发热议。</div>
+<br/><small>371,000 posts • Updated: 1 day ago</small>
 </li>
 <li>
 <strong><a href="https://x.com/search?q=U.S.%20Army%20Executes%20Fort%20Hood%20Shooter%20Nidal%20Hasan%20by%20Firing%20Squad&src=trend_click" target="_blank">U.S. Army Executes Fort Hood Shooter Nidal Hasan by Firing Squad</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美军通过枪决方式处决福特胡德枪击案凶手哈桑，引发广泛讨论。</div>
-<br/><small>1,000,000 posts • Updated: 2 days ago</small>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美军以枪决方式处决弗ort Hood枪击案凶手哈桑，引发广泛讨论。</div>
+<br/><small>537,000 posts • Updated: 8 hours ago</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=Judge%20Blocks%20Further%20Release%20of%20USAID%20Files%20Amid%20Privacy%20Concerns&src=trend_click" target="_blank">Judge Blocks Further Release of USAID Files Amid Privacy Concerns</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美国法官叫停进一步公开USAID文件，引发隐私担忧，热议量达38.3万。</div>
-<br/><small>383,000 posts • Updated: 18 hours ago</small>
-</li>
-</ol>
-<h3>📂 AI · Other</h3>
-<ol>
-<li>
-<strong><a href="https://x.com/search?q=Musk%20Calls%20USAID%20a%20Bill%20Gates%20Slush%20Fund%20Amid%20Aid%20Cuts&src=trend_click" target="_blank">Musk Calls USAID a Bill Gates Slush Fund Amid Aid Cuts</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>马斯克炮轰美国国际开发署为比尔·盖茨的“垃圾基金”，批评削减援助预算，引发860万讨论。</div>
-<br/><small>860,000 posts • Updated: 2 days ago</small>
+<strong><a href="https://x.com/search?q=Thousands%20March%20Over%20Brooklyn%20Bridge%20for%20Slain%20Chinese%20Immigrant%20Chef&src=trend_click" target="_blank">Thousands March Over Brooklyn Bridge for Slain Chinese Immigrant Chef</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>数千民众穿越布鲁克林大桥悼念被杀中国移民厨师，引发社会关注与反思。</div>
+<br/><small>332,000 posts • Updated: 11 hours ago</small>
 </li>
 </ol>
-<h3>📂 AI · Sports</h3>
+<h3>📂 Entertainment · Trending</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=Rashford%20Back%20in%20Training%20Boosts%20United%20Before%20Leipzig%20Clash&src=trend_click" target="_blank">Rashford Back in Training Boosts United Before Leipzig Clash</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>曼联前锋拉什福德回归训练，为即将到来的莱比锡对决注入强心剂。</div>
-<br/><small>61,000 posts • Updated: 1 day ago</small>
+<strong><a href="https://x.com/search?q=%E3%82%AA%E3%83%A1%E3%82%AC%E3%83%9B%E3%83%BC%E3%83%B3&src=trend_click&pc=true&vertical=trends" target="_blank">オメガホーン</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《奥米茄·霍恩》电影热议，科幻新宠引发观影热潮，或将引领娱乐潮流。</div>
 </li>
 </ol>
 <h3>📂 Politics · Trending</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=%22Oval+Office%22&src=trend_click&pc=true&vertical=trends" target="_blank">Oval Office</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Oval Office话题热议：白宫内部政治风云，影响美政策走向，关注持续升温。</div>
-<br/><small>18,200 posts</small>
+<strong><a href="https://x.com/search?q=Hegseth&src=trend_click&pc=true&vertical=trends" target="_blank">Hegseth</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美国政治人物Hegseth引发热议，关注其政治立场及对社会的影响。</div>
+<br/><small>52,900 posts</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=%22New+York+City%22&src=trend_click&pc=true&vertical=trends" target="_blank">New York City</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>纽约政治风云再起，民众热议政策动向，影响深远。</div>
-<br/><small>47,700 posts</small>
+<strong><a href="https://x.com/search?q=Greenland&src=trend_click&pc=true&vertical=trends" target="_blank">Greenland</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Greenland 政治话题持续升温，国际关注北极地区权益争夺，全球气候变化影响加剧。</div>
+<br/><small>197 posts</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=%22Kennedy+Center%22&src=trend_click&pc=true&vertical=trends" target="_blank">Kennedy Center</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>肯尼迪中心政治活动引发热议，影响深远，各界关注。</div>
-<br/><small>31,900 posts</small>
+<strong><a href="https://x.com/search?q=Hasan&src=trend_click&pc=true&vertical=trends" target="_blank">Hasan</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Hasan引发政治热议，关注焦点转向关键议题，影响广泛。</div>
+<br/><small>221,000 posts</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=Zelensky&src=trend_click&pc=true&vertical=trends" target="_blank">Zelensky</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>乌克兰总统泽连斯基引发热议，关注焦点在于其政治决策及对国际局势的影响。</div>
-<br/><small>51,500 posts</small>
+<strong><a href="https://x.com/search?q=%22President+Biden%22&src=trend_click&pc=true&vertical=trends" target="_blank">President Biden</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Biden总统政策引发热议，民众关注政策走向及潜在影响。</div>
+<br/><small>673 posts</small>
 </li>
 </ol>
 <h3>📂 Technology · Trending</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=%22Gemini+4+Neon%22&src=trend_click&pc=true&vertical=trends" target="_blank">Gemini 4 Neon</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Gemini 4 Neon引领科技新潮流，创新LED技术突破，照亮未来生活新篇章。</div>
+<strong><a href="https://x.com/search?q=%22Anthropic+and+OpenAI%22&src=trend_click&pc=true&vertical=trends" target="_blank">Anthropic and OpenAI</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Anthropic与OpenAI科技对决，AI领域再掀波澜，行业格局或受影响。</div>
+<br/><small>76 posts</small>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=%22Apple+Silicon%22&src=trend_click&pc=true&vertical=trends" target="_blank">Apple Silicon</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#AppleSilicon 引爆科技圈热议，苹果自研芯片引领行业变革，性能革新或将重塑PC市场格局。</div>
+<strong><a href="https://x.com/search?q=TestFlight&src=trend_click&pc=true&vertical=trends" target="_blank">TestFlight</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#TestFlight发布新功能，便捷应用测试体验升级，开发者与用户互动加速，推动科技发展新趋势。</div>
+</li>
+</ol>
+<h3>📂 Trending in Japan</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=%E4%B8%8D%E8%A6%81%E4%B8%8D%E6%80%A5%E3%81%AE%E5%A4%96%E5%87%BA&src=trend_click&pc=true&vertical=trends" target="_blank">不要不急の外出</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>“#不要不急の外出# 现在流行日本新词，倡导不急不躁外出，提醒人们珍惜生活，享受每一步。”</div>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=Notion&src=trend_click&pc=true&vertical=trends" target="_blank">Notion</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Notion 科技趋势持续发酵，高效协同办公工具引领创新潮流，421次热议见证其影响力。</div>
-<br/><small>421 posts</small>
+<strong><a href="https://x.com/search?q=%E3%83%A1%E3%82%B7%E3%82%A2%E3%82%AC%E3%83%AC%E3%82%A4%E3%83%89&src=trend_click&pc=true&vertical=trends" target="_blank">メシアガレイド</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《梅西亚·加莱德》日本新番动画引发热议，奇幻题材点燃粉丝热情，或成新一代爆款。</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=%E3%82%AD%E3%82%AD%E3%82%B3%E3%83%88&src=trend_click&pc=true&vertical=trends" target="_blank">キキコト</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>“日本热门话题#キキコト，探讨日常生活中的小确幸，传递积极生活态度。”</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=%E5%9C%9F%E7%A0%82%E9%99%8D%E3%82%8A&src=trend_click&pc=true&vertical=trends" target="_blank">土砂降り</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>日本多地遭遇罕见土砂流灾害，引发关注与哀悼，警惕自然灾害频发。</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=%23%E8%AA%BF%E8%89%B2%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC&src=trend_click&pc=true&vertical=trends" target="_blank">#調色マスター</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#調色マスター，日本热门话题，揭秘色彩搭配大师，引领潮流色彩趋势，影响时尚界。</div>
+</li>
+</ol>
+<hr/>
+<p><small>Generated at 2026-12-06 11:07 Beijing Time (UTC+8)</small></p>
+<p><small>AI summaries generated using ZhipuAI GLM-4-Flash model</small></p>]]></content:encoded>
+      <guid isPermaLink="false">x-trending-digest-2026-12-06</guid>
+      <category>Daily Digest</category>
+      <pubDate>Sun, 06 Dec 2026 03:07:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>X Trending Topics - 2026-12-05</title>
+      <link>https://x.com/explore</link>
+      <description>X Trending Topics - 2026-12-05 — 20 trending topics from X (Twitter)</description>
+      <content:encoded><![CDATA[<h2>📊 X Trending Topics - 2026-12-05</h2>
+<p><strong>Total trending topics:</strong> 20</p>
+<p><em>🤖 AI-enhanced with Chinese summaries powered by ZhipuAI GLM-4</em></p>
+<hr/>
+<h3>📂 AI · Entertainment</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=GTA%20VI%20Delights%20Players%20with%20Hidden%20Finds%20and%20Music%20Surprises%20Two%20Weeks%20In&src=trend_click" target="_blank">GTA VI Delights Players with Hidden Finds and Music Surprises Two Weeks In</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《GTA VI》两周惊喜不断，玩家发掘隐藏宝藏，音乐惊喜连连，游戏体验再升级。</div>
+<br/><small>71,000 posts • Updated: 1 day ago</small>
+</li>
+</ol>
+<h3>📂 AI · News</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Bitcoin%20Drops%20Below%20%2442%2C000%20on%20AI%20Crypto%20Threat%20Fears&src=trend_click" target="_blank">Bitcoin Drops Below $42,000 on AI Crypto Threat Fears</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>比特币跌破4.2万美元，AI加密货币威胁引发担忧，市场波动加剧。</div>
+<br/><small>176,000 posts • Updated: 11 hours ago</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=U.S.%20F-16%20Downs%20Near%20Strait%20of%20Hormuz%2C%20Pilot%20Rescued%20Safely&src=trend_click" target="_blank">U.S. F-16 Downs Near Strait of Hormuz, Pilot Rescued Safely</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美国F-16战机在霍尔木兹海峡附近坠毁，飞行员安全获救，引发关注。</div>
+<br/><small>51,000 posts • Updated: 4 hours ago</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Chinese%20Immigrant%20Chef%20Dies%20After%20Brooklyn%20Subway%20Beating%20by%20Teens&src=trend_click" target="_blank">Chinese Immigrant Chef Dies After Brooklyn Subway Beating by Teens</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>纽约布鲁克林华裔厨师遭青少年暴打不幸身亡，引发社会关注，移民权益和安全问题再成焦点。</div>
+<br/><small>214,000 posts • Updated: 1 day ago</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=John%20Bolton%20Sentenced%20to%20Six%20Months%20for%20Retaining%20Classified%20Documents&src=trend_click" target="_blank">John Bolton Sentenced to Six Months for Retaining Classified Documents</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>前美国国家安全顾问约翰·博尔顿因保留机密文件被判六个月监禁，引发安全与隐私争议。</div>
+<br/><small>132,000 posts • Updated: 1 day ago</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Supreme%20Court%20Clears%20Path%20for%20Fort%20Hood%20Shooter%20Nidal%20Hasan%27s%20Execution&src=trend_click" target="_blank">Supreme Court Clears Path for Fort Hood Shooter Nidal Hasan's Execution</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>最高法院批准哈桑凶手执行死刑，引发社会关注与讨论。</div>
+<br/><small>114,000 posts • Updated: 1 day ago</small>
+</li>
+</ol>
+<h3>📂 AI · Other</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Naughty%20Dog%20Celebrates%2025%20Years%20of%20Jak%20and%20Daxter%20with%20Free%20PS5%20Goodies&src=trend_click" target="_blank">Naughty Dog Celebrates 25 Years of Jak and Daxter with Free PS5 Goodies</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《顽皮狗庆祝《杰克与达克斯特》系列25周年，免费送PS5周边大礼，玩家狂欢！#AI #其他 #游戏 #免费福利</div>
+<br/><small>8,500 posts • Updated: 1 day ago</small>
+</li>
+</ol>
+<h3>📂 Business & finance · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Quantum&src=trend_click&pc=true&vertical=trends" target="_blank">Quantum</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>量子科技浪潮来袭，金融界掀起创新风潮，未来投资新宠，变革在即。</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=P-256&src=trend_click&pc=true&vertical=trends" target="_blank">P-256</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>P-256加密技术引发热议，金融安全升级，行业变革在即。</div>
+<br/><small>415 posts</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=%22Bill+Gates%22&src=trend_click&pc=true&vertical=trends" target="_blank">Bill Gates</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>“比尔·盖茨最新商业动态引发热议，科技巨头影响力再受关注。”</div>
+<br/><small>34,500 posts</small>
+</li>
+</ol>
+<h3>📂 Entertainment · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=%22Secret+Wars%22&src=trend_click&pc=true&vertical=trends" target="_blank">Secret Wars</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《秘密战争》热潮来袭，娱乐盛宴引发热议，悬疑剧情引发全民猜测，谁能揭开神秘面纱？</div>
+</li>
+</ol>
+<h3>📂 Gaming · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=%22Naughty+Dog%22&src=trend_click&pc=true&vertical=trends" target="_blank">Naughty Dog</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《塞尔达传说》制作者Naughty Dog新作品热议，或将引领游戏行业新潮流。</div>
+</li>
+</ol>
+<h3>📂 Politics · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=%22Orange+County%22&src=trend_click&pc=true&vertical=trends" target="_blank">Orange County</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>橙县政治风云再起，地方选举引发关注，政策变动影响深远。</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Huang&src=trend_click&pc=true&vertical=trends" target="_blank">Huang</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>黄热持续升温，政治议题引发广泛讨论，影响未来政策走向。</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=%22President+Biden%22&src=trend_click&pc=true&vertical=trends" target="_blank">President Biden</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>拜登总统最新政策引发热议，民众关注其影响及未来走向。</div>
+<br/><small>775 posts</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Reagan&src=trend_click&pc=true&vertical=trends" target="_blank">Reagan</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Reagan 政治话题持续发酵，29,000人热议其政策影响，探讨其政治遗产与当代启示。</div>
+<br/><small>29,000 posts</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Mar-a-Lago&src=trend_click&pc=true&vertical=trends" target="_blank">Mar-a-Lago</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>“特朗普豪宅Mar-a-Lago成政治焦点，引发热议，关注其可能的政治影响。”</div>
+<br/><small>265 posts</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Bolton&src=trend_click&pc=true&vertical=trends" target="_blank">Bolton</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>英国前外交大臣鲍尔顿引发热议，政坛风云再起，其言论影响国际关系走向。</div>
+<br/><small>91,400 posts</small>
+</li>
+</ol>
+<h3>📂 Sports · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=%22The+GOAT%22&src=trend_click&pc=true&vertical=trends" target="_blank">The GOAT</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>探寻体育史上最伟大运动员，#TheGOAT#引发全球热议，谁将永载史册？</div>
 </li>
 </ol>
 <h3>📂 Trending</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=AVENGERS%3A%20DOOMSDAY&src=trend_click" target="_blank">AVENGERS: DOOMSDAY</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《复仇者联盟：末日》上映，超级英雄集结对抗末日危机，全球观众期待见证史诗级战斗！</div>
+<strong><a href="https://x.com/search?q=Ray%20Gunn&src=trend_click" target="_blank">Ray Gunn</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#RayGunn 引爆热议，神秘科技巨头浮出水面，未来科技发展走向再引关注。</div>
+</li>
+</ol>
+<hr/>
+<p><small>Generated at 2026-12-05 11:30 Beijing Time (UTC+8)</small></p>
+<p><small>AI summaries generated using ZhipuAI GLM-4-Flash model</small></p>]]></content:encoded>
+      <guid isPermaLink="false">x-trending-digest-2026-12-05</guid>
+      <category>Daily Digest</category>
+      <pubDate>Sat, 05 Dec 2026 03:30:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>X Trending Topics - 2026-12-04</title>
+      <link>https://x.com/explore</link>
+      <description>X Trending Topics - 2026-12-04 — 20 trending topics from X (Twitter)</description>
+      <content:encoded><![CDATA[<h2>📊 X Trending Topics - 2026-12-04</h2>
+<p><strong>Total trending topics:</strong> 20</p>
+<p><em>🤖 AI-enhanced with Chinese summaries powered by ZhipuAI GLM-4</em></p>
+<hr/>
+<h3>📂 AI · Entertainment</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Rockstar%20Launches%20GTA%20VI%20Merch%20Wave%20with%20Vice%20City%20Manatees%20Gear&src=trend_click" target="_blank">Rockstar Launches GTA VI Merch Wave with Vice City Manatees Gear</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《GTA VI》周边商品大潮启动，副城海牛装备抢眼，游戏热潮席卷娱乐界。</div>
+<br/><small>23,000 posts • Updated: 16 hours ago</small>
+</li>
+</ol>
+<h3>📂 AI · News</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Nvidia%20CEO%20Huang%20Grilled%20in%20Senate%20on%20China%20Chips%20and%20Affair&src=trend_click" target="_blank">Nvidia CEO Huang Grilled in Senate on China Chips and Affair</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Nvidia CEO黄仁勋在参议院受质询，关于中国芯片和丑闻，引发关注。</div>
+<br/><small>658,000 posts • Updated: 13 hours ago</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=NVIDIA%20CEO%20Huang%20Grilled%20by%20Senators%20on%20China%20Chip%20Sales&src=trend_click" target="_blank">NVIDIA CEO Huang Grilled by Senators on China Chip Sales</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>NVIDIA CEO黄仁勋受议员质询中国芯片销售，引发关注。中美科技竞争升级，AI产业受影响。</div>
+<br/><small>601,000 posts • Updated: 2 days ago</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Activision%20Hands%20Halo%20to%20New%20Studio%20Methodical%20Games&src=trend_click" target="_blank">Activision Hands Halo to New Studio Methodical Games</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《使命召唤》系列交由新工作室Methodical Games接手，AI技术或成游戏新亮点，业界影响备受关注。</div>
+<br/><small>42,000 posts • Updated: 2 days ago</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Tech%20Giants%20and%20U.S.%20Officials%20Urge%20Quick%20Shift%20to%20Post-Quantum%20Internet%20Encryption&src=trend_click" target="_blank">Tech Giants and U.S. Officials Urge Quick Shift to Post-Quantum Internet Encryption</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>科技巨头与美官员呼吁加速转向后量子互联网加密，保障网络安全。</div>
+<br/><small>595,000 posts • Updated: 3 days ago</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Twitch%20CEO%20Dan%20Clancy%20Steps%20Down%2C%20Stephen%20Gillett%20Takes%20Over&src=trend_click" target="_blank">Twitch CEO Dan Clancy Steps Down, Stephen Gillett Takes Over</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Twitch CEO丹·克拉克辞职，斯蒂芬·吉莱特接任，AI领域关注新领导层带来的变革与影响。</div>
+<br/><small>149,000 posts • Updated: 1 day ago</small>
+</li>
+</ol>
+<h3>📂 Business & finance · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Nasdaq&src=trend_click&pc=true&vertical=trends" target="_blank">Nasdaq</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Nasdaq 暴涨引发市场关注，科技股领涨，预示着全球经济复苏趋势。投资者情绪高涨，潜在影响深远。</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=%23Bitcoin&src=trend_click&pc=true&vertical=trends" target="_blank">#Bitcoin</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Bitcoin 现货价格飙升，加密货币市场热度不减，投资者关注其未来走势及潜在商机。</div>
+<br/><small>22,200 posts</small>
+</li>
+</ol>
+<h3>📂 Music · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Wizkid&src=trend_click&pc=true&vertical=trends" target="_blank">Wizkid</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Wizkid音乐热潮席卷全球，非洲天籁之声引领潮流，影响力持续发酵。</div>
+</li>
+</ol>
+<h3>📂 Politics · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Taiwan&src=trend_click&pc=true&vertical=trends" target="_blank">Taiwan</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>台湾政治局势紧张，两岸关系引发关注，影响地区稳定与和平。</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Syria&src=trend_click&pc=true&vertical=trends" target="_blank">Syria</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>叙利亚政治局势引发热议，国际社会关注焦点，和平进程备受关注。</div>
+<br/><small>17,800 posts</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Warren&src=trend_click&pc=true&vertical=trends" target="_blank">Warren</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美国政治人物Warren成为热门话题，其政治立场和政策主张引发广泛讨论，影响力持续扩大。</div>
+<br/><small>195,000 posts</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Treason&src=trend_click&pc=true&vertical=trends" target="_blank">Treason</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>揭秘政治阴谋，热议叛国事件，影响深远。</div>
+<br/><small>39,100 posts</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Louisiana&src=trend_click&pc=true&vertical=trends" target="_blank">Louisiana</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>路易斯安那州政治动态引发热议，13,900讨论量聚焦政策走向与民众关切。</div>
+<br/><small>13,900 posts</small>
+</li>
+</ol>
+<h3>📂 Technology · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Java&src=trend_click&pc=true&vertical=trends" target="_blank">Java</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Java编程语言持续升温，开发者热议性能优化与未来趋势，技术革新影响深远。</div>
+<br/><small>913 posts</small>
+</li>
+</ol>
+<h3>📂 Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Ray%20Gunn&src=trend_click" target="_blank">Ray Gunn</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Ray Gunn成为科技圈新宠，创新科技引领未来，探讨其影响与潜在变革。</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=%23TheGameAwards&src=trend_click&pc=true&vertical=trends" target="_blank">#TheGameAwards</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#TheGameAwards 游戏界奥斯卡落幕，年度最佳游戏揭晓，创新与经典同台竞技，引领行业新风向。</div>
 </li>
 </ol>
 <h3>📂 Trending in Hong Kong SAR China</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=Escrow&src=trend_click&pc=true&vertical=trends" target="_blank">Escrow</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>香港热议“Escrow”模式，保障交易安全，或成电商新趋势。</div>
+<strong><a href="https://x.com/search?q=hangzhou&src=trend_click&pc=true&vertical=trends" target="_blank">hangzhou</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>杭州，中国香港热议焦点，千年古都焕新颜，科技与历史交融，经济与文化共荣。</div>
 </li>
 <li>
-<strong><a href="https://x.com/search?q=Xiamen&src=trend_click&pc=true&vertical=trends" target="_blank">Xiamen</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>厦门成为香港热议话题，两岸文化交流盛地，经济发展潜力无限。</div>
-</li>
-<li>
-<strong><a href="https://x.com/search?q=Hardware&src=trend_click&pc=true&vertical=trends" target="_blank">Hardware</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>香港热议：科技硬件创新风潮兴起，本土品牌崛起，引领未来智能生活新潮流。</div>
+<strong><a href="https://x.com/search?q=%22New+York%22&src=trend_click&pc=true&vertical=trends" target="_blank">New York</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>纽约话题在港热议，时尚、文化、商业交汇，影响香港潮流与生活。</div>
 </li>
 </ol>
-<h3>📂 Video game genres · Trending</h3>
+<h3>📂 UK national news · Trending</h3>
 <ol>
 <li>
-<strong><a href="https://x.com/search?q=%23GenshinImpact&src=trend_click&pc=true&vertical=trends" target="_blank">#GenshinImpact</a></strong>
-<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《原神》突破次元，掀起国风冒险热潮，探索元素世界，定义开放世界新体验。</div>
+<strong><a href="https://x.com/search?q=Meghan&src=trend_click&pc=true&vertical=trends" target="_blank">Meghan</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>梅根英国王室生活引发热议，影响深远，民众关注度高。</div>
+<br/><small>15,300 posts</small>
 </li>
 </ol>
 <hr/>
-<p><small>Generated at 2026-12-08 15:30 Beijing Time (UTC+8)</small></p>
+<p><small>Generated at 2026-12-04 18:59 Beijing Time (UTC+8)</small></p>
 <p><small>AI summaries generated using ZhipuAI GLM-4-Flash model</small></p>]]></content:encoded>
-      <guid isPermaLink="false">x-trending-digest-2026-12-08</guid>
+      <guid isPermaLink="false">x-trending-digest-2026-12-04</guid>
       <category>Daily Digest</category>
-      <pubDate>Tue, 08 Dec 2026 07:30:29 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 10:59:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>X Trending Topics - 2026-12-03</title>
+      <link>https://x.com/explore</link>
+      <description>X Trending Topics - 2026-12-03 — 20 trending topics from X (Twitter)</description>
+      <content:encoded><![CDATA[<h2>📊 X Trending Topics - 2026-12-03</h2>
+<p><strong>Total trending topics:</strong> 20</p>
+<p><em>🤖 AI-enhanced with Chinese summaries powered by ZhipuAI GLM-4</em></p>
+<hr/>
+<h3>📂 AI · Entertainment</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Iron%20Man%20Game%20Trailer%20Drops%20Tomorrow%20After%20Teaser%20Reveal&src=trend_click" target="_blank">Iron Man Game Trailer Drops Tomorrow After Teaser Reveal</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《钢铁侠游戏预告片明日发布，今日提前揭晓，AI娱乐盛宴即将开启，玩家期待值爆表！</div>
+<br/><small>4,400 posts</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Agent%20Spider%20Swings%20into%20Invincible%20VS%20with%20Brutal%20Gwen%20Stacy%20Nod&src=trend_click" target="_blank">Agent Spider Swings into Invincible VS with Brutal Gwen Stacy Nod</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>蜘蛛侠大战无敌，与残酷的格温·斯黛西对决，AI娱乐新高峰，热议18,000次！</div>
+<br/><small>18,000 posts • Updated: 1 day ago</small>
+</li>
+</ol>
+<h3>📂 AI · News</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Fortnite%20Launches%20on%20Linux%20via%20Proton%20Beta&src=trend_click" target="_blank">Fortnite Launches on Linux via Proton Beta</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《堡垒之夜》Linux版通过Proton Beta登陆，AI助力游戏跨平台，开启新纪元，热议量超5500。</div>
+<br/><small>5,500 posts • Updated: 3 hours ago</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Warren%20Buffett%20Dies%20at%2096%2C%20Leaving%20Vast%20Legacy%20of%20Wisdom%20and%20Giving&src=trend_click" target="_blank">Warren Buffett Dies at 96, Leaving Vast Legacy of Wisdom and Giving</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>股神巴菲特逝世，享年96岁，留下智慧财富与慈善遗产，影响深远。</div>
+<br/><small>102,000 posts • Updated: 9 hours ago</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Israeli%20Settlers%20Allegedly%20Torch%20West%20Bank%20Churches%20in%20Taybeh%20and%20Aboud&src=trend_click" target="_blank">Israeli Settlers Allegedly Torch West Bank Churches in Taybeh and Aboud</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>以军定居者涉嫌在太贝和亚布德纵火烧西岸教堂，引发国际关注。</div>
+<br/><small>422,000 posts • Updated: 1 day ago</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Jeff%20Bezos%20Unveils%20Amazon%20Ergo%20Open-Weights%20AI%20Model&src=trend_click" target="_blank">Jeff Bezos Unveils Amazon Ergo Open-Weights AI Model</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>亚马逊CEO贝索斯发布Ergo Open-Weights AI模型，创新AI模型技术，引发行业热议。</div>
+<br/><small>85,000 posts • Updated: 23 hours ago</small>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Nvidia%20CEO%20Huang%20Faces%20Tough%20Questions%20on%20China%20Chips%20and%20Donations%20in%20Marathon%20Hearing&src=trend_click" target="_blank">Nvidia CEO Huang Faces Tough Questions on China Chips and Donations in Marathon Hearing</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Nvidia CEO黄仁勋在马拉松听证会上直面中国芯片和捐款难题，引发225,000次热议，AI产业未来走向备受关注。</div>
+<br/><small>225,000 posts • Updated: 1 day ago</small>
+</li>
+</ol>
+<h3>📂 AI · Sports</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Chelsea%20Face%20Crystal%20Palace%20Hoping%20to%20End%20Three-Game%20Losing%20Streak&src=trend_click" target="_blank">Chelsea Face Crystal Palace Hoping to End Three-Game Losing Streak</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>切尔西迎战水晶宫，力争终结三连败，AI热议焦点，赛果影响两队积分榜排名。</div>
+<br/><small>42,000 posts • Updated: 1 day ago</small>
+</li>
+</ol>
+<h3>📂 Business & finance · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=%22Amazon+Bedrock%22&src=trend_click&pc=true&vertical=trends" target="_blank">Amazon Bedrock</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>亚马逊推出全新AI平台Bedrock，赋能企业创新，引领科技金融新潮流。</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=%22Kimi+K3%22&src=trend_click&pc=true&vertical=trends" target="_blank">Kimi K3</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Kimi K3引领金融科技新潮流，创新支付方式革新消费体验，潜力无限。</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=%22Amazon+Ergo%22&src=trend_click&pc=true&vertical=trends" target="_blank">Amazon Ergo</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>亚马逊推出全新人体工学办公椅“Ergo”，创新设计提升办公体验，或引领办公家具市场新潮流。</div>
+</li>
+</ol>
+<h3>📂 Gaming · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=%22Dan+Houser%22&src=trend_click&pc=true&vertical=trends" target="_blank">Dan Houser</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#DanHouser #游戏产业领军人物 Dan Houser最新动态引发热议，其创新理念将引领游戏行业走向何方？不容错过！</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=%22Early+Access%22&src=trend_click&pc=true&vertical=trends" target="_blank">Early Access</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《早期访问》模式兴起，游戏提前体验潮涌，玩家互动升温，引领行业变革。</div>
+</li>
+</ol>
+<h3>📂 Politics · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=%22JD+Vance%22&src=trend_click&pc=true&vertical=trends" target="_blank">JD Vance</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《美国穷人》作者JD Vance热议，揭示底层社会真相，引燃政治讨论热潮。</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Congress&src=trend_click&pc=true&vertical=trends" target="_blank">Congress</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>美国国会动态引发热议，政治博弈加剧，影响国内外政策走向。</div>
+</li>
+</ol>
+<h3>📂 Technology · Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Codex&src=trend_click&pc=true&vertical=trends" target="_blank">Codex</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>#Codex 科技新篇章，AI编程革命来袭，颠覆传统开发模式，引领未来趋势。</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=TypeScript&src=trend_click&pc=true&vertical=trends" target="_blank">TypeScript</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>TypeScript编程语言热度飙升，助力前端开发效率提升，推动技术革新。</div>
+</li>
+</ol>
+<h3>📂 Trending</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Violent%20Night%202&src=trend_click" target="_blank">Violent Night 2</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>《暴力之夜2》上映，惊悚升级，剧情反转再掀热潮，观众热议剧情走向与角色命运。</div>
+</li>
+<li>
+<strong><a href="https://x.com/search?q=Markdown&src=trend_click&pc=true&vertical=trends" target="_blank">Markdown</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>Markdown语言兴起，简化文本排版，高效写作分享新趋势。</div>
+</li>
+</ol>
+<h3>📂 Trending in Hong Kong SAR China</h3>
+<ol>
+<li>
+<strong><a href="https://x.com/search?q=Cantonese&src=trend_click&pc=true&vertical=trends" target="_blank">Cantonese</a></strong>
+<br/><div style="background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;"><strong>🤖 AI 摘要：</strong>香港热议粤语魅力，传承本土文化，影响深远。</div>
+</li>
+</ol>
+<hr/>
+<p><small>Generated at 2026-12-03 01:20 Beijing Time (UTC+8)</small></p>
+<p><small>AI summaries generated using ZhipuAI GLM-4-Flash model</small></p>]]></content:encoded>
+      <guid isPermaLink="false">x-trending-digest-2026-12-03</guid>
+      <category>Daily Digest</category>
+      <pubDate>Wed, 02 Dec 2026 17:20:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
