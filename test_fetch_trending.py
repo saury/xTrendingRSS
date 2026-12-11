@@ -8,10 +8,12 @@ history management, and RSS feed generation.
 
 import json
 import os
+import subprocess
 import sys
 import tempfile
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from unittest import mock
 
 import pytest
 
@@ -19,15 +21,19 @@ import pytest
 sys.path.insert(0, os.path.dirname(__file__))
 from fetch_trending import (
     BEIJING_TZ,
+    TwitterAuthError,
     _build_search_query,
     _extract_compact_tweets,
+    _sanitize_error_text,
     build_and_save_digest,
     clean_old_history,
     convert_twitter_url,
     create_digest_html,
     create_rss_feed,
     deduplicate_topics,
+    enrich_short_topics_with_tweets,
     extract_headlines_from_html,
+    fetch_topic_tweets,
     filter_low_signal_topics,
     get_date_key,
     get_edition,
@@ -455,6 +461,72 @@ class TestNoiseFilterAndTweetContext:
         assert snippets[0]["text"] == "Breaking & huge news! More details here."
         assert snippets[0]["likes"] == 120
         assert snippets[0]["retweets"] == 45
+
+
+class TestCredentialSafetyAndAuthFailFast:
+    """Test credential redaction and fail-fast handling of locked/denied accounts."""
+
+    FAKE_TOKEN = "fake_auth_token_abc123"
+    FAKE_CT0 = "fake_ct0_xyz789"
+
+    def _make_error(self, stderr: str) -> subprocess.CalledProcessError:
+        cmd = [
+            'npx', '@steipete/bird', 'search', 'Knesset',
+            '--auth-token', self.FAKE_TOKEN, '--ct0', self.FAKE_CT0,
+        ]
+        return subprocess.CalledProcessError(1, cmd, output='', stderr=stderr)
+
+    def test_sanitize_error_text_redacts_secrets(self):
+        raw = f"failed --auth-token {self.FAKE_TOKEN} --ct0={self.FAKE_CT0} token {self.FAKE_TOKEN}"
+        result = _sanitize_error_text(raw, (self.FAKE_TOKEN, self.FAKE_CT0))
+        assert self.FAKE_TOKEN not in result
+        assert self.FAKE_CT0 not in result
+        assert len(_sanitize_error_text("x" * 1000)) == 300
+
+    def test_fetch_topic_tweets_redacts_credentials_on_error(self, capsys):
+        error = self._make_error(f"boom with {self.FAKE_TOKEN} and {self.FAKE_CT0}")
+        with mock.patch('fetch_trending.subprocess.run', side_effect=error):
+            result = fetch_topic_tweets('Knesset', self.FAKE_TOKEN, self.FAKE_CT0)
+        assert result == []
+        captured = capsys.readouterr()
+        assert self.FAKE_TOKEN not in captured.err
+        assert self.FAKE_CT0 not in captured.err
+
+    def test_fetch_topic_tweets_raises_auth_error_on_account_lock(self):
+        error = self._make_error(
+            "Authorization: Denied by access control: this account is temporarily locked."
+        )
+        with mock.patch('fetch_trending.subprocess.run', side_effect=error):
+            with pytest.raises(TwitterAuthError) as exc_info:
+                fetch_topic_tweets('Knesset', self.FAKE_TOKEN, self.FAKE_CT0)
+        assert self.FAKE_TOKEN not in str(exc_info.value)
+        assert self.FAKE_CT0 not in str(exc_info.value)
+
+    def test_enrich_short_topics_fails_fast_on_auth_error(self):
+        topics = [
+            {"headline": "Alpha", "category": "Politics · Trending"},
+            {"headline": "Beta", "category": "Politics · Trending"},
+            {"headline": "Gamma", "category": "Politics · Trending"},
+        ]
+        with mock.patch(
+            'fetch_trending.fetch_topic_tweets',
+            side_effect=TwitterAuthError("locked"),
+        ) as mocked:
+            with pytest.raises(TwitterAuthError):
+                enrich_short_topics_with_tweets(
+                    topics, self.FAKE_TOKEN, self.FAKE_CT0, context_tweets=3, delay_seconds=0
+                )
+        assert mocked.call_count == 1
+
+    def test_enrich_short_topics_skips_when_context_tweets_zero(self):
+        topics = [
+            {"headline": "Alpha", "category": "Politics · Trending"},
+            {"headline": "Beta", "category": "Politics · Trending"},
+        ]
+        with mock.patch('fetch_trending.fetch_topic_tweets') as mocked:
+            result = enrich_short_topics_with_tweets(topics, self.FAKE_TOKEN, self.FAKE_CT0)
+        assert result == 0
+        assert mocked.call_count == 0
 
 
 class TestDateKeyFormat:

@@ -12,11 +12,11 @@
 
 ## 🏗️ 工作流程（两阶段架构）
 
-1. **抓取、去重与上下文补全 (`fetch`)**：调用 `bird` CLI 获取最新热门话题，自动完成三件事：
+1. **抓取与去重 (`fetch`)**：每次只发一次 `bird news` 请求获取最新热门话题，自动完成：
    - 对比过去 48 小时（默认 4 期）的 `trending_history.json` 进行精确/模糊去重；
    - 过滤低讨论量短词噪声（默认 `MIN_POST_COUNT=1000`）；
-   - 对保留下来的短词热搜并发调用 `bird search` 拉取高互动代表推文（`sample_tweets`）作为上下文，输出候选 JSON。
-2. **AI 语义去重与摘要（Antigravity Agent）**：读取候选 JSON 和近期已报道标题列表，剔除语义重复话题，直接结合 `sample_tweets` 原推上下文（必要时联网核实）生成准确中文摘要和「本期看点」。
+   - 输出候选 JSON。默认不调用 `bird search`（`CONTEXT_TWEETS=0`），避免密集搜索请求触发 X 账号风控（真人验证 / 临时锁号）；如需开启可设置 `CONTEXT_TWEETS=3`，会逐条限速搜索。
+2. **AI 语义去重与摘要（Antigravity Agent）**：读取候选 JSON 和近期已报道标题列表，剔除语义重复话题；完整新闻标题直接提炼摘要，短词热搜通过 `search_web` 联网核实真实热议事件后再写摘要，无法核实的直接剔除，宁缺毋滥。
 3. **生成与发布 (`build` + `git push`)**：将 AI 增强后的 JSON 写入 HTML 摘要、更新 `trending_history.json`、生成 `trending.xml`，验证 XML 后提交推送到 GitHub。
 
 ## 🚀 本地配置与运行

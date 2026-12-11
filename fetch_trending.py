@@ -23,8 +23,8 @@ import os
 import re
 import subprocess
 import sys
+import time
 import urllib.parse
-from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
@@ -39,8 +39,17 @@ HISTORY_FILE = 'trending_history.json'
 HISTORY_DAYS = 7  # Keep digests for 7 days
 DEDUP_HOURS = 48  # Deduplicate topics against the past 48 hours (4 editions)
 MIN_POST_COUNT = 1000  # Drop low-volume short keyword trends below this post count
-CONTEXT_TWEETS = 3  # Number of sample tweets to fetch for short keyword trends
+CONTEXT_TWEETS = 0  # Sample tweets per short keyword; 0 = disabled (bird search can trigger X anti-bot account locks)
 SIMILARITY_THRESHOLD = 0.78  # Fuzzy headline match threshold for long headlines
+SEARCH_DELAY_SECONDS = 1.5  # Polite delay between sequential bird search calls
+AUTH_ERROR_MARKERS = (
+    'temporarily locked',
+    'denied by access control',
+    'could not authenticate',
+    'bad authentication',
+    'invalid or expired token',
+    'unauthorized',
+)
 BEIJING_TZ = ZoneInfo('Asia/Shanghai')  # Beijing time (UTC+8, no DST)
 
 EDITION_LABELS = {
@@ -52,6 +61,35 @@ EDITION_TIMES = {
     'am': '06:00',
     'pm': '18:00',
 }
+
+
+class TwitterAuthError(RuntimeError):
+    """Raised when X rejects the credentials or locks the account."""
+
+
+def _sanitize_error_text(text: str, secrets: tuple = ()) -> str:
+    """
+    Redact credentials from CLI error output and truncate it.
+
+    Args:
+        text: Raw error text (stderr/stdout/exception message)
+        secrets: Secret values that must never appear in logs
+
+    Returns:
+        Sanitized text, at most 300 characters
+    """
+    cleaned = (text or '').strip()
+    for secret in secrets:
+        if secret:
+            cleaned = cleaned.replace(secret, '[REDACTED]')
+    cleaned = re.sub(r'(--auth-token|--ct0)(\s+|=)\S+', r'\1\2[REDACTED]', cleaned)
+    return cleaned[:300]
+
+
+def _is_auth_or_lock_error(output_text: str) -> bool:
+    """Return True if CLI output indicates an authentication problem or account lock."""
+    lowered = (output_text or '').lower()
+    return any(marker in lowered for marker in AUTH_ERROR_MARKERS)
 
 
 def normalize_text(text: str) -> str:
@@ -183,7 +221,7 @@ def get_edition_title(edition_key: str, edition: Optional[str] = None) -> str:
     return f"X Trending Topics - {edition_key}"
 
 
-def get_trending_data(auth_token: str, ct0: str, count: int = 25) -> list[dict]:
+def get_trending_data(auth_token: str, ct0: str, count: int = 20) -> list[dict]:
     """
     Fetch raw trending topics using bird CLI.
 
@@ -223,9 +261,10 @@ def get_trending_data(auth_token: str, ct0: str, count: int = 25) -> list[dict]:
         return trending_data
 
     except subprocess.CalledProcessError as e:
-        print(f"Error running bird CLI: {e}", file=sys.stderr)
-        print(f"STDOUT: {e.stdout}", file=sys.stderr)
-        print(f"STDERR: {e.stderr}", file=sys.stderr)
+        secrets = (auth_token, ct0)
+        print(f"Error running bird CLI (exit code {e.returncode})", file=sys.stderr)
+        print(f"STDOUT: {_sanitize_error_text(e.stdout, secrets)}", file=sys.stderr)
+        print(f"STDERR: {_sanitize_error_text(e.stderr, secrets)}", file=sys.stderr)
         sys.exit(1)
     except json.JSONDecodeError as e:
         print(f"Error parsing JSON output: {e}", file=sys.stderr)
@@ -715,7 +754,7 @@ def _build_search_query(headline: str, min_faves: int = 20) -> str:
     return f'{base} -filter:replies'
 
 
-def _extract_compact_tweets(raw_tweets: list[dict], limit: int = CONTEXT_TWEETS) -> list[dict]:
+def _extract_compact_tweets(raw_tweets: list[dict], limit: int = 3) -> list[dict]:
     """Extract compact, clean tweet snippets for AI summarization context."""
     snippets: list[dict] = []
     for tweet in raw_tweets[:limit]:
@@ -743,7 +782,7 @@ def fetch_topic_tweets(
     headline: str,
     auth_token: str,
     ct0: str,
-    count: int = CONTEXT_TWEETS,
+    count: int = 3,
     timeout_ms: int = 10000,
 ) -> list[dict]:
     """
@@ -778,8 +817,25 @@ def fetch_topic_tweets(
             data = json.loads(result.stdout)
             if isinstance(data, list) and data:
                 return _extract_compact_tweets(data, limit=count)
-        except (subprocess.CalledProcessError, subprocess.TimeoutExpired, json.JSONDecodeError, FileNotFoundError) as e:
-            print(f"  ⚠️  Tweet context lookup failed for '{headline}': {e}", file=sys.stderr)
+        except subprocess.CalledProcessError as e:
+            combined = f"{e.stderr or ''} {e.stdout or ''}"
+            sanitized = _sanitize_error_text(combined, (auth_token, ct0))
+            if _is_auth_or_lock_error(combined):
+                raise TwitterAuthError(sanitized) from None
+            print(
+                f"  ⚠️  Tweet context lookup failed for '{headline}' "
+                f"(exit code {e.returncode}): {sanitized}",
+                file=sys.stderr,
+            )
+            return []
+        except subprocess.TimeoutExpired:
+            print(f"  ⚠️  Tweet context lookup timed out for '{headline}'", file=sys.stderr)
+            return []
+        except (json.JSONDecodeError, FileNotFoundError) as e:
+            print(
+                f"  ⚠️  Tweet context lookup failed for '{headline}': {type(e).__name__}",
+                file=sys.stderr,
+            )
             return []
 
     return []
@@ -790,10 +846,14 @@ def enrich_short_topics_with_tweets(
     auth_token: str,
     ct0: str,
     context_tweets: int = CONTEXT_TWEETS,
-    max_workers: int = 3,
+    delay_seconds: float = SEARCH_DELAY_SECONDS,
 ) -> int:
     """
-    Concurrently fetch representative tweets for short keyword topics in-place.
+    Sequentially fetch representative tweets for short keyword topics in-place.
+
+    Searches run one at a time with a polite delay so that an authentication
+    problem or account lock aborts immediately (TwitterAuthError propagates)
+    instead of firing a burst of failing requests.
 
     Returns:
         Number of topics enriched with at least one sample tweet.
@@ -811,23 +871,18 @@ def enrich_short_topics_with_tweets(
     )
 
     enriched_count = 0
-    with ThreadPoolExecutor(max_workers=max_workers) as executor:
-        future_to_topic = {
-            executor.submit(
-                fetch_topic_tweets,
-                topic.get('headline', ''),
-                auth_token,
-                ct0,
-                context_tweets,
-            ): topic
-            for topic in targets
-        }
-        for future in as_completed(future_to_topic):
-            topic = future_to_topic[future]
-            tweets = future.result()
-            if tweets:
-                topic['sample_tweets'] = tweets
-                enriched_count += 1
+    for index, topic in enumerate(targets):
+        tweets = fetch_topic_tweets(
+            topic.get('headline', ''),
+            auth_token,
+            ct0,
+            context_tweets,
+        )
+        if tweets:
+            topic['sample_tweets'] = tweets
+            enriched_count += 1
+        if delay_seconds > 0 and index < len(targets) - 1:
+            time.sleep(delay_seconds)
 
     print(
         f"✓ Enriched {enriched_count}/{len(targets)} short keyword topics with tweet context",
@@ -861,7 +916,7 @@ def cmd_fetch(args: argparse.Namespace) -> None:
         print("Please set TWITTER_AUTH_TOKEN and TWITTER_CT0 in .env", file=sys.stderr)
         sys.exit(1)
 
-    count = args.count or int(os.getenv('TRENDING_COUNT', '25'))
+    count = args.count or int(os.getenv('TRENDING_COUNT', '20'))
     dedup_hours = args.dedup_hours if args.dedup_hours is not None else int(
         os.getenv('DEDUP_HOURS', str(DEDUP_HOURS))
     )
@@ -903,12 +958,19 @@ def cmd_fetch(args: argparse.Namespace) -> None:
         file=sys.stderr,
     )
 
-    enriched_context_count = enrich_short_topics_with_tweets(
-        signal_topics,
-        auth_token=auth_token,
-        ct0=ct0,
-        context_tweets=context_tweets,
-    )
+    try:
+        enriched_context_count = enrich_short_topics_with_tweets(
+            signal_topics,
+            auth_token=auth_token,
+            ct0=ct0,
+            context_tweets=context_tweets,
+        )
+    except TwitterAuthError as e:
+        print(
+            f"Error: X authentication/account error during tweet context lookup: {e}",
+            file=sys.stderr,
+        )
+        sys.exit(2)
 
     payload = {
         'edition_key': edition_key,
@@ -1055,7 +1117,7 @@ def cmd_run(args: argparse.Namespace) -> None:
         print("Please set TWITTER_AUTH_TOKEN and TWITTER_CT0 in .env", file=sys.stderr)
         sys.exit(1)
 
-    count = args.count or int(os.getenv('TRENDING_COUNT', '25'))
+    count = args.count or int(os.getenv('TRENDING_COUNT', '20'))
     dedup_hours = args.dedup_hours if args.dedup_hours is not None else int(
         os.getenv('DEDUP_HOURS', str(DEDUP_HOURS))
     )
@@ -1100,10 +1162,10 @@ def build_parser() -> argparse.ArgumentParser:
         'fetch',
         help='Fetch trending topics and deduplicate against recent editions (outputs JSON)',
     )
-    fetch_parser.add_argument('-n', '--count', type=int, default=None, help='Number of topics to fetch (default: 25)')
+    fetch_parser.add_argument('-n', '--count', type=int, default=None, help='Number of topics to fetch (default: 20)')
     fetch_parser.add_argument('--dedup-hours', type=int, default=None, help='Lookback window in hours for dedup (default: 48)')
     fetch_parser.add_argument('--min-posts', type=int, default=None, help='Min postCount for short keyword trends (default: 1000, 0 to disable)')
-    fetch_parser.add_argument('--context-tweets', type=int, default=None, help='Number of sample tweets to fetch per short keyword (default: 3)')
+    fetch_parser.add_argument('--context-tweets', type=int, default=None, help='Number of sample tweets to fetch per short keyword (default: 0 = disabled to avoid X rate limits / account locks)')
     fetch_parser.add_argument('--no-context', action='store_true', help='Skip fetching sample tweets for short keyword trends')
     fetch_parser.add_argument('--edition', choices=['am', 'pm'], default=None, help='Force edition (am/pm)')
     fetch_parser.add_argument('-o', '--output', type=str, default=None, help='Write JSON output to file instead of stdout')
@@ -1123,7 +1185,7 @@ def build_parser() -> argparse.ArgumentParser:
         'run',
         help='Fetch, deduplicate, and build RSS directly without AI summaries',
     )
-    run_parser.add_argument('-n', '--count', type=int, default=None, help='Number of topics to fetch (default: 25)')
+    run_parser.add_argument('-n', '--count', type=int, default=None, help='Number of topics to fetch (default: 20)')
     run_parser.add_argument('--dedup-hours', type=int, default=None, help='Lookback window in hours for dedup (default: 48)')
     run_parser.add_argument('--edition', choices=['am', 'pm'], default=None, help='Force edition (am/pm)')
     run_parser.add_argument('-o', '--output', type=str, default=None, help='RSS XML output file path')
