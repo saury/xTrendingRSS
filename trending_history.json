@@ -1,78 +1,4 @@
 {
-  "2026-12-16-am": {
-    "timestamp": "2026-12-15T22:02:01.797915+00:00",
-    "date": "2026-12-16",
-    "edition": "am",
-    "title": "X Trending 早报 - 2026-12-16",
-    "count": 9,
-    "edition_summary": "本期聚焦：欧盟正式批准特斯拉辅助驾驶功能在全欧落地；甲骨文（Oracle）凭云基础设施暴增 146% 财报大涨约 10%，而英伟达因融资与营收担忧跌至新低；俄外长拉夫罗夫亲赴迈阿密 G20 遭西方多国直面施压；奥斯梅恩获评土超年度最佳球员并怒斥曼联/拜仁转会传闻。",
-    "topics": [
-      {
-        "id": "twitter://trending/2132502472690389306",
-        "headline": "EU Approves Tesla Assisted Driving Across Continent",
-        "normalized_headline": "eu approves tesla assisted driving across continent",
-        "category": "AI · News",
-        "url": "twitter://trending/2132502472690389306"
-      },
-      {
-        "id": "twitter://search/?query=Oracle&src=trend_click&pc=true&vertical=trends",
-        "headline": "Oracle",
-        "normalized_headline": "oracle",
-        "category": "S&P 500 · Trending",
-        "url": "twitter://search/?query=Oracle&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://trending/2132441145024098371",
-        "headline": "Nvidia Stock Hits New Lows on Financing and Revenue Worries",
-        "normalized_headline": "nvidia stock hits new lows on financing and revenue worries",
-        "category": "AI · Other",
-        "url": "twitter://trending/2132441145024098371"
-      },
-      {
-        "id": "twitter://search/?query=Lavrov&src=trend_click&pc=true&vertical=trends",
-        "headline": "Lavrov",
-        "normalized_headline": "lavrov",
-        "category": "Politics · Trending",
-        "url": "twitter://search/?query=Lavrov&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://search/?query=%E6%9D%91%E4%B8%8A%E9%9A%86%E3%81%95%E3%82%93&src=trend_click&pc=true&vertical=trends",
-        "headline": "村上隆さん",
-        "normalized_headline": "村上隆さん",
-        "category": "Trending in Japan",
-        "url": "twitter://search/?query=%E6%9D%91%E4%B8%8A%E9%9A%86%E3%81%95%E3%82%93&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://trending/2132786829959053434",
-        "headline": "Barcelona Kicks Off Copa del Rey Against Zaragoza with Rotated Squad",
-        "normalized_headline": "barcelona kicks off copa del rey against zaragoza with rotated squad",
-        "category": "AI · Sports",
-        "url": "twitter://trending/2132786829959053434"
-      },
-      {
-        "id": "twitter://search/?query=%22Jorge+Mendes%22&src=trend_click&pc=true&vertical=trends",
-        "headline": "Jorge Mendes",
-        "normalized_headline": "jorge mendes",
-        "category": "Sports · Trending",
-        "url": "twitter://search/?query=%22Jorge+Mendes%22&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://search/?query=%22Victor+Osimhen%22&src=trend_click&pc=true&vertical=trends",
-        "headline": "Victor Osimhen",
-        "normalized_headline": "victor osimhen",
-        "category": "UEFA Champions League · Trending",
-        "url": "twitter://search/?query=%22Victor+Osimhen%22&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://search/?query=%E3%83%95%E3%82%A9%E3%83%BC%E3%83%87%E3%83%B3&src=trend_click&pc=true&vertical=trends",
-        "headline": "フォーデン",
-        "normalized_headline": "フォーデン",
-        "category": "Trending in Japan",
-        "url": "twitter://search/?query=%E3%83%95%E3%82%A9%E3%83%BC%E3%83%87%E3%83%B3&src=trend_click&pc=true&vertical=trends"
-      }
-    ],
-    "html": "<h2>📊 X Trending 早报 - 2026-12-16</h2>\n<p><strong>本期精选话题数：</strong>9（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>本期聚焦：欧盟正式批准特斯拉辅助驾驶功能在全欧落地；甲骨文（Oracle）凭云基础设施暴增 146% 财报大涨约 10%，而英伟达因融资与营收担忧跌至新低；俄外长拉夫罗夫亲赴迈阿密 G20 遭西方多国直面施压；奥斯梅恩获评土超年度最佳球员并怒斥曼联/拜仁转会传闻。</div>\n<hr/>\n<h3>📂 AI · News</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=EU%20Approves%20Tesla%20Assisted%20Driving%20Across%20Continent&amp;src=trend_click\" target=\"_blank\">EU Approves Tesla Assisted Driving Across Continent</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>欧盟正式批准特斯拉辅助驾驶系统在欧洲大陆全面推行，打破长期监管瓶颈，引发 5.4 万条关于欧洲智能驾驶合规与市场竞争的热议。</div>\n<br/><small>54,000 posts • Updated: 1 day ago</small>\n</li>\n</ol>\n<h3>📂 AI · Other</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Nvidia%20Stock%20Hits%20New%20Lows%20on%20Financing%20and%20Revenue%20Worries&amp;src=trend_click\" target=\"_blank\">Nvidia Stock Hits New Lows on Financing and Revenue Worries</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>受融资结构与后续营收增长放缓担忧拖累，英伟达股价跌至近期新低，引发华尔街与科技投资者 3.3 万条激烈争论。</div>\n<br/><small>33,000 posts • Updated: 1 day ago</small>\n</li>\n</ol>\n<h3>📂 AI · Sports</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Barcelona%20Kicks%20Off%20Copa%20del%20Rey%20Against%20Zaragoza%20with%20Rotated%20Squad&amp;src=trend_click\" target=\"_blank\">Barcelona Kicks Off Copa del Rey Against Zaragoza with Rotated Squad</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>巴塞罗那派出大幅轮换阵容开启本赛季西班牙国王杯征程对阵萨拉戈萨，年轻球员与替补阵容的发挥吸引 3.3 万条球迷关注。</div>\n<br/><small>33,000 posts • Updated: 12 hours ago</small>\n</li>\n</ol>\n<h3>📂 Politics · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Lavrov&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Lavrov</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>俄罗斯外长拉夫罗夫代表俄方亲赴迈阿密出席 G20 领导人峰会，在会议期间就俄乌战争问题遭到多位西方领导人的正面质询与施压。</div>\n<br/><small>77,300 posts</small>\n</li>\n</ol>\n<h3>📂 S&amp;P 500 · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Oracle&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Oracle</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>甲骨文公布超预期 Q2 财报（总营收 221 亿美元，OCI 云暴增 146% 首次单季破百亿、在手订单达 6,380 亿美元），并宣布 200 亿美元融资缓解烧钱担忧，股价大涨约 10%。</div>\n<br/><small>28,000 posts</small>\n</li>\n</ol>\n<h3>📂 Sports · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%22Jorge+Mendes%22&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Jorge Mendes</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>超级经纪人门德斯在金童奖颁奖期间向巴萨喊话称多家意甲豪门正等待左后卫巴尔德，同时力挺亚马尔为金球奖遗珠并称其将接班 C 罗。</div>\n<br/><small>14,000 posts</small>\n</li>\n</ol>\n<h3>📂 Trending in Japan</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%E6%9D%91%E4%B8%8A%E9%9A%86%E3%81%95%E3%82%93&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">村上隆さん</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>当代艺术家村上隆盛赞 Number_i 东京巨蛋演唱会后，于 12 月 15 日深夜携手成员平野紫耀做客电台节目《TOKYO SPEAKEASY》展开深度对谈，引爆日本粉丝热议。</div>\n<br/><small>10,800 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=%E3%83%95%E3%82%A9%E3%83%BC%E3%83%87%E3%83%B3&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">フォーデン</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>曼城球星福登近期在马雷斯卡麾下英超出场时间受限，冬窗引发切尔西与拜仁密切关注，不过其仍在联赛杯 1/4 决赛对阵布拉德福德一役中获得首发机会。</div>\n</li>\n</ol>\n<h3>📂 UEFA Champions League · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%22Victor+Osimhen%22&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Victor Osimhen</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>加拉塔萨雷前锋奥斯梅恩获评 2026 土超年度最佳球员，并在领奖现场怒斥其将转会曼联或拜仁的传闻为无稽之谈，俱乐部亦表态冬窗绝不放人。</div>\n<br/><small>13,700 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2026-12-16 06:02 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
-  },
   "2026-12-16-pm": {
     "timestamp": "2026-12-16T10:02:19.586832+00:00",
     "date": "2026-12-16",
@@ -403,5 +329,65 @@
       }
     ],
     "html": "<h2>📊 X Trending 早报 - 2026-12-23</h2>\n<p><strong>本期精选话题数：</strong>11（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>本期聚焦：Neuralink 盲视植入物“Blindsight”获准进入首次人体临床试验；库什纳就战后对乌安全保障向欧洲施压引发欧方强烈反弹；《塞尔达传说》真人电影正式预告公开已故老戏骨山姆·尼尔遗作角色并获宫本茂致敬；拉齐奥 2-1 击败国米夺得意大利超级杯。</div>\n<hr/>\n<h3>📂 AI · Entertainment</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Xbox%20Outage%20Locks%20Out%20Thousands%20of%20Gamers%20Before%20Christmas&amp;src=trend_click\" target=\"_blank\">Xbox Outage Locks Out Thousands of Gamers Before Christmas</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>圣诞节前夕 Xbox 服务突发大规模宕机故障，导致数千名玩家无法登录账户与联机游玩，相关吐槽与官方抢修进展引发 3 万条热议。</div>\n<br/><small>30,000 posts • Updated: 11 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Rockstar%20Details%20GTA%20VI%20Story%20Choices%20and%20No%20Post-Game%20Ending&amp;src=trend_click\" target=\"_blank\">Rockstar Details GTA VI Story Choices and No Post-Game Ending</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>R 星详细介绍了《GTA VI》的剧情分支选择机制，并透露本作主线完成后不会采用传统的“通关后终局”设定，引发玩家对多周目与结局走向的讨论。</div>\n<br/><small>10,000 posts • Updated: 8 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · News</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Neuralink%27s%20Blindsight%20Implant%20Ready%20for%20First%20Human%20Trial&amp;src=trend_click\" target=\"_blank\">Neuralink&#x27;s Blindsight Implant Ready for First Human Trial</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>马斯克旗下脑机接口公司 Neuralink 宣布，旨在帮助失明人士恢复视觉的“Blindsight”植入设备已准备就绪，即将开展首次人体临床试验。</div>\n<br/><small>10,000 posts • Updated: 3 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=OpenAI%20Voyager%20Expands%20AI%20Access%20for%20Partners%20as%20Anthropic%20Faces%20Developer%20Backlash&amp;src=trend_click\" target=\"_blank\">OpenAI Voyager Expands AI Access for Partners as Anthropic Faces Developer Backlash</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>OpenAI 宣布向合作伙伴扩大 Voyager 项目的 AI 访问权限；与此同时 Anthropic 正面临开发者强烈不满与抗议，两家头部 AI 实验室的生态口碑出现鲜明对比（14.7 万条热议）。</div>\n<br/><small>147,000 posts • Updated: 2 days ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Claude%20AI%20Gains%20Beta%20Feature%20to%20Save%20and%20Auto-Fill%20Website%20Logins&amp;src=trend_click\" target=\"_blank\">Claude AI Gains Beta Feature to Save and Auto-Fill Website Logins</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>Claude AI 新增测试版功能，允许助手保存并自动填写网页登录凭据，进一步打通浏览器自动化操作流程，也引发开发者对密码托管安全性的讨论。</div>\n<br/><small>1,600 posts • Updated: 3 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Sports</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Vin%C3%ADcius%20J%C3%BAnior%20Praises%20Ancelotti%2C%20Opens%20Up%20on%20Racism%20and%20Family%20Dreams&amp;src=trend_click\" target=\"_blank\">Vinícius Júnior Praises Ancelotti, Opens Up on Racism and Family Dreams</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>维尼修斯接受专访盛赞恩师安切洛蒂，并罕见坦露自己面对种族歧视的心路历程以及对家庭与未来的憧憬，真诚发言收获 1.5 万条点赞与热议。</div>\n<br/><small>15,000 posts • Updated: 4 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Manchester%20City%20Appeal%20Ends%2C%20Awaits%20Verdict%20as%20O%27Reilly%20Signs%20New%20Deal&amp;src=trend_click\" target=\"_blank\">Manchester City Appeal Ends, Awaits Verdict as O&#x27;Reilly Signs New Deal</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>曼城针对处罚的上诉听证会已正式结束并等待最终裁决结果；与此同时球队小将奥赖利（O&#x27;Reilly）完成续约，为蓝月亮带来利好消息。</div>\n<br/><small>18,000 posts • Updated: 1 day ago</small>\n</li>\n</ol>\n<h3>📂 Politics · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Kushner&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Kushner</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>美国和平特使贾里德·库什纳发文称，只有欧洲与俄罗斯先达成新的安全框架协议，美方才会考虑向乌克兰提供战后安全保障；欧洲多国官员怒批此举形同最后通牒。</div>\n<br/><small>21,800 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=DeSantis&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">DeSantis</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>即将卸任的佛州州长德桑蒂斯签署行政令，第二次将州检察官 Monique Worrell 停职（恰逢其刚重启“Hope Florida”千万美元资金调查），并被曝将在西棕榈滩设立政策机构引发 2028 年参选猜测。</div>\n<br/><small>24,700 posts</small>\n</li>\n</ol>\n<h3>📂 Sports · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%E3%83%A9%E3%83%84%E3%82%A3%E3%82%AA&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">ラツィオ</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>意大利超级杯决赛在圣西罗打响，拉齐奥凭借伊萨克森梅开二度以 2-1 力克国际米兰，加图索率队夺得 2019 年来首冠；门将曼达斯（Mandas）贡献关键两连扑立下大功。</div>\n</li>\n</ol>\n<h3>📂 The Legend of Zelda · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%E3%82%B5%E3%83%A0%E3%83%BB%E3%83%8B%E3%83%BC%E3%83%AB&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">サム・ニール</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>《塞尔达传说》真人电影（2027 年 4 月上映）正式预告及卡司揭晓，已故传奇演员山姆·尼尔生前完成拍摄出演海拉鲁国王罗姆，宫本茂在直面会开场动情致敬。</div>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2026-12-23 06:01 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
+  },
+  "2026-12-23-pm": {
+    "timestamp": "2026-12-23T10:01:04.645964+00:00",
+    "date": "2026-12-23",
+    "edition": "pm",
+    "title": "X Trending 晚报 - 2026-12-23",
+    "count": 7,
+    "edition_summary": "本期聚焦：Anthropic 因对 Opus 5.6 限制外部大模型预训练研究引爆“#DeClaude”开发者抵制潮并拖累股价；特朗普政府下令逾 4,400 名索马里难民限期自行离境遭联邦诉讼挑战；日本参院特委会在反对声中强行表决通过众院比例代表定数削减法案；特朗普在海湖庄园会见以色列新总理艾森科特。",
+    "topics": [
+      {
+        "id": "twitter://search/?query=Anthropic&src=trend_click&pc=true&vertical=trends",
+        "headline": "Anthropic",
+        "normalized_headline": "anthropic",
+        "category": "Business & finance · Trending",
+        "url": "twitter://search/?query=Anthropic&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://trending/2135006216254570868",
+        "headline": "Trump Hosts Israel's New PM Eisenkot at Mar-a-Lago, Gifts Olive Tree from Hamas Rockets",
+        "normalized_headline": "trump hosts israel s new pm eisenkot at mar a lago gifts olive tree from hamas rockets",
+        "category": "AI · Other",
+        "url": "twitter://trending/2135006216254570868"
+      },
+      {
+        "id": "twitter://search/?query=Somali&src=trend_click&pc=true&vertical=trends",
+        "headline": "Somali",
+        "normalized_headline": "somali",
+        "category": "Politics · Trending",
+        "url": "twitter://search/?query=Somali&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://search/?query=%23%E6%AF%94%E4%BE%8B%E5%AE%9A%E6%95%B0%E5%89%8A%E6%B8%9B%E5%8F%8D%E5%AF%BE&src=trend_click&pc=true&vertical=trends",
+        "headline": "#比例定数削減反対",
+        "normalized_headline": "比例定数削減反対",
+        "category": "Politics · Trending",
+        "url": "twitter://search/?query=%23%E6%AF%94%E4%BE%8B%E5%AE%9A%E6%95%B0%E5%89%8A%E6%B8%9B%E5%8F%8D%E5%AF%BE&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://trending/2135491182868447656",
+        "headline": "Travis Scott Drops GTA VI Star in 'BURN THIS SH*T DOWN' Video",
+        "normalized_headline": "travis scott drops gta vi star in burn this sh t down video",
+        "category": "AI · Entertainment",
+        "url": "twitter://trending/2135491182868447656"
+      },
+      {
+        "id": "twitter://trending/2135418803106492704",
+        "headline": "Manni L. Perez Shares Gratitude and Burnout in GTA VI Holiday Reflection",
+        "normalized_headline": "manni l perez shares gratitude and burnout in gta vi holiday reflection",
+        "category": "AI · Entertainment",
+        "url": "twitter://trending/2135418803106492704"
+      },
+      {
+        "id": "twitter://search/?query=%23SASUKE2026&src=trend_click&pc=true&vertical=trends",
+        "headline": "#SASUKE2026",
+        "normalized_headline": "sasuke2026",
+        "category": "Music · Trending",
+        "url": "twitter://search/?query=%23SASUKE2026&src=trend_click&pc=true&vertical=trends"
+      }
+    ],
+    "html": "<h2>📊 X Trending 晚报 - 2026-12-23</h2>\n<p><strong>本期精选话题数：</strong>7（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>本期聚焦：Anthropic 因对 Opus 5.6 限制外部大模型预训练研究引爆“#DeClaude”开发者抵制潮并拖累股价；特朗普政府下令逾 4,400 名索马里难民限期自行离境遭联邦诉讼挑战；日本参院特委会在反对声中强行表决通过众院比例代表定数削减法案；特朗普在海湖庄园会见以色列新总理艾森科特。</div>\n<hr/>\n<h3>📂 AI · Entertainment</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Travis%20Scott%20Drops%20GTA%20VI%20Star%20in%20%27BURN%20THIS%20SH%2AT%20DOWN%27%20Video&amp;src=trend_click\" target=\"_blank\">Travis Scott Drops GTA VI Star in &#x27;BURN THIS SH*T DOWN&#x27; Video</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>说唱巨星 Travis Scott 发布新单曲《BURN THIS SH*T DOWN》MV，邀请《GTA VI》核心演员出演并融入浓郁的罪恶都市视觉元素，吸引 2.5 万条跨界热议。</div>\n<br/><small>25,000 posts • Updated: 13 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Manni%20L.%20Perez%20Shares%20Gratitude%20and%20Burnout%20in%20GTA%20VI%20Holiday%20Reflection&amp;src=trend_click\" target=\"_blank\">Manni L. Perez Shares Gratitude and Burnout in GTA VI Holiday Reflection</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>《GTA VI》女主角露西亚演员 Manni L. Perez 在年末感言中分享了对玩家支持的感激以及高强度工作后的身心疲惫，获得社区暖心声援。</div>\n<br/><small>2,400 posts • Updated: 18 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Other</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Trump%20Hosts%20Israel%27s%20New%20PM%20Eisenkot%20at%20Mar-a-Lago%2C%20Gifts%20Olive%20Tree%20from%20Hamas%20Rockets&amp;src=trend_click\" target=\"_blank\">Trump Hosts Israel&#x27;s New PM Eisenkot at Mar-a-Lago, Gifts Olive Tree from Hamas Rockets</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>美国总统特朗普在海湖庄园接待以色列新任总理加迪·艾森科特（Gadi Eisenkot），获赠一棵由哈马斯火箭弹残骸铸造的橄榄树雕塑，引发 21.7 万条热议。</div>\n<br/><small>217,000 posts • Updated: 1 day ago</small>\n</li>\n</ol>\n<h3>📂 Business &amp; finance · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Anthropic&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Anthropic</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>Anthropic 禁止外部用户用 Claude Opus 5.6 从事大模型预训练研究却豁免内部团队，引爆“#DeClaude”退订潮与“MIT+禁用 Claude”开源协议抵制，引发 11 万条热议并拖累股价走低。</div>\n<br/><small>110,000 posts</small>\n</li>\n</ol>\n<h3>📂 Music · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%23SASUKE2026&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">#SASUKE2026</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>TBS 王牌极限闯关节目《SASUKE 2026 第 44 届大会》于 12 月 23–24 日连续两晚黄金档各 4 小时播出，Snow Man 岩本照时隔两年回归赛场，百名挑战者向完全制霸发起冲击。</div>\n<br/><small>29,000 posts</small>\n</li>\n</ol>\n<h3>📂 Politics · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Somali&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Somali</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>特朗普政府下令逾 4,400 名尚未取得绿卡的合法入境索马里难民于 2 月 15 日前自行离境（否则面临强制遣返），人权团体已于 12 月 22–23 日在波士顿提起联邦诉讼阻击。</div>\n<br/><small>35,000 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=%23%E6%AF%94%E4%BE%8B%E5%AE%9A%E6%95%B0%E5%89%8A%E6%B8%9B%E5%8F%8D%E5%AF%BE&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">#比例定数削減反対</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>日本临时国会会期末，参议院政治改革特别委员会 12 月 23 日在野党强烈反对下强行表决通过众院比例代表定数削减 31 席法案，国会外爆发抗议，话题热度飙升至 63.6 万。</div>\n<br/><small>636,000 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2026-12-23 18:01 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
   }
 }
