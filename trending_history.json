@@ -1,64 +1,4 @@
 {
-  "2026-12-16-pm": {
-    "timestamp": "2026-12-16T10:02:19.586832+00:00",
-    "date": "2026-12-16",
-    "edition": "pm",
-    "title": "X Trending 晚报 - 2026-12-16",
-    "count": 7,
-    "edition_summary": "本期聚焦：明尼苏达州检方以两项二级谋杀罪起诉枪杀 VA 医院 ICU 护士 Alex Pretti 的美国边境巡逻队探员并发布全国通缉令，引发 36 万条热议；泽连斯基表态愿为停战下台，俄乌完成 500 对 500 历史性首批换俘；GPT-6.3 Astra 凭单张扫描图复原碎纸文件引爆 11.9 万条惊叹。",
-    "topics": [
-      {
-        "id": "twitter://trending/2132921654342807627",
-        "headline": "Border Patrol Agent Charged with Murder in Nurse's Shooting Death",
-        "normalized_headline": "border patrol agent charged with murder in nurse s shooting death",
-        "category": "AI · Other",
-        "url": "twitter://trending/2132921654342807627"
-      },
-      {
-        "id": "twitter://search/?query=Zelenskyy&src=trend_click&pc=true&vertical=trends",
-        "headline": "Zelenskyy",
-        "normalized_headline": "zelenskyy",
-        "category": "Politics · Trending",
-        "url": "twitter://search/?query=Zelenskyy&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://search/?query=Uganda&src=trend_click&pc=true&vertical=trends",
-        "headline": "Uganda",
-        "normalized_headline": "uganda",
-        "category": "Politics · Trending",
-        "url": "twitter://search/?query=Uganda&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://trending/2132894103897575755",
-        "headline": "GPT-6.3 Astra Reassembles Shredded Documents from Single Scan",
-        "normalized_headline": "gpt 6 3 astra reassembles shredded documents from single scan",
-        "category": "AI · News",
-        "url": "twitter://trending/2132894103897575755"
-      },
-      {
-        "id": "twitter://trending/2133090282984145274",
-        "headline": "Loyal Releases 6GB AI Model Outperforming Larger Rivals",
-        "normalized_headline": "loyal releases 6gb ai model outperforming larger rivals",
-        "category": "AI · Other",
-        "url": "twitter://trending/2133090282984145274"
-      },
-      {
-        "id": "twitter://trending/2132412242633339391",
-        "headline": "Man City Crush Bradford 5-0 to Reach Carabao Cup Semis",
-        "normalized_headline": "man city crush bradford 5 0 to reach carabao cup semis",
-        "category": "AI · Sports",
-        "url": "twitter://trending/2132412242633339391"
-      },
-      {
-        "id": "twitter://trending/2133118280470819157",
-        "headline": "Rayan Ait-Nouri Set to Leave Manchester City in January",
-        "normalized_headline": "rayan ait nouri set to leave manchester city in january",
-        "category": "AI · Sports",
-        "url": "twitter://trending/2133118280470819157"
-      }
-    ],
-    "html": "<h2>📊 X Trending 晚报 - 2026-12-16</h2>\n<p><strong>本期精选话题数：</strong>7（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>本期聚焦：明尼苏达州检方以两项二级谋杀罪起诉枪杀 VA 医院 ICU 护士 Alex Pretti 的美国边境巡逻队探员并发布全国通缉令，引发 36 万条热议；泽连斯基表态愿为停战下台，俄乌完成 500 对 500 历史性首批换俘；GPT-6.3 Astra 凭单张扫描图复原碎纸文件引爆 11.9 万条惊叹。</div>\n<hr/>\n<h3>📂 AI · News</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=GPT-6.3%20Astra%20Reassembles%20Shredded%20Documents%20from%20Single%20Scan&amp;src=trend_click\" target=\"_blank\">GPT-6.3 Astra Reassembles Shredded Documents from Single Scan</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>开发者实测展示 OpenAI GPT-6.3 Astra 仅凭一张扫描图像便成功拼接复原碎纸机碎纸文件，惊人的视觉推理能力引发近 12 万条热议与物理销毁安全担忧。</div>\n<br/><small>119,000 posts • Updated: 17 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Other</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Border%20Patrol%20Agent%20Charged%20with%20Murder%20in%20Nurse%27s%20Shooting%20Death&amp;src=trend_click\" target=\"_blank\">Border Patrol Agent Charged with Murder in Nurse&#x27;s Shooting Death</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>明尼苏达州亨内平县检方以两项二级谋杀罪起诉今年 1 月在明尼阿波利斯枪杀 37 岁退伍军人医院 ICU 护士 Alex Pretti 的边境巡逻队探员 Jesus Ochoa 并签发全国逮捕令，国土安全部则痛批此举为“政治报复”。</div>\n<br/><small>363,000 posts • Updated: 15 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Loyal%20Releases%206GB%20AI%20Model%20Outperforming%20Larger%20Rivals&amp;src=trend_click\" target=\"_blank\">Loyal Releases 6GB AI Model Outperforming Larger Rivals</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>Loyal 发布仅 6GB 体积的轻量级 AI 模型，宣称在多项基准测试中击败体量更大的竞品模型，引起端侧与本地部署开发者关注。</div>\n<br/><small>594 posts • Updated: 4 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Sports</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Man%20City%20Crush%20Bradford%205-0%20to%20Reach%20Carabao%20Cup%20Semis&amp;src=trend_click\" target=\"_blank\">Man City Crush Bradford 5-0 to Reach Carabao Cup Semis</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>英格兰联赛杯 1/4 决赛曼城 5-0 大胜布拉德福德晋级四强，切尔基（Rayan Cherki）贡献 1 球 3 助攻惊艳全场，但主帅马雷斯卡赛后仍敲打称其必须每天保持高训练标准。</div>\n<br/><small>76,000 posts • Updated: 2 days ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Rayan%20Ait-Nouri%20Set%20to%20Leave%20Manchester%20City%20in%20January&amp;src=trend_click\" target=\"_blank\">Rayan Ait-Nouri Set to Leave Manchester City in January</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>消息称曼城左后卫艾特-努里（Rayan Aït-Nouri）预计将在明年 1 月冬窗离队，尽管其刚刚在联赛杯大胜中破门，潜在下家引发转会市场关注。</div>\n<br/><small>3,400 posts • Updated: 2 hours ago</small>\n</li>\n</ol>\n<h3>📂 Politics · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Zelenskyy&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Zelenskyy</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>泽连斯基接受路透社专访表示“若能换取停战，我随时愿意下台”；同日俄乌在白俄边境完成 500 对 500 大规模换俘第一阶段，泽连斯基并飞赴巴黎会晤马克龙。</div>\n<br/><small>21,800 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Uganda&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Uganda</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>乌干达军方逮捕反对党领袖、前陆军司令穆吉沙·蒙图（Mugisha Muntu）并拟以“颠覆罪”交由军事法庭审理；国防军总司令、总统之子穆霍齐公开认领逮捕令，引发反对派强烈抗议。</div>\n<br/><small>31,100 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2026-12-16 18:02 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
-  },
   "2026-12-22-am": {
     "timestamp": "2026-12-22T02:08:56.025438+00:00",
     "date": "2026-12-22",
@@ -389,5 +329,86 @@
       }
     ],
     "html": "<h2>📊 X Trending 晚报 - 2026-12-23</h2>\n<p><strong>本期精选话题数：</strong>7（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>本期聚焦：Anthropic 因对 Opus 5.6 限制外部大模型预训练研究引爆“#DeClaude”开发者抵制潮并拖累股价；特朗普政府下令逾 4,400 名索马里难民限期自行离境遭联邦诉讼挑战；日本参院特委会在反对声中强行表决通过众院比例代表定数削减法案；特朗普在海湖庄园会见以色列新总理艾森科特。</div>\n<hr/>\n<h3>📂 AI · Entertainment</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Travis%20Scott%20Drops%20GTA%20VI%20Star%20in%20%27BURN%20THIS%20SH%2AT%20DOWN%27%20Video&amp;src=trend_click\" target=\"_blank\">Travis Scott Drops GTA VI Star in &#x27;BURN THIS SH*T DOWN&#x27; Video</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>说唱巨星 Travis Scott 发布新单曲《BURN THIS SH*T DOWN》MV，邀请《GTA VI》核心演员出演并融入浓郁的罪恶都市视觉元素，吸引 2.5 万条跨界热议。</div>\n<br/><small>25,000 posts • Updated: 13 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Manni%20L.%20Perez%20Shares%20Gratitude%20and%20Burnout%20in%20GTA%20VI%20Holiday%20Reflection&amp;src=trend_click\" target=\"_blank\">Manni L. Perez Shares Gratitude and Burnout in GTA VI Holiday Reflection</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>《GTA VI》女主角露西亚演员 Manni L. Perez 在年末感言中分享了对玩家支持的感激以及高强度工作后的身心疲惫，获得社区暖心声援。</div>\n<br/><small>2,400 posts • Updated: 18 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Other</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Trump%20Hosts%20Israel%27s%20New%20PM%20Eisenkot%20at%20Mar-a-Lago%2C%20Gifts%20Olive%20Tree%20from%20Hamas%20Rockets&amp;src=trend_click\" target=\"_blank\">Trump Hosts Israel&#x27;s New PM Eisenkot at Mar-a-Lago, Gifts Olive Tree from Hamas Rockets</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>美国总统特朗普在海湖庄园接待以色列新任总理加迪·艾森科特（Gadi Eisenkot），获赠一棵由哈马斯火箭弹残骸铸造的橄榄树雕塑，引发 21.7 万条热议。</div>\n<br/><small>217,000 posts • Updated: 1 day ago</small>\n</li>\n</ol>\n<h3>📂 Business &amp; finance · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Anthropic&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Anthropic</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>Anthropic 禁止外部用户用 Claude Opus 5.6 从事大模型预训练研究却豁免内部团队，引爆“#DeClaude”退订潮与“MIT+禁用 Claude”开源协议抵制，引发 11 万条热议并拖累股价走低。</div>\n<br/><small>110,000 posts</small>\n</li>\n</ol>\n<h3>📂 Music · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%23SASUKE2026&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">#SASUKE2026</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>TBS 王牌极限闯关节目《SASUKE 2026 第 44 届大会》于 12 月 23–24 日连续两晚黄金档各 4 小时播出，Snow Man 岩本照时隔两年回归赛场，百名挑战者向完全制霸发起冲击。</div>\n<br/><small>29,000 posts</small>\n</li>\n</ol>\n<h3>📂 Politics · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Somali&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Somali</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>特朗普政府下令逾 4,400 名尚未取得绿卡的合法入境索马里难民于 2 月 15 日前自行离境（否则面临强制遣返），人权团体已于 12 月 22–23 日在波士顿提起联邦诉讼阻击。</div>\n<br/><small>35,000 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=%23%E6%AF%94%E4%BE%8B%E5%AE%9A%E6%95%B0%E5%89%8A%E6%B8%9B%E5%8F%8D%E5%AF%BE&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">#比例定数削減反対</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>日本临时国会会期末，参议院政治改革特别委员会 12 月 23 日在野党强烈反对下强行表决通过众院比例代表定数削减 31 席法案，国会外爆发抗议，话题热度飙升至 63.6 万。</div>\n<br/><small>636,000 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2026-12-23 18:01 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
+  },
+  "2026-12-24-am": {
+    "timestamp": "2026-12-23T22:01:04.851977+00:00",
+    "date": "2026-12-24",
+    "edition": "am",
+    "title": "X Trending 早报 - 2026-12-24",
+    "count": 10,
+    "edition_summary": "本期聚焦：俄军在圣诞假期停火生效前数小时向乌克兰发动大规模导弹与无人机袭击；美国防长赫格塞斯遭塔克·卡尔森公开指控推动对伊朗战争升级，并被参院军事委员会传唤于 1 月 12 日作证；Team Cherry 惊喜公布《空洞骑士：丝之歌》第二部免费 DLC《Steelslayer》；C 罗率利雅得胜利击败吉达国民夺得沙特超级杯。",
+    "topics": [
+      {
+        "id": "twitter://trending/2135634460175728839",
+        "headline": "Russia Hits Ukraine with Missiles and Drones Hours Before Ceasefire",
+        "normalized_headline": "russia hits ukraine with missiles and drones hours before ceasefire",
+        "category": "AI · News",
+        "url": "twitter://trending/2135634460175728839"
+      },
+      {
+        "id": "twitter://search/?query=Hegseth&src=trend_click&pc=true&vertical=trends",
+        "headline": "Hegseth",
+        "normalized_headline": "hegseth",
+        "category": "Politics · Trending",
+        "url": "twitter://search/?query=Hegseth&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://search/?query=Belgium&src=trend_click&pc=true&vertical=trends",
+        "headline": "Belgium",
+        "normalized_headline": "belgium",
+        "category": "Politics · Trending",
+        "url": "twitter://search/?query=Belgium&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://search/?query=%22Peter+Obi%22&src=trend_click&pc=true&vertical=trends",
+        "headline": "Peter Obi",
+        "normalized_headline": "peter obi",
+        "category": "Politics · Trending",
+        "url": "twitter://search/?query=%22Peter+Obi%22&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://search/?query=Atiku&src=trend_click&pc=true&vertical=trends",
+        "headline": "Atiku",
+        "normalized_headline": "atiku",
+        "category": "Politics · Trending",
+        "url": "twitter://search/?query=Atiku&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://search/?query=%22Hollow+Knight%22&src=trend_click&pc=true&vertical=trends",
+        "headline": "Hollow Knight",
+        "normalized_headline": "hollow knight",
+        "category": "Gaming · Trending",
+        "url": "twitter://search/?query=%22Hollow+Knight%22&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "eventsummary-120677-『鳴潮』大型新章開幕",
+        "headline": "『鳴潮』大型新章開幕",
+        "normalized_headline": "鳴潮 大型新章開幕",
+        "category": "Trending",
+        "url": ""
+      },
+      {
+        "id": "twitter://search/?query=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%A4%E3%83%96&src=trend_click&pc=true&vertical=trends",
+        "headline": "クリスマスイブ",
+        "normalized_headline": "クリスマスイブ",
+        "category": "Trending in Japan",
+        "url": "twitter://search/?query=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%A4%E3%83%96&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://trending/2135581756053172445",
+        "headline": "Ronaldo Leads Al Nassr to Saudi Super Cup Glory Over Al Ahli",
+        "normalized_headline": "ronaldo leads al nassr to saudi super cup glory over al ahli",
+        "category": "AI · Sports",
+        "url": "twitter://trending/2135581756053172445"
+      },
+      {
+        "id": "twitter://trending/2135731436716003830",
+        "headline": "Luis Enrique Dodges Dream Barcelona Final, Eyes Real Madrid Clash",
+        "normalized_headline": "luis enrique dodges dream barcelona final eyes real madrid clash",
+        "category": "AI · Other",
+        "url": "twitter://trending/2135731436716003830"
+      }
+    ],
+    "html": "<h2>📊 X Trending 早报 - 2026-12-24</h2>\n<p><strong>本期精选话题数：</strong>10（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>本期聚焦：俄军在圣诞假期停火生效前数小时向乌克兰发动大规模导弹与无人机袭击；美国防长赫格塞斯遭塔克·卡尔森公开指控推动对伊朗战争升级，并被参院军事委员会传唤于 1 月 12 日作证；Team Cherry 惊喜公布《空洞骑士：丝之歌》第二部免费 DLC《Steelslayer》；C 罗率利雅得胜利击败吉达国民夺得沙特超级杯。</div>\n<hr/>\n<h3>📂 AI · News</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Russia%20Hits%20Ukraine%20with%20Missiles%20and%20Drones%20Hours%20Before%20Ceasefire&amp;src=trend_click\" target=\"_blank\">Russia Hits Ukraine with Missiles and Drones Hours Before Ceasefire</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>在圣诞假期 48 小时临时停火生效前数小时，俄军向乌克兰多地发动新一轮导弹与无人机袭击；北约秘书长吕特对停火表示欢迎，但强调乌克兰需要持久和平。</div>\n<br/><small>168,000 posts • Updated: 15 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Other</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Luis%20Enrique%20Dodges%20Dream%20Barcelona%20Final%2C%20Eyes%20Real%20Madrid%20Clash&amp;src=trend_click\" target=\"_blank\">Luis Enrique Dodges Dream Barcelona Final, Eyes Real Madrid Clash</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>路易斯·恩里克在谈及决赛潜在对手时避谈与老东家巴塞罗那会师的“梦幻剧本”，直言更期待迎战皇家马德里。</div>\n<br/><small>12,000 posts • Updated: 9 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Sports</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Ronaldo%20Leads%20Al%20Nassr%20to%20Saudi%20Super%20Cup%20Glory%20Over%20Al%20Ahli&amp;src=trend_click\" target=\"_blank\">Ronaldo Leads Al Nassr to Saudi Super Cup Glory Over Al Ahli</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>沙特超级杯决赛中，C 罗率领利雅得胜利击败吉达国民捧起冠军奖杯，夺冠画面引爆全球球迷 51 万条热烈庆祝与讨论。</div>\n<br/><small>510,000 posts • Updated: 19 hours ago</small>\n</li>\n</ol>\n<h3>📂 Gaming · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%22Hollow+Knight%22&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Hollow Knight</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>Team Cherry 于 12 月 23 日惊喜公布《空洞骑士：丝之歌》第二部免费大型 DLC《Steelslayer》（2027 年推出），讲述钢铁刺客 Sharpe 追杀大黄蜂的故事，并同步推出 1.1.33502 补丁。</div>\n<br/><small>31,900 posts</small>\n</li>\n</ol>\n<h3>📂 Politics · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Hegseth&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Hegseth</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>保守派名嘴塔克·卡尔森公开指控美国防长赫格塞斯密谋在 1 月新国会就职前全面打击伊朗能源设施，遭后者怒斥“造谣”；同时参院军事委员会已传唤其于 1 月 12 日就伊朗战事作证。</div>\n<br/><small>67,500 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Belgium&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Belgium</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>比利时国防部 12 月 23 日公布 2027 年北约行动计划（拟向冰岛部署 6 架 F-35 并在东欧首派 MQ-9B 无人机），但美国驻比大使公开施压批评其推迟增购 11 架 F-35 战机。</div>\n<br/><small>10,600 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=%22Peter+Obi%22&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Peter Obi</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>尼日利亚 2027 年 1 月大选前夕，候选人彼得·奥比 12 月 23 日召开记者会强烈谴责拉各斯针对支持者的暴力袭击，并回应早年离岸资产质疑，放话愿为“新尼日利亚”付出任何代价。</div>\n<br/><small>140,000 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Atiku&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Atiku</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>尼日利亚阿布贾上诉法院 12 月 23 日维持下级法院裁决，认定非洲民主大会党（ADC）领导层及前副总统阿提库·阿布巴卡尔的总统提名程序无效，给其参选资格蒙上阴影。</div>\n<br/><small>14,600 posts</small>\n</li>\n</ol>\n<h3>📂 Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%E3%80%8E%E9%B3%B4%E6%BD%AE%E3%80%8F%E5%A4%A7%E5%9E%8B%E6%96%B0%E7%AB%A0%E9%96%8B%E5%B9%95&amp;src=trend_click\" target=\"_blank\">『鳴潮』大型新章開幕</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>开放世界动作 RPG《鸣潮（Wuthering Waves）》已开启 Ver.4.0 大型新章“永远燃烧的余烬”，解锁西境新区域与可飞行潜水的专用机甲，同时推进多端 120fps 与容量优化。</div>\n</li>\n</ol>\n<h3>📂 Trending in Japan</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%A4%E3%83%96&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">クリスマスイブ</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>12 月 24 日迎来平安夜（クリスマスイブ），日本网友在 X 平台晒出圣诞蛋糕、炸鸡聚餐、城市灯饰与二次元节日贺图，讨论量接近 20 万条。</div>\n<br/><small>195,000 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2026-12-24 06:01 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
   }
 }
