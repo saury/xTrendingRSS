@@ -1,64 +1,4 @@
 {
-  "2026-12-23-pm": {
-    "timestamp": "2026-12-23T10:01:04.645964+00:00",
-    "date": "2026-12-23",
-    "edition": "pm",
-    "title": "X Trending 晚报 - 2026-12-23",
-    "count": 7,
-    "edition_summary": "本期聚焦：Anthropic 因对 Opus 5.6 限制外部大模型预训练研究引爆“#DeClaude”开发者抵制潮并拖累股价；特朗普政府下令逾 4,400 名索马里难民限期自行离境遭联邦诉讼挑战；日本参院特委会在反对声中强行表决通过众院比例代表定数削减法案；特朗普在海湖庄园会见以色列新总理艾森科特。",
-    "topics": [
-      {
-        "id": "twitter://search/?query=Anthropic&src=trend_click&pc=true&vertical=trends",
-        "headline": "Anthropic",
-        "normalized_headline": "anthropic",
-        "category": "Business & finance · Trending",
-        "url": "twitter://search/?query=Anthropic&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://trending/2135006216254570868",
-        "headline": "Trump Hosts Israel's New PM Eisenkot at Mar-a-Lago, Gifts Olive Tree from Hamas Rockets",
-        "normalized_headline": "trump hosts israel s new pm eisenkot at mar a lago gifts olive tree from hamas rockets",
-        "category": "AI · Other",
-        "url": "twitter://trending/2135006216254570868"
-      },
-      {
-        "id": "twitter://search/?query=Somali&src=trend_click&pc=true&vertical=trends",
-        "headline": "Somali",
-        "normalized_headline": "somali",
-        "category": "Politics · Trending",
-        "url": "twitter://search/?query=Somali&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://search/?query=%23%E6%AF%94%E4%BE%8B%E5%AE%9A%E6%95%B0%E5%89%8A%E6%B8%9B%E5%8F%8D%E5%AF%BE&src=trend_click&pc=true&vertical=trends",
-        "headline": "#比例定数削減反対",
-        "normalized_headline": "比例定数削減反対",
-        "category": "Politics · Trending",
-        "url": "twitter://search/?query=%23%E6%AF%94%E4%BE%8B%E5%AE%9A%E6%95%B0%E5%89%8A%E6%B8%9B%E5%8F%8D%E5%AF%BE&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://trending/2135491182868447656",
-        "headline": "Travis Scott Drops GTA VI Star in 'BURN THIS SH*T DOWN' Video",
-        "normalized_headline": "travis scott drops gta vi star in burn this sh t down video",
-        "category": "AI · Entertainment",
-        "url": "twitter://trending/2135491182868447656"
-      },
-      {
-        "id": "twitter://trending/2135418803106492704",
-        "headline": "Manni L. Perez Shares Gratitude and Burnout in GTA VI Holiday Reflection",
-        "normalized_headline": "manni l perez shares gratitude and burnout in gta vi holiday reflection",
-        "category": "AI · Entertainment",
-        "url": "twitter://trending/2135418803106492704"
-      },
-      {
-        "id": "twitter://search/?query=%23SASUKE2026&src=trend_click&pc=true&vertical=trends",
-        "headline": "#SASUKE2026",
-        "normalized_headline": "sasuke2026",
-        "category": "Music · Trending",
-        "url": "twitter://search/?query=%23SASUKE2026&src=trend_click&pc=true&vertical=trends"
-      }
-    ],
-    "html": "<h2>📊 X Trending 晚报 - 2026-12-23</h2>\n<p><strong>本期精选话题数：</strong>7（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>本期聚焦：Anthropic 因对 Opus 5.6 限制外部大模型预训练研究引爆“#DeClaude”开发者抵制潮并拖累股价；特朗普政府下令逾 4,400 名索马里难民限期自行离境遭联邦诉讼挑战；日本参院特委会在反对声中强行表决通过众院比例代表定数削减法案；特朗普在海湖庄园会见以色列新总理艾森科特。</div>\n<hr/>\n<h3>📂 AI · Entertainment</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Travis%20Scott%20Drops%20GTA%20VI%20Star%20in%20%27BURN%20THIS%20SH%2AT%20DOWN%27%20Video&amp;src=trend_click\" target=\"_blank\">Travis Scott Drops GTA VI Star in &#x27;BURN THIS SH*T DOWN&#x27; Video</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>说唱巨星 Travis Scott 发布新单曲《BURN THIS SH*T DOWN》MV，邀请《GTA VI》核心演员出演并融入浓郁的罪恶都市视觉元素，吸引 2.5 万条跨界热议。</div>\n<br/><small>25,000 posts • Updated: 13 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Manni%20L.%20Perez%20Shares%20Gratitude%20and%20Burnout%20in%20GTA%20VI%20Holiday%20Reflection&amp;src=trend_click\" target=\"_blank\">Manni L. Perez Shares Gratitude and Burnout in GTA VI Holiday Reflection</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>《GTA VI》女主角露西亚演员 Manni L. Perez 在年末感言中分享了对玩家支持的感激以及高强度工作后的身心疲惫，获得社区暖心声援。</div>\n<br/><small>2,400 posts • Updated: 18 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Other</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Trump%20Hosts%20Israel%27s%20New%20PM%20Eisenkot%20at%20Mar-a-Lago%2C%20Gifts%20Olive%20Tree%20from%20Hamas%20Rockets&amp;src=trend_click\" target=\"_blank\">Trump Hosts Israel&#x27;s New PM Eisenkot at Mar-a-Lago, Gifts Olive Tree from Hamas Rockets</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>美国总统特朗普在海湖庄园接待以色列新任总理加迪·艾森科特（Gadi Eisenkot），获赠一棵由哈马斯火箭弹残骸铸造的橄榄树雕塑，引发 21.7 万条热议。</div>\n<br/><small>217,000 posts • Updated: 1 day ago</small>\n</li>\n</ol>\n<h3>📂 Business &amp; finance · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Anthropic&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Anthropic</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>Anthropic 禁止外部用户用 Claude Opus 5.6 从事大模型预训练研究却豁免内部团队，引爆“#DeClaude”退订潮与“MIT+禁用 Claude”开源协议抵制，引发 11 万条热议并拖累股价走低。</div>\n<br/><small>110,000 posts</small>\n</li>\n</ol>\n<h3>📂 Music · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%23SASUKE2026&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">#SASUKE2026</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>TBS 王牌极限闯关节目《SASUKE 2026 第 44 届大会》于 12 月 23–24 日连续两晚黄金档各 4 小时播出，Snow Man 岩本照时隔两年回归赛场，百名挑战者向完全制霸发起冲击。</div>\n<br/><small>29,000 posts</small>\n</li>\n</ol>\n<h3>📂 Politics · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Somali&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Somali</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>特朗普政府下令逾 4,400 名尚未取得绿卡的合法入境索马里难民于 2 月 15 日前自行离境（否则面临强制遣返），人权团体已于 12 月 22–23 日在波士顿提起联邦诉讼阻击。</div>\n<br/><small>35,000 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=%23%E6%AF%94%E4%BE%8B%E5%AE%9A%E6%95%B0%E5%89%8A%E6%B8%9B%E5%8F%8D%E5%AF%BE&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">#比例定数削減反対</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>日本临时国会会期末，参议院政治改革特别委员会 12 月 23 日在野党强烈反对下强行表决通过众院比例代表定数削减 31 席法案，国会外爆发抗议，话题热度飙升至 63.6 万。</div>\n<br/><small>636,000 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2026-12-23 18:01 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
-  },
   "2026-12-24-am": {
     "timestamp": "2026-12-23T22:01:04.851977+00:00",
     "date": "2026-12-24",
@@ -971,5 +911,79 @@
       }
     ],
     "html": "<h2>📊 X Trending 早报 - 2026-12-30</h2>\n<p><strong>本期精选话题数：</strong>8（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>本期聚焦：韩国情院披露朝鲜 2026 年窃取加密货币达创纪录的约 70 亿美元，且被曝利用生成式 AI 伪装渗透日本地方 IT 企业为核导研发创汇；特朗普晒出的古巴武器照遭专家调侃为“Temu 版武器”；舒默率 17 名民主党参议员致函要求白宫就对古动武作出法律解释；MCP 加速成为 AI 智能体连接工具的行业标准。</div>\n<hr/>\n<h3>📂 AI · Entertainment</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Avengers%3A%20Doomsday%20Clip%20Reunites%20Yelena%20and%20Steve%20in%20Natasha%20Tribute&amp;src=trend_click\" target=\"_blank\">Avengers: Doomsday Clip Reunites Yelena and Steve in Natasha Tribute</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>《复仇者联盟：毁灭日》最新流出的感人片段曝光：叶莲娜与史蒂夫·罗杰斯重逢并共同缅怀“黑寡妇”娜塔莎，这一情怀向联动迅速在漫威影迷圈引发热议。</div>\n<br/><small>12,000 posts</small>\n</li>\n</ol>\n<h3>📂 AI · News</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=MCP%20Emerges%20as%20Standard%20for%20AI%20Agent%20Tool%20Connections&amp;src=trend_click\" target=\"_blank\">MCP Emerges as Standard for AI Agent Tool Connections</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>Model Context Protocol（MCP）正迅速确立为 AI 智能体连接外部工具与数据源的通用行业标准，开发者社区围绕协议生态兼容与自动化工作流集成展开热议。</div>\n<br/><small>6,200 posts • Updated: 2 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Google%20Prepares%20Gemini%20Bots%20for%20Antigravity%20Platform%20Launch&amp;src=trend_click\" target=\"_blank\">Google Prepares Gemini Bots for Antigravity Platform Launch</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>Google 被曝正筹备为 Antigravity 平台上线全新的 Gemini Bots 能力，引发 AI 开发者与极客群体对智能体编排与自动化工具链演进的密切关注。</div>\n<br/><small>9,700 posts • Updated: 1 day ago</small>\n</li>\n</ol>\n<h3>📂 Gaming · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Jill&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Jill</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>《生化危机》经典女主角吉尔·瓦伦丁登上游戏热搜：一方面其角色皮肤随联动回归《堡垒之夜》商店引发玩家晒图热潮，另一方面开发者年末访谈未提及吉尔，引发粉丝对正统续作回归的强烈呼吁。</div>\n<br/><small>45,000 posts</small>\n</li>\n</ol>\n<h3>📂 Politics · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%E6%A0%B8%E9%96%8B%E7%99%BA%E3%81%AE%E5%A4%96%E8%B2%A8%E7%A8%BC%E3%81%8E&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">核開発の外貨稼ぎ</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>韩国国家情报院 29 日通报，2026 年朝鲜黑客窃取加密资产规模达创纪录的约 70 亿美元；日媒同时曝光朝鲜 IT 人员利用生成式 AI 伪造身份潜入日本地方企业远程接单，以此绕过制裁为核开发筹资。</div>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Temu&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Temu</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>特朗普公布美军打击古巴后所展示的“威胁性无人机与导弹”照片，因线缆外露、做工简陋遭军事专家和外媒戏称为“Temu 版武器”或“Temu 古巴导弹危机”，意外令该电商平台登上政治热搜。</div>\n<br/><small>28,100 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Chuck&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Chuck</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>候任参议院多数党领袖查克·舒默联手 17 名民主党参议员致函特朗普，要求停止未经授权对古巴动武并在 1 月 4 日前提交法律依据；舒默 29 日同时公布了新一届国会参院民主党各委员会主席名单。</div>\n<br/><small>54,500 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Sifuna&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Sifuna</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>肯尼亚内罗毕参议员埃德温·西富纳在西部巡回造势期间与总统鲁托爆发激烈口水战：鲁托翻旧账质疑其过往操守，西富纳强硬回击要求对方拿出证据对簿公堂；肯刑事调查局亦出面否认针对集会的“暗杀小队”传闻。</div>\n<br/><small>146,000 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2026-12-30 06:01 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
+  },
+  "2026-12-30-pm": {
+    "timestamp": "2026-12-30T10:05:49.707642+00:00",
+    "date": "2026-12-30",
+    "edition": "pm",
+    "title": "X Trending 晚报 - 2026-12-30",
+    "count": 9,
+    "edition_summary": "本期聚焦：美参院民主党领袖舒默将外交委员会席位授予费特曼而非新晋参议员埃尔-赛义德，引发进步派与 AIPAC 游说争议；阿根廷正式敲定 50 万美元“黄金护照”新规并明令禁止加密货币出资；尼日利亚选举委员会正式公布 2027 年 1 月 16 日大选公告；运营 75 年的秋叶原站经典牛奶摊宣布停业；阿里发布 Qwen-Image-3.5 图像编辑模型。",
+    "topics": [
+      {
+        "id": "twitter://trending/2137978374429585839",
+        "headline": "Schumer Assigns Fetterman to Foreign Relations, Passes Over El-Sayed",
+        "normalized_headline": "schumer assigns fetterman to foreign relations passes over el sayed",
+        "category": "AI · Other",
+        "url": "twitter://trending/2137978374429585839"
+      },
+      {
+        "id": "twitter://search/?query=Argentina&src=trend_click&pc=true&vertical=trends",
+        "headline": "Argentina",
+        "normalized_headline": "argentina",
+        "category": "Politics · Trending",
+        "url": "twitter://search/?query=Argentina&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://search/?query=INEC&src=trend_click&pc=true&vertical=trends",
+        "headline": "INEC",
+        "normalized_headline": "inec",
+        "category": "Politics · Trending",
+        "url": "twitter://search/?query=INEC&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://trending/2138189465306714219",
+        "headline": "Alibaba Releases Qwen-Image-3.5 for Stable Image Editing",
+        "normalized_headline": "alibaba releases qwen image 3 5 for stable image editing",
+        "category": "AI · News",
+        "url": "twitter://trending/2138189465306714219"
+      },
+      {
+        "id": "twitter://trending/2138117563683135642",
+        "headline": "Akihabara Station's Beloved Milk Stand Closes After 75 Years",
+        "normalized_headline": "akihabara station s beloved milk stand closes after 75 years",
+        "category": "AI · News",
+        "url": "twitter://trending/2138117563683135642"
+      },
+      {
+        "id": "twitter://search/?query=%23%E6%97%A5%E6%9C%AC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%A7%E8%B3%9E&src=trend_click&pc=true&vertical=trends",
+        "headline": "#日本レコード大賞",
+        "normalized_headline": "日本レコード大賞",
+        "category": "Entertainment · Trending",
+        "url": "twitter://search/?query=%23%E6%97%A5%E6%9C%AC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%A7%E8%B3%9E&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://trending/2137631380276158801",
+        "headline": "GTA 6 Fans Love Jason and Lucia's Relationship Tweaks and Chemistry",
+        "normalized_headline": "gta 6 fans love jason and lucia s relationship tweaks and chemistry",
+        "category": "AI · Entertainment",
+        "url": "twitter://trending/2137631380276158801"
+      },
+      {
+        "id": "twitter://trending/2138008514622525834",
+        "headline": "Spider-Man: Brand New Day Screenplay Reveals Dark Emotional Moments",
+        "normalized_headline": "spider man brand new day screenplay reveals dark emotional moments",
+        "category": "AI · Entertainment",
+        "url": "twitter://trending/2138008514622525834"
+      },
+      {
+        "id": "twitter://search/?query=Asake&src=trend_click&pc=true&vertical=trends",
+        "headline": "Asake",
+        "normalized_headline": "asake",
+        "category": "Music · Trending",
+        "url": "twitter://search/?query=Asake&src=trend_click&pc=true&vertical=trends"
+      }
+    ],
+    "html": "<h2>📊 X Trending 晚报 - 2026-12-30</h2>\n<p><strong>本期精选话题数：</strong>9（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>本期聚焦：美参院民主党领袖舒默将外交委员会席位授予费特曼而非新晋参议员埃尔-赛义德，引发进步派与 AIPAC 游说争议；阿根廷正式敲定 50 万美元“黄金护照”新规并明令禁止加密货币出资；尼日利亚选举委员会正式公布 2027 年 1 月 16 日大选公告；运营 75 年的秋叶原站经典牛奶摊宣布停业；阿里发布 Qwen-Image-3.5 图像编辑模型。</div>\n<hr/>\n<h3>📂 AI · Entertainment</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=GTA%206%20Fans%20Love%20Jason%20and%20Lucia%27s%20Relationship%20Tweaks%20and%20Chemistry&amp;src=trend_click\" target=\"_blank\">GTA 6 Fans Love Jason and Lucia&#x27;s Relationship Tweaks and Chemistry</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>《GTA 6》双主角杰森与露西娅的感情线细节与动态化学反应在玩家群体中收获海量好评，众多玩家分享两人在剧情与日常互动中的细节设计，话题热度达 13.8 万条。</div>\n<br/><small>138,000 posts • Updated: 1 day ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Spider-Man%3A%20Brand%20New%20Day%20Screenplay%20Reveals%20Dark%20Emotional%20Moments&amp;src=trend_click\" target=\"_blank\">Spider-Man: Brand New Day Screenplay Reveals Dark Emotional Moments</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>《蜘蛛侠：崭新之日》（Spider-Man: Brand New Day）剧本相关细节曝光，片中更具压抑感与情感深度的暗黑转折片段在漫威影迷圈掀起 9 万条讨论。</div>\n<br/><small>90,000 posts • Updated: 14 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · News</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Alibaba%20Releases%20Qwen-Image-3.5%20for%20Stable%20Image%20Editing&amp;src=trend_click\" target=\"_blank\">Alibaba Releases Qwen-Image-3.5 for Stable Image Editing</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>阿里巴巴正式发布图像编辑模型 Qwen-Image-3.5，主打更稳定的图像局部编辑与指令一致性表现，吸引 AI 开源社区与视觉创作者关注测试。</div>\n<br/><small>1,300 posts • Updated: 2 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Akihabara%20Station%27s%20Beloved%20Milk%20Stand%20Closes%20After%2075%20Years&amp;src=trend_click\" target=\"_blank\">Akihabara Station&#x27;s Beloved Milk Stand Closes After 75 Years</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>位于东京 JR 秋叶原站总武线站台、陪伴上班族与旅人长达 75 年的经典玻璃瓶装牛奶小卖部宣布关门谢幕，引发大批日本网友晒出最后打卡照怀念昭和风情。</div>\n<br/><small>20,000 posts • Updated: 7 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Other</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Schumer%20Assigns%20Fetterman%20to%20Foreign%20Relations%2C%20Passes%20Over%20El-Sayed&amp;src=trend_click\" target=\"_blank\">Schumer Assigns Fetterman to Foreign Relations, Passes Over El-Sayed</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>参议院民主党领袖查克·舒默公布新一届国会委员会任命，将参院外交委员会关键席位交给亲以色列立场鲜明的约翰·费特曼，却跳过密歇根州当选参议员阿卜杜勒·埃尔-赛义德，引爆美进步派舆论与 AIPAC 游说争议。</div>\n<br/><small>217,000 posts • Updated: 16 hours ago</small>\n</li>\n</ol>\n<h3>📂 Entertainment · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%23%E6%97%A5%E6%9C%AC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%A7%E8%B3%9E&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">#日本レコード大賞</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>第 68 届《闪耀！日本唱片大赏》于 12 月 30 日傍晚起在 TBS 电视台现场直播，Mrs. GREEN APPLE、BE:FIRST、ILLIT、=LOVE 等 10 组优秀作品奖得主现场角逐年度最高唱片大赏。</div>\n<br/><small>87,900 posts</small>\n</li>\n</ol>\n<h3>📂 Music · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Asake&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Asake</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>尼日利亚 Afrobeats 歌手 Asake 在其专辑《M$NEY》以近 4.91 亿次播放登顶 2026 年本土年榜之际，高调发文自封“非洲第一大艺人”并透露明年计划寻找结婚对象，引发乐迷激烈争论。</div>\n<br/><small>36,100 posts</small>\n</li>\n</ol>\n<h3>📂 Politics · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Argentina&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Argentina</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>阿根廷政府在官方公报正式落地投资入籍“黄金护照”新规（30 日生效）：单人最低捐款门槛上调至 50 万美元或认购 100 万美元七年期零息国债，增设居留要求，并遵照反洗钱标准明令禁止使用加密货币及稳定币出资。</div>\n<br/><small>211,000 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=INEC&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">INEC</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>尼日利亚独立国家选举委员会（INEC）于 29 日正式发布大选公告，确认总统及国民议会选举将于 2027 年 1 月 16 日举行（正式进入 18 天倒计时），并完成新任专员宣誓与阿南布拉中区补选初选监督。</div>\n<br/><small>78,900 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2026-12-30 18:05 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
   }
 }
