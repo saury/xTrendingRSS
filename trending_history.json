@@ -1,166 +1,4 @@
 {
-  "2026-12-25-pm": {
-    "timestamp": "2026-12-25T10:01:12.331173+00:00",
-    "date": "2026-12-25",
-    "edition": "pm",
-    "title": "X Trending 晚报 - 2026-12-25",
-    "count": 11,
-    "edition_summary": "本期聚焦：日本个人番号门户 Mynaportal 爆出数据泄露隐患，恐波及 30 万人；高市早苗就自卫队队员死亡事件留任防卫相小泉进次郎引发争议；英超圣诞榜阿森纳领跑而曼联垫底；拳坛爆冷，杰克·保罗第六回合遭塞德里克·杜姆贝 KO。",
-    "topics": [
-      {
-        "id": "twitter://trending/2136379579992510596",
-        "headline": "Japan Data Breach May Expose 300,000 People's Info via Mynaportal",
-        "normalized_headline": "japan data breach may expose 300 000 people s info via mynaportal",
-        "category": "AI · News",
-        "url": "twitter://trending/2136379579992510596"
-      },
-      {
-        "id": "twitter://trending/2136333291343249762",
-        "headline": "Takaichi Keeps Defense Minister Koizumi Despite SDF Death Criticism",
-        "normalized_headline": "takaichi keeps defense minister koizumi despite sdf death criticism",
-        "category": "AI · Other",
-        "url": "twitter://trending/2136333291343249762"
-      },
-      {
-        "id": "twitter://trending/2135713436541579551",
-        "headline": "Arsenal Top Premier League at Christmas, United Rock Bottom",
-        "normalized_headline": "arsenal top premier league at christmas united rock bottom",
-        "category": "AI · Sports",
-        "url": "twitter://trending/2135713436541579551"
-      },
-      {
-        "id": "twitter://trending/2136341782828826915",
-        "headline": "Salah's Family Christmas Post Draws Mixed Fan Reactions",
-        "normalized_headline": "salah s family christmas post draws mixed fan reactions",
-        "category": "AI · Sports",
-        "url": "twitter://trending/2136341782828826915"
-      },
-      {
-        "id": "twitter://trending/2135713432640872868",
-        "headline": "Jake Paul Knocked Out by Cédric Doumbé in Sixth Round",
-        "normalized_headline": "jake paul knocked out by cédric doumbé in sixth round",
-        "category": "AI · Other",
-        "url": "twitter://trending/2135713432640872868"
-      },
-      {
-        "id": "twitter://search/?query=Tinubu&src=trend_click&pc=true&vertical=trends",
-        "headline": "Tinubu",
-        "normalized_headline": "tinubu",
-        "category": "Politics · Trending",
-        "url": "twitter://search/?query=Tinubu&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://search/?query=%22Lamine+Yamal%22&src=trend_click&pc=true&vertical=trends",
-        "headline": "Lamine Yamal",
-        "normalized_headline": "lamine yamal",
-        "category": "Sports · Trending",
-        "url": "twitter://search/?query=%22Lamine+Yamal%22&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://search/?query=Eagles&src=trend_click&pc=true&vertical=trends",
-        "headline": "Eagles",
-        "normalized_headline": "eagles",
-        "category": "Sports · Trending",
-        "url": "twitter://search/?query=Eagles&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://trending/2135342442148774176",
-        "headline": "GTA 6 Players Critique Sleep Mechanics After Launch",
-        "normalized_headline": "gta 6 players critique sleep mechanics after launch",
-        "category": "AI · Entertainment",
-        "url": "twitter://trending/2135342442148774176"
-      },
-      {
-        "id": "twitter://search/?query=%23M%E3%82%B9%E3%83%86SUPERLIVE&src=trend_click&pc=true&vertical=trends",
-        "headline": "#MステSUPERLIVE",
-        "normalized_headline": "mステsuperlive",
-        "category": "Trending in Japan",
-        "url": "twitter://search/?query=%23M%E3%82%B9%E3%83%86SUPERLIVE&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://trending/2136284280011604172",
-        "headline": "Fans Honor Beloved Baby Macaque Punch with Christmas Tributes",
-        "normalized_headline": "fans honor beloved baby macaque punch with christmas tributes",
-        "category": "AI · Entertainment",
-        "url": "twitter://trending/2136284280011604172"
-      }
-    ],
-    "html": "<h2>📊 X Trending 晚报 - 2026-12-25</h2>\n<p><strong>本期精选话题数：</strong>11（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>本期聚焦：日本个人番号门户 Mynaportal 爆出数据泄露隐患，恐波及 30 万人；高市早苗就自卫队队员死亡事件留任防卫相小泉进次郎引发争议；英超圣诞榜阿森纳领跑而曼联垫底；拳坛爆冷，杰克·保罗第六回合遭塞德里克·杜姆贝 KO。</div>\n<hr/>\n<h3>📂 AI · Entertainment</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=GTA%206%20Players%20Critique%20Sleep%20Mechanics%20After%20Launch&amp;src=trend_click\" target=\"_blank\">GTA 6 Players Critique Sleep Mechanics After Launch</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>《GTA 6》发售后，部分玩家在社交平台集中吐槽游戏内的睡眠恢复机制，认为相关设定在一定程度上拖慢了开放世界探索与任务衔接的节奏。</div>\n<br/><small>112,000 posts • Updated: 2 days ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Fans%20Honor%20Beloved%20Baby%20Macaque%20Punch%20with%20Christmas%20Tributes&amp;src=trend_click\" target=\"_blank\">Fans Honor Beloved Baby Macaque Punch with Christmas Tributes</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>因紧抱宜家猩猩玩偶走红全球、却于 12 月 11 日因病早逝的日本千叶县市川市动植物园网红小猕猴“Punch（パンチのくん）”，在圣诞节迎来大批粉丝的鲜花与纪念绘本悼念。</div>\n<br/><small>4,600 posts • Updated: 8 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · News</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Japan%20Data%20Breach%20May%20Expose%20300%2C000%20People%27s%20Info%20via%20Mynaportal&amp;src=trend_click\" target=\"_blank\">Japan Data Breach May Expose 300,000 People&#x27;s Info via Mynaportal</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>日本政府数字政务平台 Mynaportal 传出潜在数据泄露事件，恐导致多达 30 万名民众的个人信息暴露，引发日本网民对个人番号（My Number）系统安全性的强烈担忧。</div>\n<br/><small>24,000 posts • Updated: 2 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Other</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Takaichi%20Keeps%20Defense%20Minister%20Koizumi%20Despite%20SDF%20Death%20Criticism&amp;src=trend_click\" target=\"_blank\">Takaichi Keeps Defense Minister Koizumi Despite SDF Death Criticism</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>面对外界围绕自卫队队员死亡事件对防卫省问责的批评声浪，日本首相高市早苗仍决定留任防卫大臣小泉进次郎，此举在日本政坛及社交媒体上引发广泛争议。</div>\n<br/><small>18,000 posts • Updated: 5 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Jake%20Paul%20Knocked%20Out%20by%20C%C3%A9dric%20Doumb%C3%A9%20in%20Sixth%20Round&amp;src=trend_click\" target=\"_blank\">Jake Paul Knocked Out by Cédric Doumbé in Sixth Round</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>跨界拳手兼网红杰克·保罗在最新对决中于第六回合遭法国搏击名将塞德里克·杜姆贝击倒（KO）落败，这场极具话题性的比赛结果在格斗与体育圈掀起热烈讨论。</div>\n<br/><small>96,000 posts • Updated: 1 day ago</small>\n</li>\n</ol>\n<h3>📂 AI · Sports</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Arsenal%20Top%20Premier%20League%20at%20Christmas%2C%20United%20Rock%20Bottom&amp;src=trend_click\" target=\"_blank\">Arsenal Top Premier League at Christmas, United Rock Bottom</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>本赛季英超圣诞节积分榜格局引发球迷热议：阿森纳高居榜首领跑“圣诞冠军”，而传统豪门曼联则跌入谷底，两队迥异的赛季走势成为圣诞期间足坛讨论焦点。</div>\n<br/><small>206,000 posts • Updated: 1 day ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Salah%27s%20Family%20Christmas%20Post%20Draws%20Mixed%20Fan%20Reactions&amp;src=trend_click\" target=\"_blank\">Salah&#x27;s Family Christmas Post Draws Mixed Fan Reactions</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>埃及球星萨拉赫按惯例在圣诞节晒出全家在圣诞树前的温馨合影，再度在社交平台引发两极分化的评论与文化讨论，相关帖文在短时间内吸引海量转发与争论。</div>\n<br/><small>180,000 posts • Updated: 4 hours ago</small>\n</li>\n</ol>\n<h3>📂 Politics · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Tinubu&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Tinubu</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>尼日利亚总统博拉·提努布发表 2026 年圣诞致辞，宣称该国正站在“黄金时代”的门槛上，同时承认改革红利尚未惠及所有人；在 2027 年大选临近之际，其乐观表态与高企的生活成本引发反对派与民众激烈辩论。</div>\n<br/><small>126,000 posts</small>\n</li>\n</ol>\n<h3>📂 Sports · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%22Lamine+Yamal%22&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Lamine Yamal</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>巴萨新星拉明·亚马尔因右腿腿筋轻伤缺席 12 月赛事并在迪拜康复，力争 1 月初加泰德比复出；此外乐高集团正式官宣推出亚马尔主题套装，他也入围环球足球奖西甲最佳球员。</div>\n<br/><small>23,900 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Eagles&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Eagles</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>NFL 第 16 周平安夜夜赛中，休斯顿德州人客场以 17 比 13 击败费城老鹰；已提前无缘季后赛的老鹰队遭遇四连败，本赛季伤病与战绩低迷引发当地媒体与球迷广泛热议。</div>\n<br/><small>46,000 posts</small>\n</li>\n</ol>\n<h3>📂 Trending in Japan</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%23M%E3%82%B9%E3%83%86SUPERLIVE&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">#MステSUPERLIVE</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>日本朝日电视台年度圣诞音乐盛典《MUSIC STATION SUPER LIVE 2026》于 12 月 25 日在幕张展览馆直播近 7 小时，汇聚 60 组豪华艺人并呈现节目 40 周年特别串烧与限定合作舞台。</div>\n<br/><small>135,000 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2026-12-25 18:01 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
-  },
-  "2026-12-26-am": {
-    "timestamp": "2026-12-25T22:00:57.165704+00:00",
-    "date": "2026-12-26",
-    "edition": "am",
-    "title": "X Trending 早报 - 2026-12-26",
-    "count": 9,
-    "edition_summary": "本期聚焦：芬兰击落越境俄制 Kh-101 巡航导弹并召见俄大使，北约秘书长谴责称战争风险外溢；孟加拉国前总理哈西娜拟于 12 月 28 日回国引发全国高度戒备与封锁；马斯克与众议员帕内塔因星链调查隔空交锋；HBO 剧版《哈利·波特》首播引发两极评价。",
-    "topics": [
-      {
-        "id": "twitter://trending/2136427577006813242",
-        "headline": "Finland Downs Likely Russian Cruise Missile Near Ammo Depot",
-        "normalized_headline": "finland downs likely russian cruise missile near ammo depot",
-        "category": "AI · News",
-        "url": "twitter://trending/2136427577006813242"
-      },
-      {
-        "id": "twitter://search/?query=Bangladesh&src=trend_click&pc=true&vertical=trends",
-        "headline": "Bangladesh",
-        "normalized_headline": "bangladesh",
-        "category": "Politics · Trending",
-        "url": "twitter://search/?query=Bangladesh&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://trending/2135777310523416915",
-        "headline": "Musk Accuses Rep. Panetta of Treason Over Starlink Probe Demand",
-        "normalized_headline": "musk accuses rep panetta of treason over starlink probe demand",
-        "category": "AI · News",
-        "url": "twitter://trending/2135777310523416915"
-      },
-      {
-        "id": "twitter://search/?query=%E5%A4%A7%E9%9B%AA%E8%AD%A6%E5%A0%B1&src=trend_click&pc=true&vertical=trends",
-        "headline": "大雪警報",
-        "normalized_headline": "大雪警報",
-        "category": "World news · Trending",
-        "url": "twitter://search/?query=%E5%A4%A7%E9%9B%AA%E8%AD%A6%E5%A0%B1&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://trending/2136311854313914537",
-        "headline": "HBO's Harry Potter Reboot Debuts with Divided Fan Reactions",
-        "normalized_headline": "hbo s harry potter reboot debuts with divided fan reactions",
-        "category": "AI · Entertainment",
-        "url": "twitter://trending/2136311854313914537"
-      },
-      {
-        "id": "twitter://trending/2135866428301664453",
-        "headline": "Bears Clinch Playoff Spot with 21-19 Nail-Biter Over Packers on Christmas",
-        "normalized_headline": "bears clinch playoff spot with 21 19 nail biter over packers on christmas",
-        "category": "AI · Other",
-        "url": "twitter://trending/2135866428301664453"
-      },
-      {
-        "id": "twitter://search/?query=Newcastle&src=trend_click&pc=true&vertical=trends",
-        "headline": "Newcastle",
-        "normalized_headline": "newcastle",
-        "category": "Sports · Trending",
-        "url": "twitter://search/?query=Newcastle&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://trending/2136468614349734017",
-        "headline": "GTA 6's Creepy Clone Encounters Haunt Players in Port Gellhorn",
-        "normalized_headline": "gta 6 s creepy clone encounters haunt players in port gellhorn",
-        "category": "AI · Entertainment",
-        "url": "twitter://trending/2136468614349734017"
-      },
-      {
-        "id": "eventsummary-120450-日本アニメトレンド大賞",
-        "headline": "日本アニメトレンド大賞",
-        "normalized_headline": "日本アニメトレンド大賞",
-        "category": "Trending",
-        "url": ""
-      }
-    ],
-    "html": "<h2>📊 X Trending 早报 - 2026-12-26</h2>\n<p><strong>本期精选话题数：</strong>9（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>本期聚焦：芬兰击落越境俄制 Kh-101 巡航导弹并召见俄大使，北约秘书长谴责称战争风险外溢；孟加拉国前总理哈西娜拟于 12 月 28 日回国引发全国高度戒备与封锁；马斯克与众议员帕内塔因星链调查隔空交锋；HBO 剧版《哈利·波特》首播引发两极评价。</div>\n<hr/>\n<h3>📂 AI · Entertainment</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=HBO%27s%20Harry%20Potter%20Reboot%20Debuts%20with%20Divided%20Fan%20Reactions&amp;src=trend_click\" target=\"_blank\">HBO&#x27;s Harry Potter Reboot Debuts with Divided Fan Reactions</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>HBO 打造的《哈利·波特》剧集版正式开播，凭借更贴近原著的篇幅赢得部分书迷认可，但选角、美术风格及与经典电影版的对比也引发大批网友争议，在社交平台掀起 32 万条热议。</div>\n<br/><small>320,000 posts • Updated: 18 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=GTA%206%27s%20Creepy%20Clone%20Encounters%20Haunt%20Players%20in%20Port%20Gellhorn&amp;src=trend_click\" target=\"_blank\">GTA 6&#x27;s Creepy Clone Encounters Haunt Players in Port Gellhorn</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>《GTA 6》玩家近日在盖尔霍恩港（Port Gellhorn）区域频繁遭遇诡异的“角色克隆体”奇遇事件，相关实机片段在 X 平台走红，引发玩家对游戏彩蛋与 AI 生成机制的猜测。</div>\n<br/><small>7,300 posts • Updated: 8 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · News</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Finland%20Downs%20Likely%20Russian%20Cruise%20Missile%20Near%20Ammo%20Depot&amp;src=trend_click\" target=\"_blank\">Finland Downs Likely Russian Cruise Missile Near Ammo Depot</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>芬兰总统斯图布与军方证实，芬兰空军日前击落的越境飞行物“极可能”是俄罗斯 Kh-101 巡航导弹；芬兰已召见俄大使要求解释，北约秘书长吕特谴责该事件彰显俄乌冲突外溢风险。</div>\n<br/><small>180,000 posts • Updated: 11 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Musk%20Accuses%20Rep.%20Panetta%20of%20Treason%20Over%20Starlink%20Probe%20Demand&amp;src=trend_click\" target=\"_blank\">Musk Accuses Rep. Panetta of Treason Over Starlink Probe Demand</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>美国民主党众议员吉米·帕内塔呼吁对 SpaceX 旗下“星链”服务展开调查后，埃隆·马斯克在 X 平台强硬回击并指控对方“叛国”，引发美国政界与科技圈关于国安与言论边界的激烈交锋。</div>\n<br/><small>347,000 posts • Updated: 2 days ago</small>\n</li>\n</ol>\n<h3>📂 AI · Other</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Bears%20Clinch%20Playoff%20Spot%20with%2021-19%20Nail-Biter%20Over%20Packers%20on%20Christmas&amp;src=trend_click\" target=\"_blank\">Bears Clinch Playoff Spot with 21-19 Nail-Biter Over Packers on Christmas</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>在 NFL 圣诞大战焦点对决中，芝加哥熊队以 21 比 19 惊险力克宿敌绿湾包装工队，凭此一胜成功锁定本赛季季后赛席位，跌宕起伏的末节攻防令橄榄球迷直呼过瘾。</div>\n<br/><small>155,000 posts • Updated: 2 days ago</small>\n</li>\n</ol>\n<h3>📂 Politics · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Bangladesh&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Bangladesh</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>流亡印度的孟加拉国前总理谢赫·哈西娜所在政党宣布她计划于 12 月 28 日经陆路口岸回国并号召两天全国封锁；当局重申其已被缺席判处死刑，并在首都及边境部署重兵警戒。</div>\n<br/><small>31,500 posts</small>\n</li>\n</ol>\n<h3>📂 Sports · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Newcastle&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Newcastle</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>英超节礼日压轴大战将于 12 月 26 日晚在圣詹姆斯公园球场打响，排名第 8 的纽卡斯尔联主场迎战次席曼城；队长丹·伯恩出战成疑且维萨停赛，同时俱乐部启动新球场球迷意见征集。</div>\n<br/><small>12,100 posts</small>\n</li>\n</ol>\n<h3>📂 Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%E6%97%A5%E6%9C%AC%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E5%A4%A7%E8%B3%9E%20&amp;src=trend_click\" target=\"_blank\">日本アニメトレンド大賞 </a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>ABEMA 主办的日本年度最大规模动画盛典《日本动画趋势大赏 2026》将于 12 月 26 日晚间免费直播，揭晓年度大赏及八大奖项，并集结 FLOW、B 小町等艺人带来特别舞台。</div>\n</li>\n</ol>\n<h3>📂 World news · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%E5%A4%A7%E9%9B%AA%E8%AD%A6%E5%A0%B1&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">大雪警報</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>受今冬最强寒潮与日本海寒带气团辐合带（JPCZ）影响，日本北海道、北陆及西日本日本海沿岸发布“警报级大雪”预警，年末返乡高速公路封闭及新千岁机场等航班取消备受关注。</div>\n<br/><small>11,200 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2026-12-26 06:00 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
-  },
   "2026-12-26-pm": {
     "timestamp": "2026-12-26T10:01:23.129643+00:00",
     "date": "2026-12-26",
@@ -1017,5 +855,79 @@
       }
     ],
     "html": "<h2>📊 X Trending 晚报 - 2027-01-01</h2>\n<p><strong>本期精选话题数：</strong>6（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>2027 元旦晚报聚焦：Grok 5 Beta 正式向部分订阅用户开放内测，依托 22 万颗 Nvidia GB300 集群训练的 1.8T 循环架构引发科技圈热议；NFL 跨年夜激战，猛虎加时 37 比 30 险胜乌鸦锁定美联北区冠军，乔·伯罗轰出 410 码 4 达阵；日本元旦收视王牌《艺人品格大考验 2027》与阔别 29 年复活的《横跨美国终极问答》引爆日推讨论。</div>\n<hr/>\n<h3>📂 AI · News</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Grok%205%20Enters%20Beta%20with%20Top-Tier%20AI%20Benchmarks&amp;src=trend_click\" target=\"_blank\">Grok 5 Enters Beta with Top-Tier AI Benchmarks</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>Grok 5 Beta 于跨年夜正式向 Grok Ultra 订阅用户及受邀测试者开放。该模型采用 1.8 万亿参数循环 Transformer 架构，依托 22 万颗 Nvidia GB300 历时 11 天预训练完成，在速度与工程基准上引发 AI 圈热议。</div>\n<br/><small>121,000 posts • Updated: 11 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=World%20Rings%20in%202027%20with%20Fireworks%2C%20Memes%2C%20and%20Team%20Cheers&amp;src=trend_click\" target=\"_blank\">World Rings in 2027 with Fireworks, Memes, and Team Cheers</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>随着欧美各地陆续迈入 2027 年，伦敦、纽约及多国地标烟火璀璨绽放，全球网友在 X 平台以新年热梗、进度条与球队祝福共同迎新，单条相关话题热度突破 30 万。</div>\n<br/><small>304,000 posts • Updated: 11 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Other</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Bengals%20Claim%20AFC%20North%20Crown%20in%20Overtime%20Thriller%20Over%20Ravens&amp;src=trend_click\" target=\"_blank\">Bengals Claim AFC North Crown in Overtime Thriller Over Ravens</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>NFL 跨年夜美联北区天王山之战，辛辛那提猛虎加时以 37 比 30 险胜巴尔的摩乌鸦夺得分区冠军；乔·伯罗狂传 410 码 4 达阵并送出加时绝杀，乌鸦核心拉马尔·杰克逊因伤缺阵，替补布里塞特未能挽回败局。</div>\n<br/><small>150,000 posts • Updated: 1 day ago</small>\n</li>\n</ol>\n<h3>📂 AI · Sports</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Ronaldo%20Fans%20Ring%20in%202027%20with%20No.%207%20Memes%20and%201%2C000-Goal%20Hopes&amp;src=trend_click\" target=\"_blank\">Ronaldo Fans Ring in 2027 with No. 7 Memes and 1,000-Goal Hopes</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>迈入尾数为“7”的 2027 年之际，全球 C 罗球迷在社交平台刷屏晒出 7 号梗图与祝福，纷纷期盼这位传奇前锋能在新的一年正式突破职业生涯 1,000 球大关。</div>\n<br/><small>7,500 posts</small>\n</li>\n</ol>\n<h3>📂 Trending in Japan</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%23%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%A8%AA%E6%96%AD%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%82%AF%E3%82%A4%E3%82%BA&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">#アメリカ横断ウルトラクイズ</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>日本国民级传奇竞猜节目《横跨美国终极问答》时隔约 29 年于 1 月 1 日至 2 日连续两晚在日本电视台复活播出，樱井翔担任总主持，1.6 万余名报名者展开横跨欧非美三大洲的地球一周知识生存战。</div>\n<br/><small>30,700 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=%23%E6%A0%BC%E4%BB%98%E3%81%91%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">#格付けチェック</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>日本朝日电视台元旦王牌综艺《艺人品格大考验 2027 新春特别篇》开播，手握个人 87 连胜纪录的绝对王者 GACKT 搭档连连出错的 DAIGO 与鬼龙院翔出战，在 120 亿日元弦乐团等史上最难关卡下悬念拉满。</div>\n<br/><small>29,000 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2027-01-01 18:01 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
+  },
+  "2027-01-02-am": {
+    "timestamp": "2027-01-01T22:01:14.242161+00:00",
+    "date": "2027-01-02",
+    "edition": "am",
+    "title": "X Trending 早报 - 2027-01-02",
+    "count": 9,
+    "edition_summary": "本期聚焦：特朗普下令优先执行冷战时期《1954 年共产党管制法》并由幕僚长米勒力推 NSPM-7，引发美国民权界强烈反弹；美方宣布将加拿大汽车关税上调至 35%，加总理卡尼怒批违规并警告反制；Anthropic 就向反欺诈外包商泄露 Claude 对话标题致歉；马梅洛迪日落 24 岁前锋阿图尔·萨莱斯训练受伤后不幸离世；第 103 届箱根驿传今日上午起跑。",
+    "topics": [
+      {
+        "id": "twitter://search/?query=Communist&src=trend_click&pc=true&vertical=trends",
+        "headline": "Communist",
+        "normalized_headline": "communist",
+        "category": "Politics · Trending",
+        "url": "twitter://search/?query=Communist&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://search/?query=Carney&src=trend_click&pc=true&vertical=trends",
+        "headline": "Carney",
+        "normalized_headline": "carney",
+        "category": "Politics · Trending",
+        "url": "twitter://search/?query=Carney&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://search/?query=Tehran&src=trend_click&pc=true&vertical=trends",
+        "headline": "Tehran",
+        "normalized_headline": "tehran",
+        "category": "Politics · Trending",
+        "url": "twitter://search/?query=Tehran&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://trending/2138320109982638238",
+        "headline": "Anthropic Apologizes for Sharing Claude Chat Titles with Fraud Vendor",
+        "normalized_headline": "anthropic apologizes for sharing claude chat titles with fraud vendor",
+        "category": "AI · News",
+        "url": "twitter://trending/2138320109982638238"
+      },
+      {
+        "id": "twitter://trending/2138658491300520258",
+        "headline": "AI-Assisted Games Flood Steam Sparking Ban Calls",
+        "normalized_headline": "ai assisted games flood steam sparking ban calls",
+        "category": "AI · Entertainment",
+        "url": "twitter://trending/2138658491300520258"
+      },
+      {
+        "id": "twitter://trending/2139024860772761884",
+        "headline": "Mamelodi Sundowns Striker Arthur Sales Dies at 24 After Training Injury",
+        "normalized_headline": "mamelodi sundowns striker arthur sales dies at 24 after training injury",
+        "category": "AI · Sports",
+        "url": "twitter://trending/2139024860772761884"
+      },
+      {
+        "id": "twitter://trending/2139099092622197089",
+        "headline": "Leeds United Surge to 3-0 Half-Time Lead Over Everton in 2027 Opener",
+        "normalized_headline": "leeds united surge to 3 0 half time lead over everton in 2027 opener",
+        "category": "AI · Sports",
+        "url": "twitter://trending/2139099092622197089"
+      },
+      {
+        "id": "twitter://trending/2138973615098146970",
+        "headline": "Hansi Flick Confirms Lamine Yamal Fit for Barcelona's Derby Clash",
+        "normalized_headline": "hansi flick confirms lamine yamal fit for barcelona s derby clash",
+        "category": "AI · Other",
+        "url": "twitter://trending/2138973615098146970"
+      },
+      {
+        "id": "twitter://search/?query=%E7%AE%B1%E6%A0%B9%E9%A7%85%E4%BC%9D&src=trend_click&pc=true&vertical=trends",
+        "headline": "箱根駅伝",
+        "normalized_headline": "箱根駅伝",
+        "category": "Entertainment industry · Trending",
+        "url": "twitter://search/?query=%E7%AE%B1%E6%A0%B9%E9%A7%85%E4%BC%9D&src=trend_click&pc=true&vertical=trends"
+      }
+    ],
+    "html": "<h2>📊 X Trending 早报 - 2027-01-02</h2>\n<p><strong>本期精选话题数：</strong>9（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>本期聚焦：特朗普下令优先执行冷战时期《1954 年共产党管制法》并由幕僚长米勒力推 NSPM-7，引发美国民权界强烈反弹；美方宣布将加拿大汽车关税上调至 35%，加总理卡尼怒批违规并警告反制；Anthropic 就向反欺诈外包商泄露 Claude 对话标题致歉；马梅洛迪日落 24 岁前锋阿图尔·萨莱斯训练受伤后不幸离世；第 103 届箱根驿传今日上午起跑。</div>\n<hr/>\n<h3>📂 AI · Entertainment</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=AI-Assisted%20Games%20Flood%20Steam%20Sparking%20Ban%20Calls&amp;src=trend_click\" target=\"_blank\">AI-Assisted Games Flood Steam Sparking Ban Calls</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>近期大量粗制滥造的 AI 辅助生成游戏涌入 Steam 平台，严重挤压独立游戏曝光度与玩家体验，大批玩家与开发者在社交平台联合呼吁 Valve 出台更严格的封禁与审核机制。</div>\n<br/><small>11,000 posts • Updated: 1 day ago</small>\n</li>\n</ol>\n<h3>📂 AI · News</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Anthropic%20Apologizes%20for%20Sharing%20Claude%20Chat%20Titles%20with%20Fraud%20Vendor&amp;src=trend_click\" target=\"_blank\">Anthropic Apologizes for Sharing Claude Chat Titles with Fraud Vendor</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>继设备指纹风波后，Anthropic 进一步致歉承认曾将部分 Claude 用户的对话标题共享给第三方反欺诈服务商，这一隐私披露失误迅速引爆 12.4 万条开发者与用户讨伐。</div>\n<br/><small>124,000 posts • Updated: 2 days ago</small>\n</li>\n</ol>\n<h3>📂 AI · Other</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Hansi%20Flick%20Confirms%20Lamine%20Yamal%20Fit%20for%20Barcelona%27s%20Derby%20Clash&amp;src=trend_click\" target=\"_blank\">Hansi Flick Confirms Lamine Yamal Fit for Barcelona&#x27;s Derby Clash</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>巴塞罗那主帅汉斯·弗里克正式确认，此前因腿筋轻伤缺阵的 19 岁核心边锋拉明·亚马尔已完全康复，将获准出战即将到来的加泰罗尼亚同城德比。</div>\n<br/><small>18,000 posts • Updated: 10 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Sports</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Mamelodi%20Sundowns%20Striker%20Arthur%20Sales%20Dies%20at%2024%20After%20Training%20Injury&amp;src=trend_click\" target=\"_blank\">Mamelodi Sundowns Striker Arthur Sales Dies at 24 After Training Injury</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>南非豪门马梅洛迪日落俱乐部的 24 岁巴西前锋阿图尔·萨莱斯在训练中受伤后不幸离世，噩耗震动国际足坛，众多俱乐部与球迷纷纷发文致哀。</div>\n<br/><small>61,000 posts • Updated: 7 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Leeds%20United%20Surge%20to%203-0%20Half-Time%20Lead%20Over%20Everton%20in%202027%20Opener&amp;src=trend_click\" target=\"_blank\">Leeds United Surge to 3-0 Half-Time Lead Over Everton in 2027 Opener</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>2027 年英超新年首战中，利兹联火力全开，半场便以 3 比 0 遥遥领先，最终主场 3 比 1 轻取埃弗顿，为新一年联赛征程斩获开门红。</div>\n<br/><small>13,000 posts • Updated: 2 hours ago</small>\n</li>\n</ol>\n<h3>📂 Entertainment industry · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%E7%AE%B1%E6%A0%B9%E9%A7%85%E4%BC%9D&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">箱根駅伝</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>日本新春体坛盛事第 103 届箱根驿传于 1 月 2 日上午 8 时在东京大手町鸣枪起跑：出云与全日本双冠王早稻田大学冲击大学驿传“三冠王”，卫冕冠军青山学院大学则全力捍卫四连霸伟业。</div>\n<br/><small>30,800 posts</small>\n</li>\n</ol>\n<h3>📂 Politics · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Communist&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Communist</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>特朗普签署备忘录要求优先执行《1954 年共产党管制法》打击涉古巴左翼团体，同时白宫幕僚长斯蒂芬·米勒宣布 2027 年将重点推进针对“反美与反资本主义”组织的 NSPM-7 指令，引发违宪与打压言论自由的强烈质疑（热度达 31.6 万）。</div>\n<br/><small>316,000 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Carney&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Carney</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>美国总统特朗普元旦签署公告将加拿大乘用车及核心零部件关税从 25% 上调至 35%；加拿大总理马克·卡尼痛批此举“毫无道理”且公然违反美墨加协定（CUSMA），警告渥太华将毫不犹豫采取反制措施。</div>\n<br/><small>49,400 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Tehran&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Tehran</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>值 2026 年 1 月伊朗抗议周年将至，伊朗革命卫队宣布 1 月 6 日至 9 日在德黑兰举行大规模演习，严密管控墓园阻止家属悼念并逮捕 33 名嫌疑人；海外反对派则号召民众在周年日发起罢工与抗议。</div>\n<br/><small>11,600 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2027-01-02 06:01 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
   }
 }
