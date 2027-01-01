@@ -1,78 +1,4 @@
 {
-  "2026-12-25-am": {
-    "timestamp": "2026-12-24T22:01:05.974341+00:00",
-    "date": "2026-12-25",
-    "edition": "am",
-    "title": "X Trending 早报 - 2026-12-25",
-    "count": 9,
-    "edition_summary": "本期聚焦：日本 2026 年死亡人口达出生人口两倍，少子老龄化与人口负增长持续加剧；乌克兰民众在停火协议频遭破坏及大面积停电中度过平安夜；特拉布宗体育签下理查利森并直通欧协联十六强；“极限体能王”森本裕介史无前例第三次夺冠后宣布退役。",
-    "topics": [
-      {
-        "id": "twitter://trending/2136150595744731640",
-        "headline": "Japan's Deaths Double Births in 2026 Amid Population Decline",
-        "normalized_headline": "japan s deaths double births in 2026 amid population decline",
-        "category": "AI · News",
-        "url": "twitter://trending/2136150595744731640"
-      },
-      {
-        "id": "twitter://trending/2136126325991858253",
-        "headline": "Ukrainians Celebrate Christmas Eve Amid Ceasefire Violations and Blackouts",
-        "normalized_headline": "ukrainians celebrate christmas eve amid ceasefire violations and blackouts",
-        "category": "AI · News",
-        "url": "twitter://trending/2136126325991858253"
-      },
-      {
-        "id": "twitter://search/?query=Abdul&src=trend_click&pc=true&vertical=trends",
-        "headline": "Abdul",
-        "normalized_headline": "abdul",
-        "category": "Politics · Trending",
-        "url": "twitter://search/?query=Abdul&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://trending/2135694348088168541",
-        "headline": "Arsenal Eyes January Loan for Real Madrid's Vinicius Junior",
-        "normalized_headline": "arsenal eyes january loan for real madrid s vinicius junior",
-        "category": "AI · Sports",
-        "url": "twitter://trending/2135694348088168541"
-      },
-      {
-        "id": "twitter://search/?query=Trabzonspor&src=trend_click&pc=true&vertical=trends",
-        "headline": "Trabzonspor",
-        "normalized_headline": "trabzonspor",
-        "category": "Sports · Trending",
-        "url": "twitter://search/?query=Trabzonspor&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://search/?query=Dembele&src=trend_click&pc=true&vertical=trends",
-        "headline": "Dembele",
-        "normalized_headline": "dembele",
-        "category": "Sports · Trending",
-        "url": "twitter://search/?query=Dembele&src=trend_click&pc=true&vertical=trends"
-      },
-      {
-        "id": "twitter://trending/2135952020494500111",
-        "headline": "Flick and Raphinha Dream of Champions League Glory on Christmas Eve",
-        "normalized_headline": "flick and raphinha dream of champions league glory on christmas eve",
-        "category": "AI · Other",
-        "url": "twitter://trending/2135952020494500111"
-      },
-      {
-        "id": "twitter://trending/2136084640620281904",
-        "headline": "Sasuke-kun Yusuke Morimoto Claims Historic Third SASUKE Win and Retires",
-        "normalized_headline": "sasuke kun yusuke morimoto claims historic third sasuke win and retires",
-        "category": "AI · Sports",
-        "url": "twitter://trending/2136084640620281904"
-      },
-      {
-        "id": "twitter://trending/2135408672352186858",
-        "headline": "Fortnite Players Call Out Epic's AI Policy Inconsistency",
-        "normalized_headline": "fortnite players call out epic s ai policy inconsistency",
-        "category": "AI · Entertainment",
-        "url": "twitter://trending/2135408672352186858"
-      }
-    ],
-    "html": "<h2>📊 X Trending 早报 - 2026-12-25</h2>\n<p><strong>本期精选话题数：</strong>9（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>本期聚焦：日本 2026 年死亡人口达出生人口两倍，少子老龄化与人口负增长持续加剧；乌克兰民众在停火协议频遭破坏及大面积停电中度过平安夜；特拉布宗体育签下理查利森并直通欧协联十六强；“极限体能王”森本裕介史无前例第三次夺冠后宣布退役。</div>\n<hr/>\n<h3>📂 AI · Entertainment</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Fortnite%20Players%20Call%20Out%20Epic%27s%20AI%20Policy%20Inconsistency&amp;src=trend_click\" target=\"_blank\">Fortnite Players Call Out Epic&#x27;s AI Policy Inconsistency</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>《堡垒之夜》玩家社区对 Epic Games 在游戏资产与创作者内容上的 AI 政策前后矛盾提出质疑，指责平台一面限制部分玩家创作工具，一面在官方联动或内容中出现疑似生成式 AI 争议。</div>\n<br/><small>54,000 posts • Updated: 2 days ago</small>\n</li>\n</ol>\n<h3>📂 AI · News</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Japan%27s%20Deaths%20Double%20Births%20in%202026%20Amid%20Population%20Decline&amp;src=trend_click\" target=\"_blank\">Japan&#x27;s Deaths Double Births in 2026 Amid Population Decline</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>日本 2026 年人口统计显示全年死亡人数已达到出生人数的两倍，人口自然减少规模进一步扩大，少子老龄化危机与劳动力短缺问题再度引发社会各界对政府生育支持及移民政策的激烈讨论。</div>\n<br/><small>11,000 posts • Updated: 5 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Ukrainians%20Celebrate%20Christmas%20Eve%20Amid%20Ceasefire%20Violations%20and%20Blackouts&amp;src=trend_click\" target=\"_blank\">Ukrainians Celebrate Christmas Eve Amid Ceasefire Violations and Blackouts</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>尽管圣诞临时停火协议此前宣布生效，乌克兰多地在平安夜仍遭遇停火违规袭击与能源设施受损带来的大面积停电，民众在防空警报与严寒断电中点亮烛光共度圣诞。</div>\n<br/><small>43,000 posts • Updated: 7 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Other</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Flick%20and%20Raphinha%20Dream%20of%20Champions%20League%20Glory%20on%20Christmas%20Eve&amp;src=trend_click\" target=\"_blank\">Flick and Raphinha Dream of Champions League Glory on Christmas Eve</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>巴塞罗那主帅汉斯·弗里克与前锋拉菲尼亚在平安夜采访中共同表达了对本赛季夺得欧冠冠军的渴望，展现球队在冬歇期前对欧战最高荣誉的坚定目标。</div>\n<br/><small>13,000 posts • Updated: 18 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Sports</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Arsenal%20Eyes%20January%20Loan%20for%20Real%20Madrid%27s%20Vinicius%20Junior&amp;src=trend_click\" target=\"_blank\">Arsenal Eyes January Loan for Real Madrid&#x27;s Vinicius Junior</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>据传英超阿森纳有意在即将开启的 1 月冬季转会窗尝试租借皇马巴西边锋维尼修斯·儒尼奥尔，以强化下半程争冠锋线火力，相关转会传闻在英西球迷群体中引发热议。</div>\n<br/><small>54,000 posts • Updated: 1 day ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Sasuke-kun%20Yusuke%20Morimoto%20Claims%20Historic%20Third%20SASUKE%20Win%20and%20Retires&amp;src=trend_click\" target=\"_blank\">Sasuke-kun Yusuke Morimoto Claims Historic Third SASUKE Win and Retires</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>日本《极限体能王》（SASUKE 2026）迎来历史性时刻，“サスケくん”森本裕介完成个人生涯第三次完全制霸后宣布正式退役，引发观众与历代挑战者的集体致敬与热泪。</div>\n<br/><small>29,000 posts • Updated: 9 hours ago</small>\n</li>\n</ol>\n<h3>📂 Politics · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Abdul&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Abdul</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>将于 2027 年 1 月宣誓就职的密歇根州当选联邦参议员阿卜杜勒·埃尔-赛义德明确否认将在 2028 年竞选美国总统，称将履行六年参议员完整任期；其同时与企鹅兰登书屋旗下 Crown 达成重磅出书协议，聚焦全民医保与枪支暴力防治议题。</div>\n<br/><small>74,000 posts</small>\n</li>\n</ol>\n<h3>📂 Sports · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Trabzonspor&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Trabzonspor</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>土超特拉布宗体育正式与热刺就巴西前锋理查利森达成转会协议，球员将于 2027 年 1 月 1 日加盟并与萨拉赫、法比尼奥联手；同时球队在欧协联联赛阶段排名第七，成功直通淘汰赛十六强。</div>\n<br/><small>24,300 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Dembele&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Dembele</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>法媒披露巴黎圣日耳曼球星奥斯曼·登贝莱已原则同意续约至 2029 年，且刚刚随队夺得洲际杯并入围环球足球奖最佳男足球员候选；冬歇期期间他选择携家人前往麦加朝觐，引发球迷关注。</div>\n<br/><small>11,900 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2026-12-25 06:01 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
-  },
   "2026-12-25-pm": {
     "timestamp": "2026-12-25T10:01:12.331173+00:00",
     "date": "2026-12-25",
@@ -1038,5 +964,58 @@
       }
     ],
     "html": "<h2>📊 X Trending 早报 - 2027-01-01</h2>\n<p><strong>本期精选话题数：</strong>8（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>2027 元旦早报聚焦：全球各地迈入 2027 年，中国多城上演震撼无人机光影秀，日本东京以哥斯拉主题烟花迎新，太平洋沿岸城市烟火璀璨；马斯克旗下特斯拉发布可自主踢足球的 Optimus Gen 3 人形机器人，并官宣新一代大模型定名为 Grok 5；皇马从曼联签下 16 岁天才少年 JJ·加布里埃尔。</div>\n<hr/>\n<h3>📂 AI · Entertainment</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Nicolas%20Cage%20Eager%20to%20Team%20Up%20with%20Backrooms%20Director%20Kane%20Parsons&amp;src=trend_click\" target=\"_blank\">Nicolas Cage Eager to Team Up with Backrooms Director Kane Parsons</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>好莱坞影星尼古拉斯·凯奇公开表示热切期待与热门都市传说电影《后室》（Backrooms）导演凯恩·帕森斯展开合作，这一意想不到的搭配令恐怖片与网生文化影迷倍感兴奋。</div>\n<br/><small>2,000 posts</small>\n</li>\n</ol>\n<h3>📂 AI · News</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Tesla%20Unveils%20Optimus%20Gen%203%20Robots%20Playing%20Autonomous%20Soccer&amp;src=trend_click\" target=\"_blank\">Tesla Unveils Optimus Gen 3 Robots Playing Autonomous Soccer</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>特斯拉正式亮相第三代人形机器人 Optimus Gen 3，展示其自主跑动、控球与协同踢足球的高难度动作控制能力，人形机器人运动智能的飞跃迅速在科技圈引发 6.7 万条热议。</div>\n<br/><small>67,000 posts • Updated: 5 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Elon%20Musk%20Names%20New%20Grok%20Model%20Grok%205%20After%20Benchmark%20Breakthroughs&amp;src=trend_click\" target=\"_blank\">Elon Musk Names New Grok Model Grok 5 After Benchmark Breakthroughs</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>埃隆·马斯克宣布因在多项权威基准测试中取得重大性能突破，决定将 xAI 即将推出的新一代旗舰大模型直接命名为 Grok 5，引发 AI 行业与开发者对新一轮算力与模型竞赛的关注。</div>\n<br/><small>87,000 posts • Updated: 1 day ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=China%20Rings%20in%202027%20with%20Massive%20Drone%20Shows%20and%20Fireworks&amp;src=trend_click\" target=\"_blank\">China Rings in 2027 with Massive Drone Shows and Fireworks</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>中国多座城市在跨年夜上演超大规模无人机编队光影秀与绚丽烟花表演喜迎 2027 年，巨型空中动态图案在海内外社交平台收获海量惊叹与转发。</div>\n<br/><small>48,000 posts • Updated: 5 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Japan%20Rings%20in%202027%20with%20Godzilla%20Fireworks%20Over%20Tokyo&amp;src=trend_click\" target=\"_blank\">Japan Rings in 2027 with Godzilla Fireworks Over Tokyo</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>东京在跨年夜推出独特的“哥斯拉”主题烟花与灯光秀迎接 2027 年新年，标志性怪兽投影与夜空焰火相映成趣，成为日本及海外网友新年打卡热点。</div>\n<br/><small>46,000 posts • Updated: 7 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=Pacific%20Cities%20Kick%20Off%202027%20with%20Epic%20Fireworks%20Displays&amp;src=trend_click\" target=\"_blank\">Pacific Cities Kick Off 2027 with Epic Fireworks Displays</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>随着零点钟声敲响，悉尼、奥克兰等太平洋沿岸国际都市率先迈入 2027 年，盛大的跨年烟花庆典吸引全球网友在线围观并送上新年祝福（热度达 16.1 万）。</div>\n<br/><small>161,000 posts • Updated: 1 day ago</small>\n</li>\n</ol>\n<h3>📂 AI · Sports</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Real%20Madrid%20Signs%2016-Year-Old%20JJ%20Gabriel%20from%20Manchester%20United&amp;src=trend_click\" target=\"_blank\">Real Madrid Signs 16-Year-Old JJ Gabriel from Manchester United</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>西甲豪门皇家马德里正式从曼联签下年仅 16 岁的英格兰青训天才新星 JJ·加布里埃尔，这笔着眼未来的重磅挖角在英超与西甲球迷圈引发热烈讨论。</div>\n<br/><small>29,000 posts • Updated: 7 hours ago</small>\n</li>\n</ol>\n<h3>📂 Politics · Trending</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Ruto&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">Ruto</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>肯尼亚总统威廉·鲁托 12 月 31 日打破 63 年惯例，首次在西部卡卡梅加举行全国跨年媒体圆桌讲话，驳斥“深层政府操控”传闻并承诺 2027 年 8 月大选将保持自由公正，为新一年政坛选战定下基调。</div>\n<br/><small>68,300 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2027-01-01 06:00 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
+  },
+  "2027-01-01-pm": {
+    "timestamp": "2027-01-01T10:01:12.125746+00:00",
+    "date": "2027-01-01",
+    "edition": "pm",
+    "title": "X Trending 晚报 - 2027-01-01",
+    "count": 6,
+    "edition_summary": "2027 元旦晚报聚焦：Grok 5 Beta 正式向部分订阅用户开放内测，依托 22 万颗 Nvidia GB300 集群训练的 1.8T 循环架构引发科技圈热议；NFL 跨年夜激战，猛虎加时 37 比 30 险胜乌鸦锁定美联北区冠军，乔·伯罗轰出 410 码 4 达阵；日本元旦收视王牌《艺人品格大考验 2027》与阔别 29 年复活的《横跨美国终极问答》引爆日推讨论。",
+    "topics": [
+      {
+        "id": "twitter://trending/2138779232490733862",
+        "headline": "Grok 5 Enters Beta with Top-Tier AI Benchmarks",
+        "normalized_headline": "grok 5 enters beta with top tier ai benchmarks",
+        "category": "AI · News",
+        "url": "twitter://trending/2138779232490733862"
+      },
+      {
+        "id": "twitter://trending/2138371238464770077",
+        "headline": "Bengals Claim AFC North Crown in Overtime Thriller Over Ravens",
+        "normalized_headline": "bengals claim afc north crown in overtime thriller over ravens",
+        "category": "AI · Other",
+        "url": "twitter://trending/2138371238464770077"
+      },
+      {
+        "id": "twitter://search/?query=%23%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%A8%AA%E6%96%AD%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%82%AF%E3%82%A4%E3%82%BA&src=trend_click&pc=true&vertical=trends",
+        "headline": "#アメリカ横断ウルトラクイズ",
+        "normalized_headline": "アメリカ横断ウルトラクイズ",
+        "category": "Trending in Japan",
+        "url": "twitter://search/?query=%23%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%A8%AA%E6%96%AD%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%82%AF%E3%82%A4%E3%82%BA&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://search/?query=%23%E6%A0%BC%E4%BB%98%E3%81%91%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF&src=trend_click&pc=true&vertical=trends",
+        "headline": "#格付けチェック",
+        "normalized_headline": "格付けチェック",
+        "category": "Trending in Japan",
+        "url": "twitter://search/?query=%23%E6%A0%BC%E4%BB%98%E3%81%91%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF&src=trend_click&pc=true&vertical=trends"
+      },
+      {
+        "id": "twitter://trending/2138783734522622262",
+        "headline": "World Rings in 2027 with Fireworks, Memes, and Team Cheers",
+        "normalized_headline": "world rings in 2027 with fireworks memes and team cheers",
+        "category": "AI · News",
+        "url": "twitter://trending/2138783734522622262"
+      },
+      {
+        "id": "twitter://trending/2138928361288159715",
+        "headline": "Ronaldo Fans Ring in 2027 with No. 7 Memes and 1,000-Goal Hopes",
+        "normalized_headline": "ronaldo fans ring in 2027 with no 7 memes and 1 000 goal hopes",
+        "category": "AI · Sports",
+        "url": "twitter://trending/2138928361288159715"
+      }
+    ],
+    "html": "<h2>📊 X Trending 晚报 - 2027-01-01</h2>\n<p><strong>本期精选话题数：</strong>6（已去重）</p>\n<div style=\"background:#f7f9fc;padding:10px 12px;margin:8px 0;border-left:4px solid #1d9bf0;border-radius:4px;\"><strong>✨ 本期看点：</strong>2027 元旦晚报聚焦：Grok 5 Beta 正式向部分订阅用户开放内测，依托 22 万颗 Nvidia GB300 集群训练的 1.8T 循环架构引发科技圈热议；NFL 跨年夜激战，猛虎加时 37 比 30 险胜乌鸦锁定美联北区冠军，乔·伯罗轰出 410 码 4 达阵；日本元旦收视王牌《艺人品格大考验 2027》与阔别 29 年复活的《横跨美国终极问答》引爆日推讨论。</div>\n<hr/>\n<h3>📂 AI · News</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Grok%205%20Enters%20Beta%20with%20Top-Tier%20AI%20Benchmarks&amp;src=trend_click\" target=\"_blank\">Grok 5 Enters Beta with Top-Tier AI Benchmarks</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>Grok 5 Beta 于跨年夜正式向 Grok Ultra 订阅用户及受邀测试者开放。该模型采用 1.8 万亿参数循环 Transformer 架构，依托 22 万颗 Nvidia GB300 历时 11 天预训练完成，在速度与工程基准上引发 AI 圈热议。</div>\n<br/><small>121,000 posts • Updated: 11 hours ago</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=World%20Rings%20in%202027%20with%20Fireworks%2C%20Memes%2C%20and%20Team%20Cheers&amp;src=trend_click\" target=\"_blank\">World Rings in 2027 with Fireworks, Memes, and Team Cheers</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>随着欧美各地陆续迈入 2027 年，伦敦、纽约及多国地标烟火璀璨绽放，全球网友在 X 平台以新年热梗、进度条与球队祝福共同迎新，单条相关话题热度突破 30 万。</div>\n<br/><small>304,000 posts • Updated: 11 hours ago</small>\n</li>\n</ol>\n<h3>📂 AI · Other</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Bengals%20Claim%20AFC%20North%20Crown%20in%20Overtime%20Thriller%20Over%20Ravens&amp;src=trend_click\" target=\"_blank\">Bengals Claim AFC North Crown in Overtime Thriller Over Ravens</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>NFL 跨年夜美联北区天王山之战，辛辛那提猛虎加时以 37 比 30 险胜巴尔的摩乌鸦夺得分区冠军；乔·伯罗狂传 410 码 4 达阵并送出加时绝杀，乌鸦核心拉马尔·杰克逊因伤缺阵，替补布里塞特未能挽回败局。</div>\n<br/><small>150,000 posts • Updated: 1 day ago</small>\n</li>\n</ol>\n<h3>📂 AI · Sports</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=Ronaldo%20Fans%20Ring%20in%202027%20with%20No.%207%20Memes%20and%201%2C000-Goal%20Hopes&amp;src=trend_click\" target=\"_blank\">Ronaldo Fans Ring in 2027 with No. 7 Memes and 1,000-Goal Hopes</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>迈入尾数为“7”的 2027 年之际，全球 C 罗球迷在社交平台刷屏晒出 7 号梗图与祝福，纷纷期盼这位传奇前锋能在新的一年正式突破职业生涯 1,000 球大关。</div>\n<br/><small>7,500 posts</small>\n</li>\n</ol>\n<h3>📂 Trending in Japan</h3>\n<ol>\n<li>\n<strong><a href=\"https://x.com/search?q=%23%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%A8%AA%E6%96%AD%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%82%AF%E3%82%A4%E3%82%BA&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">#アメリカ横断ウルトラクイズ</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>日本国民级传奇竞猜节目《横跨美国终极问答》时隔约 29 年于 1 月 1 日至 2 日连续两晚在日本电视台复活播出，樱井翔担任总主持，1.6 万余名报名者展开横跨欧非美三大洲的地球一周知识生存战。</div>\n<br/><small>30,700 posts</small>\n</li>\n<li>\n<strong><a href=\"https://x.com/search?q=%23%E6%A0%BC%E4%BB%98%E3%81%91%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF&amp;src=trend_click&amp;pc=true&amp;vertical=trends\" target=\"_blank\">#格付けチェック</a></strong>\n<br/><div style=\"background:#f0f8ff;padding:8px;margin:4px 0;border-left:3px solid #4a90e2;\"><strong>🤖 AI 摘要：</strong>日本朝日电视台元旦王牌综艺《艺人品格大考验 2027 新春特别篇》开播，手握个人 87 连胜纪录的绝对王者 GACKT 搭档连连出错的 DAIGO 与鬼龙院翔出战，在 120 亿日元弦乐团等史上最难关卡下悬念拉满。</div>\n<br/><small>29,000 posts</small>\n</li>\n</ol>\n<hr/>\n<p><small>Generated at 2027-01-01 18:01 Beijing Time (UTC+8)</small></p>\n<p><small>AI summaries curated by Antigravity AI</small></p>"
   }
 }
